@@ -1,0 +1,21 @@
+﻿=== WPS Education Edition Installer Type Identification ===
+Target file: C:\Users\admin\AppData\Local\Temp\7ZipSfx.000\WPS365Edu_office_12.1.0.29670_xiezuo_5.57.0_x64_30.12013.exe
+File size: 0 MB (0 bytes)
+
+--- PE header check ---
+
+--- Key string scan (chunked read, .NET IndexOf, 787MB) ---
+Scanning key strings (fast .NET IndexOf per chunk)...
+No known installer marker strings detected in the file.
+
+--- Targeted full 7z magic check (0x37 0x7A 0xBC 0xAF 0x27 0x1C, first 64MB) ---
+Full 7z archive magic NOT found in first 64MB (no definitive 7z archive header).
+
+--- Type conclusion ---
+Conclusion: not a PE file
+Basis: No MZ/PE header signature.
+
+Recommended next steps:
+  1) 7z and innounp are unavailable in this environment.
+  2) Try .NET-based PE resource parsing or manual extraction commands.
+  3) Manual: 7z x "<target file>" -o"<outdir>" (after installing 7-Zip)

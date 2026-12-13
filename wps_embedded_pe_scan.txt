@@ -1,0 +1,15 @@
+﻿=== Embedded PE Scan (NSIS installer raw data) ===
+Target: C:\Users\admin\AppData\Local\Temp\7ZipSfx.000\WPS365Edu_office_12.1.0.29670_xiezuo_5.57.0_x64_30.12013.exe
+Total MZ signatures found: 76
+
+Candidates with valid PE header structure:
+
+Offset Hex        PEOffset
+------ ---        --------
+     0 0x00000000      200
+
+
+
+Valid embedded PE count: 
+
+No extractable embedded PE found (besides main stub at offset 0).

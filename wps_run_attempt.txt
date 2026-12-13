@@ -1,0 +1,43 @@
+=== WPS 主程序运行尝试记录 ===
+
+目标安装包: C:\Users\admin\AppData\Local\Temp\7ZipSfx.000\WPS365Edu_office_12.1.0.29670_xiezuo_5.57.0_x64_30.12013.exe
+安装包类型: NSIS（NSIS 标记在 0x7CF9 / 0x7D88 / 0x043435 确定；同时在 0x00E8076D 发现完整 7z 归档魔数）
+工作目录: C:\Users\admin\AppData\Local\Temp\reverse\pen\
+提取目录: C:\Users\admin\AppData\Local\Temp\reverse\pen\wps_extracted\ （未创建，提取失败）
+
+---
+提取状态: 失败
+原因:
+  1. 7z 命令行工具不存在于本环境（未找到 7z.exe）
+  2. innounp 不存在于本环境
+  3. 无网络连接，无法下载 7-Zip 或 innounp
+  4. .NET DeflateStream 解压 NSIS 数据块失败（非 deflate/zlib 压缩流；可能为 LZMA 或 bzip2，.NET 不原生支持）
+  5. 扫描安装包内嵌 MZ 签名共 76 处，仅偏移 0（NSIS stub 自身）为有效 PE 头，其余均为误报；未发现可直接提取的未压缩 PE 组件
+
+---
+运行尝试: 未执行
+原因: 提取目录 wps_extracted\ 中无文件，未找到 wpp.exe / wps.exe / et.exe / kingsoft\office\*\wpp.exe 等可独立运行的可执行文件；无程序可启动。
+
+未尝试启动命令: 无（无可执行文件）
+
+如果执行（原则上违反“不安装”约束，仅供参考）:
+  原始安装包直接运行:
+    "C:\Users\admin\AppData\Local\Temp\7ZipSfx.000\WPS365Edu_office_12.1.0.29670_xiezuo_5.57.0_x64_30.12013.exe" /SILENT /NOICONS /DIR="C:\Users\admin\AppData\Local\Temp\reverse\pen\wps_extracted\"
+  注意: 此为 NSIS 安装器，直接运行会执行安装脚本，可能写入注册表/创建服务，违反“不安装”原则，故未执行。
+
+---
+依赖缺项:
+  - 7-Zip 命令行工具 (7z.exe) 或 innounp，用于解压 NSIS 安装包
+  - 网络连接，用于下载上述工具
+  - 或支持 LZMA/bzip2 解压的 .NET 库/第三方组件
+
+---
+后续建议:
+  1. 在有网络的机器上下载 7-Zip 或 innounp
+  2. 执行: 7z x "WPS365Edu_office_12.1.0.29670_xiezuo_5.57.0_x64_30.12013.exe" -o"C:\Users\admin\AppData\Local\Temp\reverse\pen\wps_extracted\"
+  3. 在 wps_extracted\ 中寻找 wpp.exe（放映组件，路径可能如 kingsoft\office\6.x\wpp.exe 或 WPS Office\...\wpp.exe）
+  4. 直接运行 wpp.exe 观察是否弹出主界面；若缺少注册表/依赖，记录缺项而不强行安装
+  5. 如需逆向复现鸿合 HiteWPSHelper，重点关注 wpp.exe 及其放映相关 DLL
+
+---
+结论: 提取与运行均因缺少解压工具而未能完成，待补齐工具后继续。

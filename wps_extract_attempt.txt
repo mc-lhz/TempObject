@@ -1,0 +1,23 @@
+﻿=== NSIS Extraction Attempt (.NET DeflateStream) ===
+Target: C:\Users\admin\AppData\Local\Temp\7ZipSfx.000\WPS365Edu_office_12.1.0.29670_xiezuo_5.57.0_x64_30.12013.exe
+
+NumberOfSections: 5
+SizeOfImage: 0x00000400 (1024 bytes)
+PE image ends at file offset: 0x00000400
+
+Attempting DeflateStream decompression from PE image end...
+Bytes remaining after PE image: 825485712
+DeflateStream decompression FAILED: Exception calling "CopyTo" with "1" argument(s): "Failed to construct a huffman tree using the length array. The stream might be corrupted."
+
+Attempting zlib-wrapped DeflateStream decompression...
+Zlib header check: CMF=0x55 FLG=0x8B CM=5 (unknown)
+
+=== Extraction Summary ===
+7z: NOT available in environment
+innounp: NOT available in environment
+Network: NOT available (cannot download tools)
+.NET DeflateStream: attempted, see results above
+
+Manual extraction commands (run after installing 7-Zip or innounp):
+  7z x "<target file>" -o"C:\Users\admin\AppData\Local\Temp\reverse\pen\wps_extracted\"
+  innounp -x "<target file>" -d"C:\Users\admin\AppData\Local\Temp\reverse\pen\wps_extracted\"
