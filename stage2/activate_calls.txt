@@ -1,0 +1,379 @@
+activate import 0x413128
+
+CALL 0x40E4CC FUNC sub_40E480 0x40E480
+void __cdecl sub_40E480(struct QObject *a1, int a2, int a3, int a4)
+{
+  int v4; // eax
+  void *v5; // [esp+0h] [ebp-8h] BYREF
+  int *v6; // [esp+4h] [ebp-4h]
+
+  if ( a2 )
+  {
+    if ( a2 == 10 )
+    {
+      v4 = *(_DWORD *)(a4 + 4);
+      if ( *(int (__stdcall **)(char))v4 == sub_40E510 && (!*(_DWORD *)v4 || !*(_DWORD *)(v4 + 4)) )
+        **(_DWORD **)a4 = 0;
+    }
+  }
+  else if ( a3 )
+  {
+    if ( a3 == 1 )
+      sub_401CA0(v5, v6);
+  }
+  else
+  {
+    v5 = nullptr;
+    a2 = **(_DWORD **)(a4 + 4);
+    v6 = &a2;
+    QMetaObject::activate(a1, (const struct QMetaObject *)&dword_420004, 0, &v5);
+  }
+}
+
+CALL 0x40E52F FUNC sub_40E510 0x40E510
+void __thiscall sub_40E510(struct QObject *this, char a2)
+{
+  void *v2[2]; // [esp+0h] [ebp-8h] BYREF
+
+  v2[0] = nullptr;
+  v2[1] = &a2;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_420004, 0, v2);
+}
+
+CALL 0x40E679 FUNC sub_40E630 0x40E630
+void __cdecl sub_40E630(struct QObject *a1, int a2, int a3, int a4)
+{
+  char *v4; // eax
+  char v5; // [esp+0h] [ebp-14h] BYREF
+  void *v6[3]; // [esp+4h] [ebp-10h] BYREF
+
+  if ( a2 )
+  {
+    if ( a2 == 10 && **(int (__stdcall ***)(int, char))(a4 + 4) == sub_40E6C0 )
+      **(_DWORD **)a4 = 0;
+  }
+  else if ( !a3 )
+  {
+    v4 = *(char **)(a4 + 8);
+    v6[0] = nullptr;
+    v5 = *v4;
+    v6[1] = *(void **)(a4 + 4);
+    v6[2] = &v5;
+    QMetaObject::activate(a1, (const struct QMetaObject *)&dword_42001C, 0, v6);
+  }
+}
+
+CALL 0x40E6EF FUNC sub_40E6C0 0x40E6C0
+void __thiscall sub_40E6C0(struct QObject *this, void *a2, char a3)
+{
+  void *v3[3]; // [esp+0h] [ebp-10h] BYREF
+
+  v3[1] = a2;
+  v3[2] = &a3;
+  v3[0] = nullptr;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_42001C, 0, v3);
+}
+
+CALL 0x40E8C8 FUNC sub_40E890 0x40E890
+void __cdecl sub_40E890(struct QObject *a1, int a2, int a3, int a4)
+{
+  int v4; // eax
+  void *v5[2]; // [esp+0h] [ebp-8h] BYREF
+
+  if ( a2 )
+  {
+    if ( a2 == 10 )
+    {
+      v4 = *(_DWORD *)(a4 + 4);
+      if ( *(int (__stdcall **)(char))v4 == sub_40E900 && (!*(_DWORD *)v4 || !*(_DWORD *)(v4 + 4)) )
+        **(_DWORD **)a4 = 0;
+    }
+  }
+  else if ( !a3 )
+  {
+    v5[0] = nullptr;
+    a2 = **(_DWORD **)(a4 + 4);
+    v5[1] = &a2;
+    QMetaObject::activate(a1, (const struct QMetaObject *)&dword_42004C, 0, v5);
+  }
+}
+
+CALL 0x40E91F FUNC sub_40E900 0x40E900
+void __thiscall sub_40E900(struct QObject *this, char a2)
+{
+  void *v2[2]; // [esp+0h] [ebp-8h] BYREF
+
+  v2[0] = nullptr;
+  v2[1] = &a2;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_42004C, 0, v2);
+}
+
+CALL 0x40E94F FUNC sub_40E930 0x40E930
+void __thiscall sub_40E930(struct QObject *this, void *a2)
+{
+  void *v2[2]; // [esp+0h] [ebp-8h] BYREF
+
+  v2[1] = a2;
+  v2[0] = nullptr;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_420064, 0, v2);
+}
+
+CALL 0x40EA94 FUNC sub_40EA50 0x40EA50
+void __cdecl sub_40EA50(struct QObject *a1, int a2, int a3, int a4)
+{
+  void *v4; // [esp+0h] [ebp-8h] BYREF
+  int v5; // [esp+4h] [ebp-4h]
+
+  if ( a2 )
+  {
+    if ( a2 == 10 && **(void (__thiscall ***)(struct QObject *, void *))(a4 + 4) == sub_40E930 )
+      **(_DWORD **)a4 = 0;
+  }
+  else if ( a3 )
+  {
+    if ( a3 == 1 )
+      sub_405CF0(v4, v5);
+  }
+  else
+  {
+    v4 = nullptr;
+    v5 = *(_DWORD *)(a4 + 4);
+    QMetaObject::activate(a1, (const struct QMetaObject *)&dword_420064, 0, &v4);
+  }
+}
+
+CALL 0x40EADF FUNC sub_40EAC0 0x40EAC0
+void __thiscall sub_40EAC0(struct QObject *this, void *a2)
+{
+  void *v2[2]; // [esp+0h] [ebp-8h] BYREF
+
+  v2[1] = a2;
+  v2[0] = nullptr;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_42007C, 0, v2);
+}
+
+CALL 0x40F015 FUNC sub_40EFD0 0x40EFD0
+void __thiscall sub_40EFD0(struct QObject *this, char a2)
+{
+  void *v2[5]; // [esp+4h] [ebp-14h] BYREF
+
+  v2[4] = nullptr;
+  v2[1] = &a2;
+  v2[0] = nullptr;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_420094, 0, v2);
+  QString::~QString((QString *)&a2);
+}
+
+CALL 0x40F46F FUNC sub_40F420 0x40F420
+void __thiscall sub_40F420(struct QObject *this, char a2, volatile signed __int32 *a3)
+{
+  volatile signed __int32 *v3; // esi
+  void *v4[3]; // [esp+8h] [ebp-1Ch] BYREF
+  int v5; // [esp+20h] [ebp-4h]
+
+  v5 = 0;
+  v4[1] = &a2;
+  v4[2] = &a3;
+  v4[0] = nullptr;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_4200C4, 0, v4);
+  v3 = a3;
+  v5 = 1;
+  if ( !*a3 )
+    goto LABEL_5;
+  if ( *a3 != -1 && !_InterlockedExchangeAdd(a3, 0xFFFFFFFF) )
+  {
+    v3 = a3;
+LABEL_5:
+    sub_409C70(&v3[*((_DWORD *)v3 + 2) + 4], &v3[*((_DWORD *)v3 + 3) + 4]);
+    QListData::dispose((struct QListData::Data *)v3);
+  }
+}
+
+CALL 0x40E4CC FUNC sub_40E480 0x40E480
+void __cdecl sub_40E480(struct QObject *a1, int a2, int a3, int a4)
+{
+  int v4; // eax
+  void *v5; // [esp+0h] [ebp-8h] BYREF
+  int *v6; // [esp+4h] [ebp-4h]
+
+  if ( a2 )
+  {
+    if ( a2 == 10 )
+    {
+      v4 = *(_DWORD *)(a4 + 4);
+      if ( *(int (__stdcall **)(char))v4 == sub_40E510 && (!*(_DWORD *)v4 || !*(_DWORD *)(v4 + 4)) )
+        **(_DWORD **)a4 = 0;
+    }
+  }
+  else if ( a3 )
+  {
+    if ( a3 == 1 )
+      sub_401CA0(v5, v6);
+  }
+  else
+  {
+    v5 = nullptr;
+    a2 = **(_DWORD **)(a4 + 4);
+    v6 = &a2;
+    QMetaObject::activate(a1, (const struct QMetaObject *)&dword_420004, 0, &v5);
+  }
+}
+
+CALL 0x40E52F FUNC sub_40E510 0x40E510
+void __thiscall sub_40E510(struct QObject *this, char a2)
+{
+  void *v2[2]; // [esp+0h] [ebp-8h] BYREF
+
+  v2[0] = nullptr;
+  v2[1] = &a2;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_420004, 0, v2);
+}
+
+CALL 0x40E679 FUNC sub_40E630 0x40E630
+void __cdecl sub_40E630(struct QObject *a1, int a2, int a3, int a4)
+{
+  char *v4; // eax
+  char v5; // [esp+0h] [ebp-14h] BYREF
+  void *v6[3]; // [esp+4h] [ebp-10h] BYREF
+
+  if ( a2 )
+  {
+    if ( a2 == 10 && **(int (__stdcall ***)(int, char))(a4 + 4) == sub_40E6C0 )
+      **(_DWORD **)a4 = 0;
+  }
+  else if ( !a3 )
+  {
+    v4 = *(char **)(a4 + 8);
+    v6[0] = nullptr;
+    v5 = *v4;
+    v6[1] = *(void **)(a4 + 4);
+    v6[2] = &v5;
+    QMetaObject::activate(a1, (const struct QMetaObject *)&dword_42001C, 0, v6);
+  }
+}
+
+CALL 0x40E6EF FUNC sub_40E6C0 0x40E6C0
+void __thiscall sub_40E6C0(struct QObject *this, void *a2, char a3)
+{
+  void *v3[3]; // [esp+0h] [ebp-10h] BYREF
+
+  v3[1] = a2;
+  v3[2] = &a3;
+  v3[0] = nullptr;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_42001C, 0, v3);
+}
+
+CALL 0x40E8C8 FUNC sub_40E890 0x40E890
+void __cdecl sub_40E890(struct QObject *a1, int a2, int a3, int a4)
+{
+  int v4; // eax
+  void *v5[2]; // [esp+0h] [ebp-8h] BYREF
+
+  if ( a2 )
+  {
+    if ( a2 == 10 )
+    {
+      v4 = *(_DWORD *)(a4 + 4);
+      if ( *(int (__stdcall **)(char))v4 == sub_40E900 && (!*(_DWORD *)v4 || !*(_DWORD *)(v4 + 4)) )
+        **(_DWORD **)a4 = 0;
+    }
+  }
+  else if ( !a3 )
+  {
+    v5[0] = nullptr;
+    a2 = **(_DWORD **)(a4 + 4);
+    v5[1] = &a2;
+    QMetaObject::activate(a1, (const struct QMetaObject *)&dword_42004C, 0, v5);
+  }
+}
+
+CALL 0x40E91F FUNC sub_40E900 0x40E900
+void __thiscall sub_40E900(struct QObject *this, char a2)
+{
+  void *v2[2]; // [esp+0h] [ebp-8h] BYREF
+
+  v2[0] = nullptr;
+  v2[1] = &a2;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_42004C, 0, v2);
+}
+
+CALL 0x40E94F FUNC sub_40E930 0x40E930
+void __thiscall sub_40E930(struct QObject *this, void *a2)
+{
+  void *v2[2]; // [esp+0h] [ebp-8h] BYREF
+
+  v2[1] = a2;
+  v2[0] = nullptr;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_420064, 0, v2);
+}
+
+CALL 0x40EA94 FUNC sub_40EA50 0x40EA50
+void __cdecl sub_40EA50(struct QObject *a1, int a2, int a3, int a4)
+{
+  void *v4; // [esp+0h] [ebp-8h] BYREF
+  int v5; // [esp+4h] [ebp-4h]
+
+  if ( a2 )
+  {
+    if ( a2 == 10 && **(void (__thiscall ***)(struct QObject *, void *))(a4 + 4) == sub_40E930 )
+      **(_DWORD **)a4 = 0;
+  }
+  else if ( a3 )
+  {
+    if ( a3 == 1 )
+      sub_405CF0(v4, v5);
+  }
+  else
+  {
+    v4 = nullptr;
+    v5 = *(_DWORD *)(a4 + 4);
+    QMetaObject::activate(a1, (const struct QMetaObject *)&dword_420064, 0, &v4);
+  }
+}
+
+CALL 0x40EADF FUNC sub_40EAC0 0x40EAC0
+void __thiscall sub_40EAC0(struct QObject *this, void *a2)
+{
+  void *v2[2]; // [esp+0h] [ebp-8h] BYREF
+
+  v2[1] = a2;
+  v2[0] = nullptr;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_42007C, 0, v2);
+}
+
+CALL 0x40F015 FUNC sub_40EFD0 0x40EFD0
+void __thiscall sub_40EFD0(struct QObject *this, char a2)
+{
+  void *v2[5]; // [esp+4h] [ebp-14h] BYREF
+
+  v2[4] = nullptr;
+  v2[1] = &a2;
+  v2[0] = nullptr;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_420094, 0, v2);
+  QString::~QString((QString *)&a2);
+}
+
+CALL 0x40F46F FUNC sub_40F420 0x40F420
+void __thiscall sub_40F420(struct QObject *this, char a2, volatile signed __int32 *a3)
+{
+  volatile signed __int32 *v3; // esi
+  void *v4[3]; // [esp+8h] [ebp-1Ch] BYREF
+  int v5; // [esp+20h] [ebp-4h]
+
+  v5 = 0;
+  v4[1] = &a2;
+  v4[2] = &a3;
+  v4[0] = nullptr;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_4200C4, 0, v4);
+  v3 = a3;
+  v5 = 1;
+  if ( !*a3 )
+    goto LABEL_5;
+  if ( *a3 != -1 && !_InterlockedExchangeAdd(a3, 0xFFFFFFFF) )
+  {
+    v3 = a3;
+LABEL_5:
+    sub_409C70(&v3[*((_DWORD *)v3 + 2) + 4], &v3[*((_DWORD *)v3 + 3) + 4]);
+    QListData::dispose((struct QListData::Data *)v3);
+  }
+}

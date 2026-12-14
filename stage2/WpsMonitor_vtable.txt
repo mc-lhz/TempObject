@@ -1,0 +1,92 @@
+
+=== ??_7WpsMonitor@@6B@ ===
+loc=0x415148
+  [00] 0x415148 -> 0x40F2E0 sub_40F2E0
+  [01] 0x41514C -> 0x40F370 sub_40F370
+  [02] 0x415150 -> 0x40F300 sub_40F300
+  [03] 0x415154 -> 0x40D860 sub_40D860
+  [04] 0x415158 -> 0x40F7F2 ?event@QThread@@UAE_NPAVQEvent@@@Z
+  [05] 0x41515C -> 0x40F7CE ?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+  [06] 0x415160 -> 0x40F7E6 ?timerEvent@QObject@@MAEXPAVQTimerEvent@@@Z
+  [07] 0x415164 -> 0x40F7B0 ?childEvent@QObject@@MAEXPAVQChildEvent@@@Z
+  [08] 0x415168 -> 0x40F7BC ?customEvent@QObject@@MAEXPAVQEvent@@@Z
+  [09] 0x41516C -> 0x40F7B6 ?connectNotify@QObject@@MAEXABVQMetaMethod@@@Z
+  [10] 0x415170 -> 0x40F7C2 ?disconnectNotify@QObject@@MAEXABVQMetaMethod@@@Z
+  [11] 0x415174 -> 0x40E230 sub_40E230
+  [12] 0x415178 -> 0x2E707077 
+  [13] 0x41517C -> 0x657865 
+  [14] 0x415180 -> 0x535057 
+  [15] 0x415184 -> 0x5B202D20 
+  [16] 0x415188 -> 0x0 
+  [17] 0x41518C -> 0x737077 
+  [18] 0x415190 -> 0x5F746868 
+  [19] 0x415194 -> 0x79616C70 
+  [20] 0x415198 -> 0x3A 
+  [21] 0x41519C -> 0x45574F50 
+  [22] 0x4151A0 -> 0x544E5052 
+  [23] 0x4151A4 -> 0x4558452E 
+  [24] 0x4151A8 -> 0x0 
+  [25] 0x4151AC -> 0x65776F50 
+  [26] 0x4151B0 -> 0x696F5072 
+  [27] 0x4151B4 -> 0x746E 
+  [28] 0x4151B8 -> 0x6F50202D 
+  [29] 0x4151BC -> 0x50726577 
+  [30] 0x4151C0 -> 0x746E696F 
+  [31] 0x4151C4 -> 0x0 
+  [32] 0x4151C8 -> 0x74636576 
+  [33] 0x4151CC -> 0x543C726F 
+  [34] 0x4151D0 -> 0x6F74203E 
+  [35] 0x4151D4 -> 0x6F6C206F 
+  [36] 0x4151D8 -> 0x676E 
+  [37] 0x4151DC -> 0x416D08 
+  [38] 0x4151E0 -> 0x40D9B0 sub_40D9B0
+  [39] 0x4151E4 -> 0x407790 sub_407790
+
+=== WpsMonitor::`vftable' ===
+loc=0xFFFFFFFFFFFFFFFF
+
+=== ??_7UIManager@@6B@ ===
+loc=0x41492C
+  [00] 0x41492C -> 0x40F040 sub_40F040
+  [01] 0x414930 -> 0x40F0D0 sub_40F0D0
+  [02] 0x414934 -> 0x40F060 sub_40F060
+  [03] 0x414938 -> 0x407630 sub_407630
+  [04] 0x41493C -> 0x40F7C8 ?event@QObject@@UAE_NPAVQEvent@@@Z
+  [05] 0x414940 -> 0x40F7CE ?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+  [06] 0x414944 -> 0x40F7E6 ?timerEvent@QObject@@MAEXPAVQTimerEvent@@@Z
+  [07] 0x414948 -> 0x40F7B0 ?childEvent@QObject@@MAEXPAVQChildEvent@@@Z
+  [08] 0x41494C -> 0x40F7BC ?customEvent@QObject@@MAEXPAVQEvent@@@Z
+  [09] 0x414950 -> 0x40F7B6 ?connectNotify@QObject@@MAEXABVQMetaMethod@@@Z
+  [10] 0x414954 -> 0x40F7C2 ?disconnectNotify@QObject@@MAEXABVQMetaMethod@@@Z
+  [11] 0x414958 -> 0x416C0C 
+  [12] 0x41495C -> 0x407517 sub_407517
+  [13] 0x414960 -> 0x409CD0 sub_409CD0
+  [14] 0x414964 -> 0x614D4955 
+  [15] 0x414968 -> 0x6567616E 
+  [16] 0x41496C -> 0x553A3A72 
+  [17] 0x414970 -> 0x6E614D49 
+  [18] 0x414974 -> 0x72656761 
+  [19] 0x414978 -> 0x0 
+  [20] 0x41497C -> 0x45544E49 
+  [21] 0x414980 -> 0x54434152 
+  [22] 0x414984 -> 0x5F455649 
+  [23] 0x414988 -> 0x49564544 
+  [24] 0x41498C -> 0x4543 
+  [25] 0x414990 -> 0x74616C70 
+  [26] 0x414994 -> 0x6D726F66 
+  [27] 0x414998 -> 0x0 
+  [28] 0x41499C -> 0x4350 
+  [29] 0x4149A0 -> 0x614D4955 
+  [30] 0x4149A4 -> 0x6567616E 
+  [31] 0x4149A8 -> 0x6E3A3A72 
+  [32] 0x4149AC -> 0x6669746F 
+  [33] 0x4149B0 -> 0x49734A79 
+  [34] 0x4149B4 -> 0x6F666E 
+  [35] 0x4149B8 -> 0x3A3A 
+  [36] 0x4149BC -> 0x495F4449 
+  [37] 0x4149C0 -> 0x5F4D4554 
+  [38] 0x4149C4 -> 0x424D4F43 
+  [39] 0x4149C8 -> 0x454E49 
+
+=== UIManager::`vftable' ===
+loc=0xFFFFFFFFFFFFFFFF

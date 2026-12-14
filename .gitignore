@@ -1,4 +1,4 @@
-﻿# 大文件和二进制文件
+# 大文件和二进制文件
 *.zip
 *.exe
 *.dll
@@ -13,6 +13,9 @@ obj/
 # 临时文件
 *.log
 *.tmp
+stage2/runtime_*/
+stage2/launch_pids.json
+stage2/fake_server/server_*.txt
 # 系统文件
 Thumbs.db
 .DS_Store

@@ -1,0 +1,27 @@
+NAME 0x414558 ??_7SClient@@6B@
+NAME 0x416A0C ??_R4SClient@@6B@
+NAME 0x416A20 ??_R3SClient@@8
+NAME 0x416A30 ??_R2SClient@@8
+NAME 0x416A3C ??_R1A@?0A@EA@SClient@@8
+NAME 0x420440 ??_R0?AVSClient@@@8
+VTABLE 0x414558 ??_7SClient@@6B@
+  [00] 0x40ECA0 sub_40ECA0
+  [01] 0x40ED20 sub_40ED20
+  [02] 0x40ECC0 sub_40ECC0
+  [03] 0x406440 sub_406440
+  [04] 0x40F7C8 ?event@QObject@@UAE_NPAVQEvent@@@Z
+  [05] 0x40F7CE ?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+  [06] 0x40F7E6 ?timerEvent@QObject@@MAEXPAVQTimerEvent@@@Z
+  [07] 0x40F7B0 ?childEvent@QObject@@MAEXPAVQChildEvent@@@Z
+  [08] 0x40F7BC ?customEvent@QObject@@MAEXPAVQEvent@@@Z
+  [09] 0x40F7B6 ?connectNotify@QObject@@MAEXABVQMetaMethod@@@Z
+  [10] 0x40F7C2 ?disconnectNotify@QObject@@MAEXABVQMetaMethod@@@Z
+  [11] 0x65726170 
+  [12] 0x7420746E 
+  [13] 0x20736968 
+  [14] 0x6469 
+  [15] 0x2E373231 
+  [16] 0x2E302E30 
+  [17] 0x31 
+  [18] 0x6F6C7331 
+  [19] 0x65725F74 
