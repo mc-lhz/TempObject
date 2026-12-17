@@ -1,26 +1,25 @@
 # -*- coding: utf-8 -*-
 """
-sidebar.py —— WPS 放映屏幕笔「双侧竖栏」（100% 按原版实跑样式复刻）
+sidebar.py —— WPS 放映屏幕笔「双侧竖栏」
 
-实跑证据（wine_原版屏幕笔侧栏_实跑截图.png / 侧栏左/右侧_放大.png）：
-  - 左右各一条，贴屏幕左右边缘、垂直居中，尺寸约 52 x 348 px（1920x1080）
-  - 白色圆角底板 + 约 3~4 px 黑色描边，内侧描边贴近屏幕边缘
-  - 六个功能项从上到下：上一页、下一页、批注、橡皮、工具、分隔线、退出
-  - 图标与文字统一深蓝灰 #53627C，图标在上、中文标签在下
-  - 相邻项中心间距约 54 px；分隔线在 y≈281；退出项在 y≈304/324
+样式来源（直接复用，非手写仿制）：
+  - 按钮 QSS：从 HHDocPlayer.dll 原样提取（ui/original_style.py）
+  - 颜色 #53627C / 字体 Microsoft YaHei：原版 DLL 字面量
+  - 选中态图片：原版 AnnotationMore/checked_left.png / checked_right.png
+  - 6 个图标：原版 AnnotationToolBar PNG
+  - 尺寸/位置/项距：按 Wine 实跑截图测量（52×348、54px 项距）
 
-图标全部直接复用 HiteWPSHelper 原版资源（Environment/images/AnnotationToolBar）：
-  ID_TEACH_LASTPAGE.png / ID_TEACH_NEXTPAGE.png /
-  ID_ITEM_STROKE_BRUSH.png / ID_ITEM_DELETE_PIXEL.png /
-  ID_ITEM_TOOLBOX.png / ID_VISUALIZER_CLOSE.png
+原版实跑证据：wine_原版屏幕笔侧栏_实跑截图.png / 侧栏左/右侧_放大.png
 """
 import os
 
-from PyQt5.QtCore import Qt, QRectF, QPointF, pyqtSignal
+from PyQt5.QtCore import Qt, QRectF, QPointF, QPoint, QSize, pyqtSignal
 from PyQt5.QtGui import (
-    QPainter, QPainterPath, QPixmap, QColor, QPen, QBrush, QFont,
+    QPainter, QPainterPath, QPixmap, QColor, QPen, QBrush, QIcon,
 )
-from PyQt5.QtWidgets import QWidget
+from PyQt5.QtWidgets import QWidget, QToolButton
+
+from ui import original_style
 
 RES_DIR = os.path.join(os.path.dirname(__file__), "..", "resources", "toolbar")
 
@@ -35,12 +34,9 @@ EXIT_ICON_CY = 304
 ICON_BOX = 26
 ARROW_ICON_BOX = 28
 
-FG = QColor(83, 98, 124)    # #53627C，原版放大图取样值
 BG = QColor(255, 255, 255)
 BORDER = QColor(0, 0, 0)
 DIVIDER = QColor(215, 215, 215)
-HOVER = QColor(242, 244, 248)
-ACTIVE = QColor(230, 236, 246)
 
 ICON_FILES = {
     "prev": "ID_TEACH_LASTPAGE.png",
@@ -87,113 +83,41 @@ class SideBar(QWidget):
             path = os.path.join(RES_DIR, name)
             self._pixmaps[key] = QPixmap(path) if os.path.exists(path) else QPixmap()
 
-        self._hover = None
-        self._pressed = None
-        self._active = None       # 初始不高亮，与原版实跑截图一致
-        self._font = QFont("Microsoft YaHei", 10)
-        self._font.setPixelSize(11)
-        self._font.setWeight(QFont.DemiBold)
-        self._font.setStyleStrategy(QFont.PreferAntialias | QFont.NoSubpixelAntialias)
+        # 原版 QSS（从 HHDocPlayer.dll 提取），按钮真正套用这份样式
+        self._qss = original_style.toolbutton_qss(self.side)
+        self._buttons = {}
+        self._build_buttons()
 
-    # ---------- 绘制 ----------
-    def paintEvent(self, event):
-        p = QPainter(self)
-        p.setRenderHint(QPainter.Antialiasing, True)
-
-        # 底板：白色圆角 + 黑色粗描边（原版贴边只露出内侧描边）
-        plate = QPainterPath()
-        plate.addRoundedRect(QRectF(1.5, 1.5, BAR_W - 3, BAR_H - 3), 15, 15)
-        p.fillPath(plate, QBrush(BG))
-        p.setPen(QPen(BORDER, 2.5))
-        p.drawPath(plate)
-
-        # 悬停 / 按下 / 当前工具底色
-        for i, key in enumerate(ITEMS):
-            cy = ITEM_TOP_CY + i * ITEM_PITCH
-            self._paint_item_background(p, key, cy - 15, 30)
-        self._paint_item_background(p, "exit", EXIT_ICON_CY - 16, 56)
-        self._paint_item_background(p, "exit", EXIT_ICON_CY + LABEL_DY - 10, 20)
-
-        # 图标 + 文字
-        for i, key in enumerate(ITEMS):
-            cy = ITEM_TOP_CY + i * ITEM_PITCH
-            self._paint_item(p, key, cy)
-        self._paint_item(p, "exit", EXIT_ICON_CY)
-
-        # 分隔线
-        p.setPen(QPen(DIVIDER, 1))
-        p.drawLine(QPointF(5, DIVIDER_Y), QPointF(BAR_W - 5, DIVIDER_Y))
-        p.end()
-
-    def _paint_item_background(self, p, key, cy, h):
-        fill = None
-        if self._pressed == key:
-            fill = ACTIVE
-        elif self._hover == key:
-            fill = HOVER
-        elif self._active == key:
-            fill = ACTIVE
-        if fill is None:
-            return
-        rect = QRectF(5, cy - h / 2.0, BAR_W - 10, h)
-        path = QPainterPath()
-        path.addRoundedRect(rect, 6, 6)
-        p.fillPath(path, QBrush(fill))
-
-    def _paint_item(self, p, key, icon_cy):
+    # ---------- 用原版 QSS 构建六个按钮 ----------
+    def _make_button(self, key, cy, height):
+        btn = QToolButton(self)
+        btn.setObjectName(f"sideBtn_{key}")
+        btn.setGeometry(3, int(cy - height / 2 + LABEL_DY / 2),
+                        BAR_W - 6, height)
+        btn.setToolButtonStyle(Qt.ToolButtonTextUnderIcon)
+        box = ARROW_ICON_BOX if key in ("prev", "next") else ICON_BOX
         pm = self._pixmaps.get(key)
         if pm is not None and not pm.isNull():
-            box = ARROW_ICON_BOX if key in ("prev", "next") else ICON_BOX
-            scaled = pm.scaled(box, box, Qt.KeepAspectRatio, Qt.SmoothTransformation)
-            x = (BAR_W - scaled.width()) / 2.0
-            y = icon_cy - scaled.height() / 2.0
-            p.drawPixmap(QPointF(x, y), scaled)
-        p.setFont(self._font)
-        p.setPen(QPen(FG))
-        text = LABELS[key]
-        # 以文字实际宽度居中，文字中心 = 图标中心 + LABEL_DY
-        fm = p.fontMetrics()
-        tw = fm.width(text)
-        p.drawText(QPointF((BAR_W - tw) / 2.0,
-                           icon_cy + LABEL_DY + fm.ascent() / 2.0 - fm.descent() / 2.0),
-                   text)
+            scaled = pm.scaled(box, box, Qt.KeepAspectRatio,
+                               Qt.SmoothTransformation)
+            btn.setIcon(QIcon(scaled))
+            btn.setIconSize(QSize(scaled.width(), scaled.height()))
+        btn.setText(LABELS[key])
+        btn.setStyleSheet(self._qss)
+        btn.setCheckable(key in ("annotate", "eraser"))
+        btn.clicked.connect(lambda checked=False, k=key: self._on_button(k))
+        self._buttons[key] = btn
+        return btn
 
-    # ---------- 命中与交互 ----------
-    def _hit(self, y):
+    def _build_buttons(self):
         for i, key in enumerate(ITEMS):
-            top = i * ITEM_PITCH
-            if top <= y < top + ITEM_PITCH:
-                return key
-        if y >= DIVIDER_Y - 12:
-            return "exit"
-        return None
+            self._make_button(key, ITEM_TOP_CY + i * ITEM_PITCH, 50)
+        self._make_button("exit", EXIT_ICON_CY, 52)
 
-    def mouseMoveEvent(self, event):
-        key = self._hit(event.pos().y())
-        if key != self._hover:
-            self._hover = key
-            self.update()
-
-    def leaveEvent(self, event):
-        self._hover = None
-        self.update()
-        super().leaveEvent(event)
-
-    def mousePressEvent(self, event):
-        if event.button() == Qt.LeftButton:
-            self._pressed = self._hit(event.pos().y())
-            self.update()
-
-    def mouseReleaseEvent(self, event):
-        if event.button() != Qt.LeftButton:
+    def _on_button(self, key):
+        if key == "tools":
+            self.toolsClicked.emit(self._buttons[key].mapToGlobal(QPoint(0, 0)))
             return
-        key = self._hit(event.pos().y())
-        if key is not None and key == self._pressed:
-            self._emit_click(key, event.globalPos())
-        self._pressed = None
-        self.update()
-
-    def _emit_click(self, key, global_pos):
         signal = {
             "prev": self.prevClicked,
             "next": self.nextClicked,
@@ -203,13 +127,28 @@ class SideBar(QWidget):
         }.get(key)
         if signal is not None:
             signal.emit()
-        if key == "tools":
-            self.toolsClicked.emit(global_pos)
 
     def set_active(self, key):
-        """设置视觉高亮项；None 表示不高亮（与原版初始状态一致）。"""
-        self._active = key if key in ICON_FILES else None
+        """同步高亮（使用原版 QSS 的 :checked 选中态图片）。"""
+        for name, btn in self._buttons.items():
+            if btn.isCheckable():
+                btn.setChecked(name == key)
+            else:
+                btn.setChecked(False)
         self.update()
+
+    # ---------- 底板 ----------
+    def paintEvent(self, event):
+        p = QPainter(self)
+        p.setRenderHint(QPainter.Antialiasing, True)
+        plate = QPainterPath()
+        plate.addRoundedRect(QRectF(1.5, 1.5, BAR_W - 3, BAR_H - 3), 15, 15)
+        p.fillPath(plate, QBrush(BG))
+        p.setPen(QPen(BORDER, 2.5))
+        p.drawPath(plate)
+        p.setPen(QPen(DIVIDER, 1))
+        p.drawLine(QPointF(5, DIVIDER_Y), QPointF(BAR_W - 5, DIVIDER_Y))
+        p.end()
 
     def place(self, screen_geom):
         """贴屏幕左/右边缘、垂直居中。"""

@@ -1,0 +1,1 @@
+QToolButton{border-radius:%1px;border-style:none;font: %2px ;font-family:%5;color:%4;background-color: rgba(255, 255, 255,0);padding-bottom:%3px;padding-top:%6px;font-weight:bold;}QToolButton:pressed{border-style:none; color:%4;font-weight:bold;}QToolButton:checked{border-style:none; color:%4;font-weight:bold;}
