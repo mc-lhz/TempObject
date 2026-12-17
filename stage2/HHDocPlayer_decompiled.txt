@@ -1,0 +1,2417 @@
+
+====================================================================================================
+// ??0HHDocPlayer@@QAE@PAVQWidget@@@Z @ 0x100072C0
+HHDocPlayer *__thiscall HHDocPlayer::HHDocPlayer(HHDocPlayer *this, struct QWidget *a2)
+{
+  _BYTE v4[16]; // [esp+Ch] [ebp-20h] BYREF
+  HHDocPlayer *v5; // [esp+1Ch] [ebp-10h]
+  int v6; // [esp+28h] [ebp-4h]
+
+  v5 = this;
+  QWidget::QWidget(a2, 0);
+  v6 = 0;
+  *(_DWORD *)this = &HHDocPlayer::`vftable'{for `QObject'};
+  *((_DWORD *)this + 2) = &HHDocPlayer::`vftable'{for `QPaintDevice'};
+  *((_DWORD *)this + 6) = 0;
+  *((_DWORD *)this + 7) = 0;
+  *((_DWORD *)this + 8) = 0;
+  *((_DWORD *)this + 9) = 0;
+  *((_DWORD *)this + 10) = 0;
+  *((_DWORD *)this + 11) = 0;
+  *((_DWORD *)this + 12) = 0;
+  *((_DWORD *)this + 13) = 0;
+  *((_DWORD *)this + 14) = 0;
+  *((_DWORD *)this + 15) = 0;
+  *((_DWORD *)this + 16) = 0;
+  *((_DWORD *)this + 17) = 0;
+  *((_DWORD *)this + 18) = 0;
+  *((_DWORD *)this + 19) = 0;
+  *((_DWORD *)this + 20) = 0;
+  *((_DWORD *)this + 21) = 0;
+  *((_DWORD *)this + 22) = 0;
+  *((_DWORD *)this + 23) = 0;
+  *((_DWORD *)this + 24) = 0;
+  *((_DWORD *)this + 25) = 0;
+  *((_DWORD *)this + 26) = 0;
+  *((_DWORD *)this + 27) = 0;
+  *((_DWORD *)this + 28) = 0;
+  *((_DWORD *)this + 29) = 0;
+  *((_DWORD *)this + 30) = 0;
+  QString::QString((HHDocPlayer *)((char *)this + 124));
+  QString::QString((HHDocPlayer *)((char *)this + 128));
+  *((_DWORD *)this + 33) = 0;
+  *((_DWORD *)this + 34) = 0;
+  *((_DWORD *)this + 35) = 0;
+  *((_DWORD *)this + 36) = 0;
+  *((_DWORD *)this + 37) = 0;
+  *((_DWORD *)this + 38) = 0;
+  *((_DWORD *)this + 39) = 0;
+  *((_DWORD *)this + 40) = 0;
+  QRect::QRect((HHDocPlayer *)((char *)this + 164));
+  *((_WORD *)this + 90) = 256;
+  *((_BYTE *)this + 182) = 0;
+  *((_DWORD *)this + 46) = QString::fromAscii_helper("HiClass", 7);
+  *((_DWORD *)this + 47) = QString::fromAscii_helper("HiteWPSHelper", 13);
+  *((_DWORD *)this + 48) = QString::fromAscii_helper("ID_APP_ASSISTANT", 16);
+  *((_DWORD *)this + 49) = 44;
+  *((_BYTE *)this + 200) = 0;
+  *((_DWORD *)this + 51) = QMapDataBase::shared_null;
+  QByteArray::QByteArray((HHDocPlayer *)((char *)this + 208));
+  *((_DWORD *)this + 53) = 0;
+  *((_DWORD *)this + 54) = -1;
+  *((_DWORD *)this + 55) = 0;
+  *((_DWORD *)this + 56) = 0;
+  *((_WORD *)this + 114) = 0;
+  *((_DWORD *)this + 58) = 0;
+  *((_DWORD *)this + 59) = QMapDataBase::shared_null;
+  LOBYTE(v6) = 8;
+  *((_BYTE *)this + 240) = 1;
+  QRect::QRect((HHDocPlayer *)((char *)this + 244));
+  QRect::QRect((HHDocPlayer *)((char *)this + 260));
+  QObject::tr(&a2, "ID_VISUALIZER_CLOSE", 0, -1);
+  QString::~QString((QString *)&a2);
+  QVariant::QVariant((QVariant *)v4, *((_BYTE *)this + 182));
+  LOBYTE(v6) = 9;
+  QObject::setProperty(QCoreApplication::self, "UseOnTopWinFlg", (const struct QVariant *)v4);
+  LOBYTE(v6) = 8;
+  QVariant::~QVariant((QVariant *)v4);
+  QVariant::QVariant((QVariant *)v4, 0);
+  LOBYTE(v6) = 10;
+  QObject::setProperty(QCoreApplication::self, "AppExit", (const struct QVariant *)v4);
+  QVariant::~QVariant((QVariant *)v4);
+  dword_100929B4 = hhHidTouchInit(0, 0, 0, 0);
+  return v5;
+}
+
+====================================================================================================
+// ??1HHDocPlayer@@UAE@XZ @ 0x10007680
+void __thiscall HHDocPlayer::~HHDocPlayer(HHDocPlayer *this)
+{
+  int v2; // ecx
+  int v3; // esi
+  int *v4; // eax
+  int v5; // edi
+  const char *v6; // ecx
+  int v7; // eax
+  int v8; // eax
+  int v9; // ecx
+  int v10; // esi
+  int *v11; // eax
+  int v12; // edi
+  const char *v13; // ecx
+  int v14; // eax
+  int v15; // eax
+  int v16; // eax
+  HHDocPlayer *v17; // ebx
+  void (__thiscall ***v18)(_DWORD, int); // ecx
+  void (__thiscall ***v19)(_DWORD, int); // ecx
+  const char *v20; // [esp-8h] [ebp-78h] BYREF
+  _DWORD v21[5]; // [esp-4h] [ebp-74h] BYREF
+  _BYTE v22[16]; // [esp+10h] [ebp-60h] BYREF
+  _BYTE v23[8]; // [esp+20h] [ebp-50h] BYREF
+  _BYTE v24[8]; // [esp+28h] [ebp-48h] BYREF
+  _BYTE v25[12]; // [esp+30h] [ebp-40h] BYREF
+  int v26; // [esp+3Ch] [ebp-34h] BYREF
+  int v27; // [esp+40h] [ebp-30h] BYREF
+  _BYTE v28[4]; // [esp+44h] [ebp-2Ch] BYREF
+  int v29; // [esp+48h] [ebp-28h] BYREF
+  int v30; // [esp+4Ch] [ebp-24h] BYREF
+  _BYTE v31[4]; // [esp+50h] [ebp-20h] BYREF
+  _BYTE v32[4]; // [esp+54h] [ebp-1Ch] BYREF
+  int v33; // [esp+58h] [ebp-18h] BYREF
+  int v34; // [esp+5Ch] [ebp-14h] BYREF
+  HHDocPlayer *v35; // [esp+60h] [ebp-10h]
+
+  v35 = this;
+  v2 = *((_DWORD *)this + 20);
+  v21[0] = v25;
+  *(_DWORD *)v35 = &HHDocPlayer::`vftable'{for `QObject'};
+  *((_DWORD *)this + 2) = &HHDocPlayer::`vftable'{for `QPaintDevice'};
+  LOBYTE(v30) = 32;
+  LOBYTE(v29) = 32;
+  v3 = *(_DWORD *)(QWidget::pos(v2, v21[0]) + 4);
+  v4 = (int *)QWidget::pos(*((_DWORD *)this + 20), v24);
+  v21[0] = 5;
+  v20 = "%1,%2";
+  v5 = *v4;
+  v34 = QString::fromAscii_helper("%1,%2");
+  ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, v30);
+  v21[0] = 0;
+  v20 = v6;
+  ((void (__thiscall *)(const char **, int))QChar::QChar)(&v20, v29);
+  v21[0] = 0;
+  v20 = (const char *)QString::number(&v26, v3, 10);
+  v7 = QString::number(&v27, v5, 10);
+  v8 = QString::arg(v7, v28, v20);
+  QString::arg(&v34, v31, v8);
+  QString::~QString((QString *)&v34);
+  QString::~QString((QString *)v28);
+  QString::~QString((QString *)&v27);
+  QString::~QString((QString *)&v26);
+  v21[0] = v24;
+  LOBYTE(v26) = 32;
+  v9 = *((_DWORD *)v35 + 21);
+  LOBYTE(v27) = 32;
+  v10 = *(_DWORD *)(QWidget::pos(v9, v24) + 4);
+  v11 = (int *)QWidget::pos(*((_DWORD *)v35 + 21), v25);
+  v21[0] = 5;
+  v20 = "%1,%2";
+  v12 = *v11;
+  v34 = QString::fromAscii_helper("%1,%2");
+  ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, v26);
+  v21[0] = 0;
+  v20 = v13;
+  ((void (__thiscall *)(const char **, int))QChar::QChar)(&v20, v27);
+  v21[0] = 0;
+  v20 = (const char *)QString::number(&v30, v10, 10);
+  v14 = QString::number(&v29, v12, 10);
+  v15 = QString::arg(v14, v28, v20);
+  QString::arg(&v34, v32, v15);
+  QString::~QString((QString *)&v34);
+  QString::~QString((QString *)v28);
+  QString::~QString((QString *)&v29);
+  QString::~QString((QString *)&v30);
+  QVariant::QVariant((QVariant *)v23, (const struct QString *)v31);
+  v34 = QString::fromAscii_helper("leftLaunchToolBar", 17);
+  sub_10004DC0(&v34, v23);
+  QString::~QString((QString *)&v34);
+  QVariant::~QVariant((QVariant *)v23);
+  QVariant::QVariant((QVariant *)v22, (const struct QString *)v32);
+  v16 = QString::fromAscii_helper("rightLaunchToolBar", 18);
+  v17 = v35;
+  v33 = v16;
+  sub_10004DC0(&v33, v22);
+  QString::~QString((QString *)&v33);
+  QVariant::~QVariant((QVariant *)v22);
+  v18 = *((void (__thiscall ****)(_DWORD, int))v17 + 12);
+  if ( v18 )
+  {
+    (**v18)(v18, 1);
+    *((_DWORD *)v17 + 12) = 0;
+  }
+  v19 = *((void (__thiscall ****)(_DWORD, int))v17 + 11);
+  if ( v19 )
+  {
+    (**v19)(v19, 1);
+    *((_DWORD *)v17 + 11) = 0;
+  }
+  hhHidTouchFree(dword_100929B4);
+  QString::~QString((QString *)v32);
+  QString::~QString((QString *)v31);
+  sub_10019BF0((char *)v17 + 236);
+  QByteArray::~QByteArray((HHDocPlayer *)((char *)v17 + 208));
+  sub_10019BF0((char *)v17 + 204);
+  QString::~QString((HHDocPlayer *)((char *)v17 + 192));
+  QString::~QString((HHDocPlayer *)((char *)v17 + 188));
+  QString::~QString((HHDocPlayer *)((char *)v17 + 184));
+  QString::~QString((HHDocPlayer *)((char *)v17 + 128));
+  QString::~QString((HHDocPlayer *)((char *)v17 + 124));
+  QWidget::~QWidget(v17);
+}
+
+====================================================================================================
+// ?initUI@HHDocPlayer@@QAEXABVQString@@0AB_J@Z @ 0x1000D720
+void __thiscall HHDocPlayer::initUI(HHDocPlayer *this, const struct QString *a2, const struct QString *a3, __int64 *a4)
+{
+  HHDocPlayer *v4; // edi
+  QMessageLogger *v5; // eax
+  int v6; // eax
+  const __int64 *v7; // ebx
+  int v8; // eax
+  int v9; // eax
+  int v10; // eax
+  HHDocPlayer *v11; // esi
+  _BYTE v12[20]; // [esp+10h] [ebp-28h] BYREF
+  _BYTE v13[4]; // [esp+24h] [ebp-14h] BYREF
+  HHDocPlayer *v14; // [esp+28h] [ebp-10h]
+  int v15; // [esp+34h] [ebp-4h]
+
+  v4 = this;
+  v14 = this;
+  v5 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v12,
+         "MainUI\\HHDocPlayer.cpp",
+         164,
+         "void __thiscall HHDocPlayer::initUI(const class QString &,const class QString &,const __int64 &)");
+  v6 = QMessageLogger::info(v5);
+  v7 = a4;
+  v15 = 0;
+  v8 = QDebug::operator<<(v6, "HHDocPlayer::initUI", a2, a3, *(_DWORD *)a4, *((_DWORD *)a4 + 1));
+  v9 = QDebug::operator<<(v8);
+  v10 = QDebug::operator<<(v9);
+  QDebug::operator<<(v10);
+  v15 = -1;
+  QDebug::~QDebug((QDebug *)v13);
+  v4 = (HHDocPlayer *)((char *)v4 + 124);
+  QString::operator=(v4, a2);
+  v11 = v14;
+  HHDocPlayer::initConfig(v14);
+  HHDocPlayer::initPlugins(v11);
+  HHDocPlayer::initPenTypeKey2Value(v11);
+  HHDocPlayer::initCanvas(v11, v7);
+  sub_1000D870(&a4, v4, (char *)v11 + 44);
+  if ( *(_DWORD *)(*(_DWORD *)a3 + 4) )
+  {
+    QString::operator=((char *)v11 + 128, a3);
+    HHDocPlayer::initSecondCanvas(v11);
+    sub_1000D870(&a3, (char *)v11 + 128, (char *)v11 + 48);
+  }
+  HHDocPlayer::initCloudManager(v11);
+  HHDocPlayer::initActionManager(v11);
+  HHDocPlayer::setSwitchModuleActionMgr(v11);
+  HHDocPlayer::initToolBar(v11);
+  HHDocPlayer::checkToolsInstall(v11);
+}
+
+====================================================================================================
+// ?updateScreens@HHDocPlayer@@QAEXABVQRect@@0_N@Z @ 0x10015790
+void __thiscall HHDocPlayer::updateScreens(HHDocPlayer *this, const struct QRect *a2, const struct QRect *a3, int a4)
+{
+  const struct QRect *v4; // ebx
+  const struct QRect *v5; // edi
+  QMessageLogger *v6; // eax
+  int v7; // eax
+  int v8; // eax
+  HHDocPlayer *v9; // ecx
+  char v10; // al
+  __int128 v11; // xmm0
+  int v12; // [esp-10h] [ebp-48h]
+  int v13; // [esp-Ch] [ebp-44h] BYREF
+  const struct QRect *v14; // [esp-8h] [ebp-40h]
+  int v15; // [esp-4h] [ebp-3Ch]
+  int v16; // [esp+0h] [ebp-38h]
+  int v17; // [esp+4h] [ebp-34h]
+  _BYTE v18[24]; // [esp+10h] [ebp-28h] BYREF
+  HHDocPlayer *v19; // [esp+28h] [ebp-10h]
+  int v20; // [esp+34h] [ebp-4h]
+
+  v19 = this;
+  v15 = a4;
+  v4 = a3;
+  v5 = a2;
+  v14 = a3;
+  v6 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v18,
+         "MainUI\\HHDocPlayer.cpp",
+         189,
+         "void __thiscall HHDocPlayer::updateScreens(const class QRect &,const class QRect &,bool)");
+  v7 = QMessageLogger::info(v6);
+  v20 = 0;
+  v12 = *(_DWORD *)QDebug::operator<<(v7, "HHDocPlayer::updateScreens", v14, v15, v16, v17);
+  ++*(_DWORD *)(v12 + 12);
+  operator<<(&v13, v12);
+  v8 = operator<<(&a3, v14);
+  LOBYTE(v20) = 1;
+  QDebug::operator<<(v8);
+  QDebug::~QDebug((QDebug *)&a3);
+  v20 = -1;
+  QDebug::~QDebug((QDebug *)&a2);
+  v9 = v19;
+  v10 = a4;
+  *(_OWORD *)((char *)v19 + 244) = *(_OWORD *)v5;
+  v11 = *(_OWORD *)v4;
+  *((_BYTE *)v9 + 240) = v10;
+  *(_OWORD *)((char *)v9 + 260) = v11;
+  HHDocPlayer::updateUIGeometry(v9);
+}
+
+====================================================================================================
+// ?updateUIGeometry@HHDocPlayer@@QAEXXZ @ 0x10016390
+void __thiscall HHDocPlayer::updateUIGeometry(QWidget **this)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  QRect *v4; // ecx
+  QRect *v5; // ecx
+  int v6; // eax
+  __int128 v7; // xmm0
+  QWidget *v8; // ecx
+  QWidget *v9; // ecx
+  QVariant *v10; // eax
+  bool v11; // al
+  bool v12; // bl
+  QWidget *v13; // ecx
+  int v14; // esi
+  int v15; // eax
+  QRect *v16; // ecx
+  int v17; // edi
+  int v18; // eax
+  HHDocPlayer *v19; // ebx
+  int v20; // edi
+  int v21; // esi
+  int v22; // esi
+  int v23; // eax
+  QWidget *v24; // ecx
+  _BYTE v25[4]; // [esp+10h] [ebp-30h] BYREF
+  _BYTE v26[16]; // [esp+14h] [ebp-2Ch] BYREF
+  _DWORD v27[2]; // [esp+24h] [ebp-1Ch] BYREF
+  HHDocPlayer *v28; // [esp+2Ch] [ebp-14h]
+  _BYTE v29[4]; // [esp+30h] [ebp-10h] BYREF
+  int v30; // [esp+3Ch] [ebp-4h]
+
+  v28 = (HHDocPlayer *)this;
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v25,
+         "MainUI\\HHDocPlayer.cpp",
+         1702,
+         "void __thiscall HHDocPlayer::updateUIGeometry(void)");
+  v3 = QMessageLogger::info(v2);
+  v30 = 0;
+  QDebug::operator<<(v3, "HHDocPlayer::updateUIGeometry");
+  v30 = -1;
+  QDebug::~QDebug((QDebug *)v29);
+  if ( QRect::isValid((QRect *)(this + 65)) )
+  {
+    v4 = (QRect *)(this + 61);
+    if ( *((_BYTE *)this + 240) )
+    {
+      QRect::height(v4);
+      QRect::width((QRect *)(this + 61));
+      QRect::width((QRect *)(this + 65));
+      QRect::top((QRect *)(this + 61));
+      v5 = (QRect *)(this + 61);
+    }
+    else
+    {
+      QRect::height(v4);
+      QRect::width((QRect *)(this + 61));
+      QRect::width((QRect *)(this + 65));
+      QRect::top((QRect *)(this + 65));
+      v5 = (QRect *)(this + 65);
+    }
+    v6 = QRect::left(v5);
+    v7 = *(_OWORD *)QRect::QRect((QRect *)v26, v6);
+  }
+  else
+  {
+    v7 = *(_OWORD *)(this + 61);
+  }
+  *(_OWORD *)(this + 41) = v7;
+  QWidget::setGeometry((QWidget *)this, (const struct QRect *)(this + 41));
+  if ( *(this + 20) )
+    sub_1001BD80(this + 41);
+  if ( *(this + 21) )
+    sub_1001BD80(this + 41);
+  if ( *(this + 22) )
+    sub_1001BD80(this + 41);
+  if ( *(this + 23) )
+    sub_1001BD80(this + 41);
+  v8 = *(this + 13);
+  if ( v8 )
+    QWidget::setGeometry(v8, (const struct QRect *)(this + 61));
+  v9 = *(this + 14);
+  if ( v9 )
+    QWidget::setGeometry(v9, (const struct QRect *)(this + 65));
+  HHDocPlayer::updateToolbarPos((HHDocPlayer *)this);
+  HHDocPlayer::updatePopupPos((HHDocPlayer *)this);
+  v10 = (QVariant *)QObject::property(QCoreApplication::self, v26, "frameOpenShowTips");
+  v30 = 1;
+  v11 = QVariant::toBool(v10);
+  v30 = -1;
+  v12 = v11;
+  QVariant::~QVariant((QVariant *)v26);
+  if ( v12 )
+  {
+    v13 = *(this + 34);
+    if ( v13 )
+    {
+      v14 = QWidget::height(v13);
+      v15 = QRect::height((QRect *)(this + 61));
+      v16 = (QRect *)(this + 61);
+      v17 = (v15 - v14) / 2;
+      v18 = QRect::top(v16);
+      v19 = v28;
+      v20 = v18 + v17;
+      v21 = QWidget::width(*((QWidget **)v28 + 34));
+      v22 = (QRect::width((HHDocPlayer *)((char *)v19 + 244)) - v21) / 2;
+      v23 = QRect::x((HHDocPlayer *)((char *)v19 + 244));
+      v24 = *((QWidget **)v19 + 34);
+      v27[0] = v22 + v23;
+      v27[1] = v20;
+      QWidget::move(v24, (const struct QPoint *)v27);
+    }
+  }
+}
+
+====================================================================================================
+// ?setCanvasGmy@HHDocPlayer@@QAEXABVQRect@@0@Z @ 0x1000E780
+void __thiscall HHDocPlayer::setCanvasGmy(QWidget **this, const struct QRect *a2, const struct QRect *a3)
+{
+  QRect *v4; // ebx
+  QMessageLogger *v5; // eax
+  int v6; // eax
+  int v7; // eax
+  const struct QSize *v8; // eax
+  int v9; // eax
+  const struct QSize *v10; // eax
+  QRect *v11; // ebx
+  int v12; // eax
+  const struct QSize *v13; // eax
+  int v14; // eax
+  const struct QSize *v15; // eax
+  int v16; // [esp-10h] [ebp-54h]
+  QWidget **v17; // [esp-8h] [ebp-4Ch] BYREF
+  const struct QRect *v18; // [esp-4h] [ebp-48h]
+  int v19; // [esp+0h] [ebp-44h]
+  _BYTE v20[20]; // [esp+10h] [ebp-34h] BYREF
+  _BYTE v21[8]; // [esp+24h] [ebp-20h] BYREF
+  _BYTE v22[8]; // [esp+2Ch] [ebp-18h] BYREF
+  _BYTE v23[4]; // [esp+34h] [ebp-10h] BYREF
+  int v24; // [esp+40h] [ebp-4h]
+
+  v18 = a3;
+  v4 = a2;
+  v17 = this;
+  v5 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v20,
+         "MainUI\\HHDocPlayer.cpp",
+         2951,
+         "void __thiscall HHDocPlayer::setCanvasGmy(const class QRect &,const class QRect &)");
+  v6 = QMessageLogger::info(v5);
+  v24 = 0;
+  v16 = *(_DWORD *)QDebug::operator<<(v6, "HHDocPlayer::setCanvasGmy");
+  ++*(_DWORD *)(v16 + 12);
+  operator<<(&v17, v16);
+  operator<<(&a2, v17);
+  QDebug::~QDebug((QDebug *)&a2);
+  v24 = -1;
+  QDebug::~QDebug((QDebug *)v23);
+  v18 = (const struct QRect *)QRect::height(v4);
+  v7 = QRect::width(v4);
+  v8 = QSize::QSize((QSize *)v22, v7, v19);
+  QWidget::setFixedSize(*(this + 6), v8);
+  if ( QRect::isValid((QRect *)(this + 65)) )
+  {
+    v18 = (const struct QRect *)QRect::height(v4);
+    v9 = QRect::width(v4) - 1;
+  }
+  else
+  {
+    v18 = (const struct QRect *)QRect::height(v4);
+    v9 = QRect::width(v4);
+  }
+  v10 = QSize::QSize((QSize *)v22, v9, v19);
+  QWidget::setFixedSize(*(this + 13), v10);
+  QWidget::setGeometry(*(this + 6), v4);
+  QWidget::setGeometry(*(this + 13), v4);
+  QWidget::activateWindow(*(this + 13));
+  if ( *(this + 7) )
+  {
+    v11 = a3;
+    v18 = (const struct QRect *)QRect::height(a3);
+    v12 = QRect::width(v11);
+    v13 = QSize::QSize((QSize *)v22, v12, v19);
+    QWidget::setFixedSize(*(this + 7), v13);
+    v18 = (const struct QRect *)QRect::height(v11);
+    v14 = QRect::width(v11);
+    v15 = QSize::QSize((QSize *)v21, v14, v19);
+    QWidget::setFixedSize(*(this + 14), v15);
+    QWidget::setGeometry(*(this + 7), v11);
+    QWidget::setGeometry(*(this + 14), v11);
+  }
+}
+
+====================================================================================================
+// ?switchChangeCanvasGmy@HHDocPlayer@@QAEXABVQRect@@@Z @ 0x10014670
+void __thiscall HHDocPlayer::switchChangeCanvasGmy(QWidget **this, const struct QRect *a2)
+{
+  QMessageLogger *v3; // eax
+  int v4; // eax
+  _BYTE v5[20]; // [esp+8h] [ebp-24h] BYREF
+  _BYTE v6[4]; // [esp+1Ch] [ebp-10h] BYREF
+  int v7; // [esp+28h] [ebp-4h]
+
+  v3 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v5,
+         "MainUI\\HHDocPlayer.cpp",
+         2978,
+         "void __thiscall HHDocPlayer::switchChangeCanvasGmy(const class QRect &)");
+  v4 = QMessageLogger::info(v3);
+  v7 = 0;
+  QDebug::operator<<(v4, "HHDocPlayer::switchChangeCanvasGmy");
+  v7 = -1;
+  QDebug::~QDebug((QDebug *)v6);
+  QWidget::setGeometry(*(this + 6), a2);
+  QWidget::setGeometry(*(this + 13), a2);
+  HHDocPlayer::updateToolbarPos((HHDocPlayer *)this);
+  HHDocPlayer::updatePopupPos((HHDocPlayer *)this);
+}
+
+====================================================================================================
+// ?showCanvas@HHDocPlayer@@QAEXABVQString@@_N@Z @ 0x1000FCF0
+void __thiscall HHDocPlayer::showCanvas(HHDocPlayer *this, const struct QString *a2, int a3)
+{
+  QMessageLogger *v4; // eax
+  int v5; // eax
+  int v6; // eax
+  int v7; // eax
+  int v8; // eax
+  const struct QMapNodeBase *v9; // esi
+  const struct QMapNodeBase *Node; // eax
+  int v11; // eax
+  _BYTE v12[20]; // [esp+10h] [ebp-2Ch] BYREF
+  HHDocPlayer *v13; // [esp+24h] [ebp-18h]
+  _BYTE v14[4]; // [esp+28h] [ebp-14h] BYREF
+  _BYTE v15[4]; // [esp+2Ch] [ebp-10h] BYREF
+  int v16; // [esp+38h] [ebp-4h]
+
+  v13 = this;
+  v4 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v12,
+         "MainUI\\HHDocPlayer.cpp",
+         1438,
+         "void __thiscall HHDocPlayer::showCanvas(const class QString &,bool)");
+  v5 = QMessageLogger::info(v4);
+  v16 = 0;
+  v6 = QDebug::operator<<(v5, "HHDocPlayer::showCanvas");
+  v7 = QDebug::operator<<(v6);
+  QDebug::operator<<(v7);
+  v16 = -1;
+  QDebug::~QDebug((QDebug *)v14);
+  v8 = *((_DWORD *)this + 59);
+  if ( *(_DWORD *)(v8 + 12) )
+    v9 = *(const struct QMapNodeBase **)(v8 + 20);
+  else
+    v9 = (const struct QMapNodeBase *)(v8 + 8);
+  if ( v9 != (const struct QMapNodeBase *)(v8 + 8) )
+  {
+    while ( 1 )
+    {
+      QString::QString((QString *)v15, (const struct QMapNodeBase *)((char *)v9 + 12));
+      v16 = 1;
+      if ( (unsigned __int8)operator==(v15, a2) )
+        break;
+      Node = QMapNodeBase::nextNode(v9);
+      v16 = -1;
+      v9 = Node;
+      QString::~QString((QString *)v15);
+      if ( v9 == (const struct QMapNodeBase *)(*((_DWORD *)v13 + 59) + 8) )
+        return;
+    }
+    v11 = (*(int (__thiscall **)(_DWORD *))(**((_DWORD **)v9 + 4) + 12))(*((_DWORD **)v9 + 4));
+    if ( v11 )
+      (*(void (__thiscall **)(int, int))(*(_DWORD *)v11 + 44))(v11, a3);
+    QString::~QString((QString *)v15);
+  }
+}
+
+====================================================================================================
+// ?setToolBarParent@HHDocPlayer@@AAEX_NABVQString@@@Z @ 0x1000F3F0
+void __thiscall HHDocPlayer::setToolBarParent(HHDocPlayer *this, bool a2, const struct QString *a3)
+{
+  QMessageLogger *v4; // eax
+  int v5; // eax
+  int v6; // eax
+  int v7; // eax
+  void (__stdcall *v8)(_DWORD, _DWORD); // esi
+  int v9; // ecx
+  int v10; // ecx
+  int v11; // ecx
+  QWidget *v12; // ecx
+  QWidget *v13; // ecx
+  int v14; // ecx
+  QWidget *v15; // ecx
+  QWidget *v16; // ecx
+  int v17; // [esp-4h] [ebp-38h]
+  _BYTE v18[20]; // [esp+10h] [ebp-24h] BYREF
+  _BYTE v19[4]; // [esp+24h] [ebp-10h] BYREF
+  int v20; // [esp+30h] [ebp-4h]
+
+  v4 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v18,
+         "MainUI\\HHDocPlayer.cpp",
+         634,
+         "void __thiscall HHDocPlayer::setToolBarParent(bool,const class QString &)");
+  v5 = QMessageLogger::info(v4);
+  v20 = 0;
+  v6 = QDebug::operator<<(v5, "HHDocPlayer::setToolBarParent");
+  v7 = QDebug::operator<<(v6);
+  QDebug::operator<<(v7);
+  v20 = -1;
+  QDebug::~QDebug((QDebug *)v19);
+  if ( !QRect::isValid((HHDocPlayer *)((char *)this + 260))
+    || QRect::isValid((HHDocPlayer *)((char *)this + 260)) && *((_DWORD *)this + 58) == 3 )
+  {
+    v8 = (void (__stdcall *)(_DWORD, _DWORD))QWidget::setParent;
+    QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 20) + 20) + 8));
+    QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 21) + 20) + 8));
+    QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 22) + 20) + 8));
+    QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 24) + 20) + 8));
+LABEL_16:
+    v9 = *((_DWORD *)this + 25);
+LABEL_17:
+    v8(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(v9 + 20) + 8));
+    goto LABEL_18;
+  }
+  if ( QRect::isValid((HHDocPlayer *)((char *)this + 260)) && *((_DWORD *)this + 58) == 2 )
+  {
+    v8 = (void (__stdcall *)(_DWORD, _DWORD))QWidget::setParent;
+    QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 20) + 20) + 8));
+    QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 21) + 20) + 8));
+    QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 22) + 20) + 8));
+    QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 24) + 20) + 8));
+    QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 25) + 20) + 8));
+    v9 = *((_DWORD *)this + 23);
+    if ( !v9 )
+      goto LABEL_18;
+    goto LABEL_17;
+  }
+  v8 = (void (__stdcall *)(_DWORD, _DWORD))QWidget::setParent;
+  v17 = *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 20) + 20) + 8);
+  if ( !*((_BYTE *)this + 240) )
+  {
+    QWidget::setParent(*((_DWORD *)this + 14), v17);
+    QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 21) + 20) + 8));
+    QWidget::setParent(*((_DWORD *)this + 14), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 22) + 20) + 8));
+    v11 = *((_DWORD *)this + 23);
+    if ( v11 )
+      QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(v11 + 20) + 8));
+    QWidget::setParent(*((_DWORD *)this + 14), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 24) + 20) + 8));
+    goto LABEL_16;
+  }
+  QWidget::setParent(*((_DWORD *)this + 13), v17);
+  QWidget::setParent(*((_DWORD *)this + 14), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 21) + 20) + 8));
+  QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 22) + 20) + 8));
+  v10 = *((_DWORD *)this + 23);
+  if ( v10 )
+    QWidget::setParent(*((_DWORD *)this + 14), *(_DWORD *)(*(_DWORD *)(v10 + 20) + 8));
+  QWidget::setParent(*((_DWORD *)this + 13), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 24) + 20) + 8));
+  QWidget::setParent(*((_DWORD *)this + 14), *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 25) + 20) + 8));
+LABEL_18:
+  if ( a2 )
+  {
+    QWidget::show(*((QWidget **)this + 22));
+    QWidget::show(*((QWidget **)this + 24));
+    QWidget::show(*((QWidget **)this + 25));
+    if ( *((_DWORD *)this + 23) )
+    {
+      if ( !QRect::isValid((HHDocPlayer *)((char *)this + 260)) || *((_DWORD *)this + 58) == 3 )
+      {
+        QWidget::hide(*((QWidget **)this + 23));
+        sub_1001A770(*((_DWORD *)this + 23));
+      }
+      else
+      {
+        QWidget::show(*((QWidget **)this + 23));
+      }
+    }
+    v12 = *((QWidget **)this + 21);
+    if ( v12 )
+    {
+      QWidget::hide(v12);
+      sub_1001A770(*((_DWORD *)this + 21));
+    }
+    v13 = *((QWidget **)this + 20);
+    if ( v13 )
+    {
+      QWidget::hide(v13);
+      v14 = *((_DWORD *)this + 20);
+LABEL_32:
+      sub_1001A770(v14);
+    }
+  }
+  else
+  {
+    QWidget::show(*((QWidget **)this + 20));
+    QWidget::show(*((QWidget **)this + 21));
+    v15 = *((QWidget **)this + 22);
+    if ( v15 )
+    {
+      QWidget::hide(v15);
+      sub_1001A770(*((_DWORD *)this + 22));
+    }
+    v16 = *((QWidget **)this + 23);
+    if ( v16 )
+    {
+      QWidget::hide(v16);
+      v14 = *((_DWORD *)this + 23);
+      goto LABEL_32;
+    }
+  }
+  HHDocPlayer::updatePopupPos(this);
+}
+
+====================================================================================================
+// ?showToolBar@HHDocPlayer@@AAEX_N@Z @ 0x100101E0
+void __thiscall HHDocPlayer::showToolBar(HHDocPlayer *this, int a2)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  int v4; // eax
+  _BYTE v5[20]; // [esp+Ch] [ebp-24h] BYREF
+  _BYTE v6[4]; // [esp+20h] [ebp-10h] BYREF
+  int v7; // [esp+2Ch] [ebp-4h]
+
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v5,
+         "MainUI\\HHDocPlayer.cpp",
+         886,
+         "void __thiscall HHDocPlayer::showToolBar(bool)");
+  v3 = QMessageLogger::info(v2);
+  v7 = 0;
+  v4 = QDebug::operator<<(v3, "HHDocPlayer::showToolBar");
+  QDebug::operator<<(v4);
+  v7 = -1;
+  QDebug::~QDebug((QDebug *)v6);
+  sub_1001BDA0(1, a2);
+  sub_10020D10(1, a2);
+  sub_1001BDA0(1, a2);
+  sub_10020D10(1, a2);
+}
+
+====================================================================================================
+// ?hideToolBar@HHDocPlayer@@AAEXXZ @ 0x10009D40
+void __thiscall HHDocPlayer::hideToolBar(HHDocPlayer *this)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  QWidget *v4; // ecx
+  QWidget *v5; // ecx
+  QWidget *v6; // ecx
+  QWidget *v7; // ecx
+  QWidget *v8; // ecx
+  QWidget *v9; // ecx
+  _BYTE v10[20]; // [esp+Ch] [ebp-24h] BYREF
+  _BYTE v11[4]; // [esp+20h] [ebp-10h] BYREF
+  int v12; // [esp+2Ch] [ebp-4h]
+
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v10,
+         "MainUI\\HHDocPlayer.cpp",
+         464,
+         "void __thiscall HHDocPlayer::hideToolBar(void)");
+  v3 = QMessageLogger::info(v2);
+  v12 = 0;
+  QDebug::operator<<(v3, "HHDocPlayer::hideToolBar");
+  v12 = -1;
+  QDebug::~QDebug((QDebug *)v11);
+  v4 = *((QWidget **)this + 20);
+  if ( v4 )
+  {
+    QWidget::hide(v4);
+    sub_1001A770(*((_DWORD *)this + 20));
+  }
+  v5 = *((QWidget **)this + 21);
+  if ( v5 )
+  {
+    QWidget::hide(v5);
+    sub_1001A770(*((_DWORD *)this + 21));
+  }
+  v6 = *((QWidget **)this + 24);
+  if ( v6 )
+    QWidget::hide(v6);
+  v7 = *((QWidget **)this + 25);
+  if ( v7 )
+    QWidget::hide(v7);
+  v8 = *((QWidget **)this + 22);
+  if ( v8 )
+  {
+    QWidget::hide(v8);
+    sub_1001A770(*((_DWORD *)this + 22));
+  }
+  v9 = *((QWidget **)this + 23);
+  if ( v9 )
+  {
+    QWidget::hide(v9);
+    sub_1001A770(*((_DWORD *)this + 23));
+  }
+}
+
+====================================================================================================
+// ?setDoubleBtnVisible@HHDocPlayer@@AAEXXZ @ 0x1000EA40
+void __thiscall HHDocPlayer::setDoubleBtnVisible(QWidget **this)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  int v4; // eax
+  QWidget *v5; // ecx
+  QWidget *v6; // ecx
+  QJsonValue *v7; // eax
+  QJsonValue *v8; // eax
+  HHDocPlayer *v9; // ebx
+  int v10; // edi
+  int v11; // ecx
+  int v12; // esi
+  int v13; // eax
+  int v14; // esi
+  int v15; // edi
+  int v16; // ecx
+  QWidget *v17; // ecx
+  QWidget *v18; // ecx
+  int v19; // [esp-10h] [ebp-60h]
+  int v20; // [esp-Ch] [ebp-5Ch] BYREF
+  int v21; // [esp-8h] [ebp-58h] BYREF
+  _DWORD v22[5]; // [esp-4h] [ebp-54h] BYREF
+  char v23[4]; // [esp+10h] [ebp-40h] BYREF
+  _BYTE v24[16]; // [esp+14h] [ebp-3Ch] BYREF
+  _BYTE v25[8]; // [esp+24h] [ebp-2Ch] BYREF
+  char v26[4]; // [esp+2Ch] [ebp-24h] BYREF
+  int v27; // [esp+30h] [ebp-20h] BYREF
+  HHDocPlayer *v28; // [esp+34h] [ebp-1Ch]
+  int v29; // [esp+38h] [ebp-18h] BYREF
+  int v30; // [esp+3Ch] [ebp-14h] BYREF
+  int v31; // [esp+40h] [ebp-10h] BYREF
+  int v32; // [esp+4Ch] [ebp-4h]
+
+  v28 = (HHDocPlayer *)this;
+  v22[0] = *(this + 58);
+  v21 = (int)(this + 65);
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v23,
+         "MainUI\\HHDocPlayer.cpp",
+         753,
+         "void __thiscall HHDocPlayer::setDoubleBtnVisible(void)");
+  v3 = QMessageLogger::info(v2);
+  v32 = 0;
+  v19 = *(_DWORD *)QDebug::operator<<(v3, "HHDocPlayer::setDoubleBtnVisible");
+  ++*(_DWORD *)(v19 + 12);
+  operator<<(&v20, v19);
+  v4 = operator<<(&v29, v21);
+  LOBYTE(v32) = 1;
+  QDebug::operator<<(v4);
+  QDebug::~QDebug((QDebug *)&v29);
+  v32 = -1;
+  QDebug::~QDebug((QDebug *)&v31);
+  if ( *(this + 58) == (QWidget *)3 )
+  {
+    if ( *(this + 26) )
+    {
+      v31 = QString::fromAscii_helper("left", 4);
+      v32 = 2;
+      sub_100216C0(this + 61, &v31);
+      v32 = -1;
+      QString::~QString((QString *)&v31);
+    }
+    if ( *(this + 27) )
+    {
+      v31 = QString::fromAscii_helper("right", 5);
+      v32 = 3;
+      sub_100216C0(this + 65, &v31);
+      v32 = -1;
+      QString::~QString((QString *)&v31);
+    }
+  }
+  else
+  {
+    v5 = *(this + 26);
+    if ( v5 )
+      QWidget::hide(v5);
+    v6 = *(this + 27);
+    if ( v6 )
+      QWidget::hide(v6);
+  }
+  if ( *(this + 58) == (QWidget *)1 )
+  {
+    HHDocPlayer::getPageNumDisplayStr(this, v25);
+    v32 = 4;
+    v31 = QString::fromAscii_helper("curIndex", 8);
+    LOBYTE(v32) = 5;
+    v7 = (QJsonValue *)QJsonObject::value(v25, v24, &v31);
+    LOBYTE(v32) = 6;
+    v30 = QJsonValue::toInt(v7, 0);
+    QJsonValue::~QJsonValue((QJsonValue *)v24);
+    LOBYTE(v32) = 4;
+    QString::~QString((QString *)&v31);
+    v31 = QString::fromAscii_helper("totalCount", 10);
+    LOBYTE(v32) = 7;
+    v8 = (QJsonValue *)QJsonObject::value(v25, v24, &v31);
+    LOBYTE(v32) = 8;
+    v29 = QJsonValue::toInt(v8, 0);
+    QJsonValue::~QJsonValue((QJsonValue *)v24);
+    LOBYTE(v32) = 4;
+    QString::~QString((QString *)&v31);
+    v9 = v28;
+    if ( *((_DWORD *)v28 + 28) )
+    {
+      v22[0] = 5;
+      v31 = QString::fromAscii_helper("%1/%2");
+      LOBYTE(v28) = 32;
+      LOBYTE(v32) = 9;
+      ((void (__thiscall *)(_DWORD *, HHDocPlayer *))QChar::QChar)(v22, v28);
+      v10 = QString::arg(&v31, &v27, v30, 0, 10);
+      v21 = v11;
+      LOBYTE(v28) = 32;
+      v20 = v11;
+      LOBYTE(v32) = 10;
+      ((void (__thiscall *)(int *, HHDocPlayer *))QChar::QChar)(&v20, v28);
+      v21 = 10;
+      ((void (__thiscall *)(int, int *, int, _DWORD))QString::arg)(v10, &v21, v29, 0);
+      sub_1001FD40(v22[0]);
+      QString::~QString((QString *)&v27);
+      LOBYTE(v32) = 4;
+      QString::~QString((QString *)&v31);
+      QWidget::show(*((QWidget **)v9 + 28));
+    }
+    if ( *((_DWORD *)v9 + 29) )
+    {
+      v12 = v30;
+      v22[0] = 5;
+      v30 = QString::fromAscii_helper("%1/%2");
+      LOBYTE(v27) = 32;
+      LOBYTE(v32) = 11;
+      ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v22, v27);
+      v13 = 1;
+      v21 = 10;
+      v14 = v12 - 1;
+      v20 = 0;
+      if ( v14 )
+        v13 = v14;
+      v15 = QString::arg(&v30, v26, v13, v20, v21);
+      v21 = v16;
+      LOBYTE(v27) = 32;
+      v20 = v16;
+      LOBYTE(v32) = 12;
+      ((void (__thiscall *)(int *, int))QChar::QChar)(&v20, v27);
+      v21 = 10;
+      ((void (__thiscall *)(int, int *, int, _DWORD))QString::arg)(v15, &v21, v29, 0);
+      sub_1001FD40(v22[0]);
+      QString::~QString((QString *)v26);
+      LOBYTE(v32) = 4;
+      QString::~QString((QString *)&v30);
+      QWidget::show(*((QWidget **)v9 + 29));
+    }
+    QJsonObject::~QJsonObject((QJsonObject *)v25);
+  }
+  else
+  {
+    v17 = *(this + 28);
+    if ( v17 )
+      QWidget::hide(v17);
+    v18 = *(this + 29);
+    if ( v18 )
+      QWidget::hide(v18);
+  }
+}
+
+====================================================================================================
+// ?initSecondCanvas@HHDocPlayer@@AAEXXZ @ 0x1000BF50
+void __thiscall HHDocPlayer::initSecondCanvas(HHDocPlayer *this)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  int v4; // ecx
+  int v5; // eax
+  int v6; // eax
+  QObject *v7; // eax
+  QObject *v8; // eax
+  int v9; // eax
+  _DWORD *v10; // esi
+  int v11; // eax
+  struct IHHSwitchModuleController *FrameSwitchModuleController; // eax
+  int v13; // [esp+0h] [ebp-38h]
+  _BYTE v14[20]; // [esp+Ch] [ebp-2Ch] BYREF
+  void *Block; // [esp+20h] [ebp-18h] BYREF
+  int v16; // [esp+24h] [ebp-14h] BYREF
+  int v17; // [esp+28h] [ebp-10h] BYREF
+  int v18; // [esp+34h] [ebp-4h]
+
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v14,
+         "MainUI\\HHDocPlayer.cpp",
+         2903,
+         "void __thiscall HHDocPlayer::initSecondCanvas(void)");
+  v3 = QMessageLogger::info(v2);
+  v18 = 0;
+  QDebug::operator<<(v3, "HHDocPlayer::initSecondCanvas");
+  v18 = -1;
+  QDebug::~QDebug((QDebug *)&Block);
+  v4 = *((_DWORD *)this + 10);
+  if ( v4 )
+  {
+    v5 = (*(int (__thiscall **)(int, _DWORD))(*(_DWORD *)v4 + 40))(v4, *((_DWORD *)this + 15));
+    *((_DWORD *)this + 12) = v5;
+    if ( v5 )
+    {
+      v6 = (*(int (__thiscall **)(int))(*(_DWORD *)v5 + 4))(v5);
+      (*(void (__thiscall **)(int, int))(*(_DWORD *)v6 + 28))(v6, 1);
+      (*(void (__thiscall **)(_DWORD, int, int))(**((_DWORD **)this + 12) + 136))(*((_DWORD *)this + 12), 1, 1);
+      v7 = (QObject *)(*(int (__thiscall **)(_DWORD))(**((_DWORD **)this + 12) + 12))(*((_DWORD *)this + 12));
+      *((_DWORD *)this + 14) = v7;
+      if ( v7 )
+      {
+        QObject::installEventFilter(v7);
+        v8 = QAbstractScrollArea::viewport(*((QAbstractScrollArea **)this + 14));
+        QObject::installEventFilter(v8);
+        QWidget::setContextMenuPolicy(*((_DWORD *)this + 14), 3);
+        if ( *((_BYTE *)this + 182) )
+        {
+          v9 = *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 14) + 20) + 8) | 0x4200B;
+        }
+        else
+        {
+          v10 = operator new(0x18u);
+          Block = v10;
+          v18 = 1;
+          QWidget::QWidget(0, 0);
+          *v10 = &QWidget::`vftable';
+          v10[2] = &QWidget::`vftable';
+          v18 = -1;
+          *((_DWORD *)this + 7) = v10;
+          QWidget::setGeometry((QWidget *)v10, (HHDocPlayer *)((char *)this + 260));
+          QWidget::setParent(*((QWidget **)this + 14), *((struct QWidget **)this + 7));
+          v9 = *(_DWORD *)(*(_DWORD *)(*((_DWORD *)this + 14) + 20) + 8) | 0x200B;
+        }
+        QWidget::setWindowFlags(v9);
+      }
+      v17 = QListData::shared_null;
+      v18 = 2;
+      v16 = QString::fromAscii_helper("ID_ITEM_DELETE_PIXEL", 20);
+      LOBYTE(v18) = 3;
+      sub_10007E10(&v16);
+      LOBYTE(v18) = 2;
+      QString::~QString((QString *)&v16);
+      (*(void (__thiscall **)(_DWORD, int *))(**((_DWORD **)this + 12) + 212))(*((_DWORD *)this + 12), &v17);
+      (*(void (__thiscall **)(_DWORD))(**((_DWORD **)this + 12) + 216))(*((_DWORD *)this + 12));
+      v11 = (*(int (__thiscall **)(_DWORD))(**((_DWORD **)this + 12) + 8))(*((_DWORD *)this + 12));
+      if ( v11 )
+      {
+        if ( *((_DWORD *)this + 9) )
+          (*(void (__thiscall **)(int, _DWORD))(*(_DWORD *)v11 + 16))(v11, *((_DWORD *)this + 9));
+      }
+      FrameSwitchModuleController = HHFrameBasementControllerFactory::getFrameSwitchModuleController(this);
+      *((_DWORD *)this + 18) = FrameSwitchModuleController;
+      (*(void (__thiscall **)(struct IHHSwitchModuleController *, _DWORD))(*(_DWORD *)FrameSwitchModuleController + 28))(
+        FrameSwitchModuleController,
+        *((_DWORD *)this + 9));
+      sub_10001250(v13);
+    }
+  }
+}
+
+====================================================================================================
+// ?initToolBar@HHDocPlayer@@AAEXXZ @ 0x1000C3D0
+void __thiscall HHDocPlayer::initToolBar(HHDocPlayer *this)
+{
+  HHDocPlayer *v1; // edi
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  QVariant *v4; // eax
+  int (*v5)(const char *, ...); // ebx
+  int v6; // esi
+  const struct QSize *v7; // eax
+  int v8; // eax
+  const struct QSize *v9; // eax
+  int v10; // eax
+  int v11; // eax
+  int v12; // eax
+  const struct QSize *v13; // eax
+  int v14; // eax
+  const struct QSize *v15; // eax
+  int v16; // eax
+  int v17; // eax
+  int v18; // eax
+  int v19; // eax
+  bool isValid; // al
+  int v21; // eax
+  int v22; // eax
+  int v23; // eax
+  const struct QSize *v24; // eax
+  int v25; // eax
+  const struct QSize *v26; // eax
+  int v27; // eax
+  int v28; // eax
+  const struct QSize *v29; // eax
+  int v30; // eax
+  const struct QSize *v31; // eax
+  int v32; // eax
+  int v33; // eax
+  int v34; // eax
+  void (__thiscall *v35)(QVariant *__hidden); // esi
+  int v36; // eax
+  char *v37; // ebx
+  int v38; // eax
+  HHDocPlayer *v39; // esi
+  int v40; // eax
+  int v41; // eax
+  const struct QSize *v42; // eax
+  int v43; // eax
+  const struct QSize *v44; // eax
+  int v45; // eax
+  int v46; // eax
+  const struct QSize *v47; // eax
+  int v48; // eax
+  const struct QSize *v49; // eax
+  int v50; // eax
+  int v51; // esi
+  int v52; // eax
+  struct QMapNodeBase **v53; // esi
+  struct QMapNodeBase **v54; // esi
+  struct QMapNodeBase **v55; // esi
+  struct QMapNodeBase **v56; // esi
+  int v57; // [esp-4h] [ebp-C4h]
+  int v58; // [esp-4h] [ebp-C4h]
+  int v59; // [esp+0h] [ebp-C0h]
+  int v60; // [esp+0h] [ebp-C0h]
+  _BYTE v61[16]; // [esp+10h] [ebp-B0h] BYREF
+  _BYTE v62[4]; // [esp+20h] [ebp-A0h] BYREF
+  _BYTE v63[16]; // [esp+24h] [ebp-9Ch] BYREF
+  _BYTE v64[8]; // [esp+34h] [ebp-8Ch] BYREF
+  _BYTE v65[4]; // [esp+3Ch] [ebp-84h] BYREF
+  void *Block; // [esp+40h] [ebp-80h] BYREF
+  _BYTE v67[8]; // [esp+44h] [ebp-7Ch] BYREF
+  _BYTE v68[4]; // [esp+4Ch] [ebp-74h] BYREF
+  int v69; // [esp+50h] [ebp-70h] BYREF
+  _BYTE v70[16]; // [esp+54h] [ebp-6Ch] BYREF
+  HHDocPlayer *v71; // [esp+64h] [ebp-5Ch]
+  int v72; // [esp+68h] [ebp-58h] BYREF
+  double v73; // [esp+6Ch] [ebp-54h] BYREF
+  int v74; // [esp+74h] [ebp-4Ch] BYREF
+  struct QMapNodeBase **v75; // [esp+78h] [ebp-48h] BYREF
+  struct QMapNodeBase **v76; // [esp+7Ch] [ebp-44h] BYREF
+  _BYTE v77[8]; // [esp+80h] [ebp-40h] BYREF
+  _BYTE v78[4]; // [esp+88h] [ebp-38h] BYREF
+  int v79; // [esp+8Ch] [ebp-34h] BYREF
+  int v80; // [esp+90h] [ebp-30h] BYREF
+  int v81; // [esp+94h] [ebp-2Ch] BYREF
+  _BYTE v82[8]; // [esp+98h] [ebp-28h] BYREF
+  _BYTE v83[4]; // [esp+A0h] [ebp-20h] BYREF
+  void *v84; // [esp+A4h] [ebp-1Ch] BYREF
+  int v85; // [esp+A8h] [ebp-18h] BYREF
+  struct QMapNodeBase **v86; // [esp+ACh] [ebp-14h] BYREF
+  int v87; // [esp+B0h] [ebp-10h] BYREF
+  int v88; // [esp+BCh] [ebp-4h]
+
+  v1 = this;
+  v71 = this;
+  v74 = 0;
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v62,
+         "MainUI\\HHDocPlayer.cpp",
+         3262,
+         "void __thiscall HHDocPlayer::initToolBar(void)");
+  v3 = QMessageLogger::info(v2);
+  v88 = 0;
+  QDebug::operator<<(v3, "HHDocPlayer::initToolBar");
+  v88 = -1;
+  QDebug::~QDebug((QDebug *)&v84);
+  QObject::tr(&v84, "ID_TEACH_LASTPAGE", 0, -1);
+  QString::~QString((QString *)&v84);
+  QObject::tr(&v84, "ID_TEACH_NEXTPAGE", 0, -1);
+  QString::~QString((QString *)&v84);
+  QObject::tr(&v84, "IDR_ITEM_DELETE", 0, -1);
+  QString::~QString((QString *)&v84);
+  QObject::tr(&v84, "ID_ITEM_PRE_SLIDE", 0, -1);
+  QString::~QString((QString *)&v84);
+  QObject::tr(&v84, "ID_ITEM_NEXT_SLIDE", 0, -1);
+  QString::~QString((QString *)&v84);
+  QObject::tr(&v84, "IDR_ITEM_DELETE", 0, -1);
+  QString::~QString((QString *)&v84);
+  QObject::tr(&v84, "IDR_SETUP", 0, -1);
+  QString::~QString((QString *)&v84);
+  QObject::tr(&v84, "ID_ITEM_TOOLBOX", 0, -1);
+  QString::~QString((QString *)&v84);
+  QObject::tr(&v84, "ID_VISUALIZER_ANNOTATION", 0, -1);
+  QString::~QString((QString *)&v84);
+  v4 = (QVariant *)QObject::property(QCoreApplication::self, v63, "scalefactor");
+  v88 = 1;
+  v73 = QVariant::toDouble(v4, nullptr);
+  QVariant::~QVariant((QVariant *)v63);
+  v81 = QListData::shared_null;
+  v5 = QString::fromAscii_helper;
+  v88 = 2;
+  v87 = QString::fromAscii_helper("ID_VISUALIZER_CLOSE", 19);
+  LOBYTE(v88) = 3;
+  v84 = (void *)QString::fromAscii_helper("ID_Line", 7);
+  LOBYTE(v88) = 4;
+  v79 = QString::fromAscii_helper("ID_ITEM_TOOLBOX", 15);
+  LOBYTE(v88) = 5;
+  v69 = QString::fromAscii_helper("IDR_ITEM_DELETE:groupBtn", 24);
+  LOBYTE(v88) = 6;
+  Block = (void *)QString::fromAscii_helper("ID_ITEM_STROKE_SMOOTH:groupBtn", 30);
+  LOBYTE(v88) = 7;
+  v80 = QString::fromAscii_helper("ID_TEACH_NEXTPAGE", 17);
+  LOBYTE(v88) = 8;
+  v74 = QString::fromAscii_helper("ID_TEACH_LASTPAGE", 17);
+  LOBYTE(v88) = 9;
+  sub_10007E10(&v74);
+  sub_10007E10(&v80);
+  sub_10007E10(&Block);
+  sub_10007E10(&v69);
+  sub_10007E10(&v79);
+  sub_10007E10(&v84);
+  sub_10007E10(&v87);
+  QString::~QString((QString *)&v74);
+  QString::~QString((QString *)&v80);
+  QString::~QString((QString *)&Block);
+  QString::~QString((QString *)&v69);
+  QString::~QString((QString *)&v79);
+  QString::~QString((QString *)&v84);
+  QString::~QString((QString *)&v87);
+  v85 = QMapDataBase::shared_null;
+  LOBYTE(v88) = 10;
+  v6 = (int)(v73 * 48.0);
+  v7 = QSize::QSize((QSize *)v83, v6, v6);
+  QVariant::QVariant((QVariant *)v77, v7);
+  LOBYTE(v88) = 11;
+  v87 = QString::fromAscii_helper("MinSize", 7);
+  LOBYTE(v88) = 12;
+  v8 = sub_100018E0(&v87);
+  QVariant::operator=(v8, v77);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 10;
+  QVariant::~QVariant((QVariant *)v77);
+  v9 = QSize::QSize((QSize *)v83, v6, (int)(v73 * 334.0));
+  QVariant::QVariant((QVariant *)v77, v9);
+  LOBYTE(v88) = 13;
+  v87 = QString::fromAscii_helper("MaxSize", 7);
+  LOBYTE(v88) = 14;
+  v10 = sub_100018E0(&v87);
+  QVariant::operator=(v10, v77);
+  QString::~QString((QString *)&v87);
+  QVariant::~QVariant((QVariant *)v77);
+  v86 = (struct QMapNodeBase **)QMapDataBase::shared_null;
+  LOBYTE(v88) = 15;
+  QVariant::QVariant((QVariant *)v82, (const struct QStringList *)&v81);
+  LOBYTE(v88) = 16;
+  v87 = QString::fromAscii_helper("IDList", 6);
+  LOBYTE(v88) = 17;
+  v11 = sub_100018E0(&v87);
+  QVariant::operator=(v11, v82);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v82);
+  QVariant::QVariant((QVariant *)v82, 3);
+  LOBYTE(v88) = 18;
+  v87 = QString::fromAscii_helper("ButtonStyle", 11);
+  LOBYTE(v88) = 19;
+  v12 = sub_100018E0(&v87);
+  QVariant::operator=(v12, v82);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v82);
+  v13 = QSize::QSize((QSize *)v83, v6, (int)(v73 * 54.0));
+  QVariant::QVariant((QVariant *)v77, v13);
+  LOBYTE(v88) = 20;
+  v87 = QString::fromAscii_helper("buttonSize", 10);
+  LOBYTE(v88) = 21;
+  v14 = sub_100018E0(&v87);
+  QVariant::operator=(v14, v77);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v77);
+  v15 = QSize::QSize((QSize *)v83, (int)(v73 * 23.0), (int)(v73 * 23.0));
+  QVariant::QVariant((QVariant *)v77, v15);
+  LOBYTE(v88) = 22;
+  v87 = QString::fromAscii_helper("iconSize", 8);
+  LOBYTE(v88) = 23;
+  v16 = sub_100018E0(&v87);
+  QVariant::operator=(v16, v77);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v77);
+  QVariant::QVariant((QVariant *)v82, "imageDir:/AnnotationMore/checked_left.png");
+  LOBYTE(v88) = 24;
+  v87 = QString::fromAscii_helper("checkedImg", 10);
+  LOBYTE(v88) = 25;
+  v17 = sub_100018E0(&v87);
+  QVariant::operator=(v17, v82);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v82);
+  QVariant::QVariant((QVariant *)v82, "imageDir:/AnnotationMore/ID_POPUPBTN_LEFT.png");
+  LOBYTE(v88) = 26;
+  v87 = QString::fromAscii_helper("popupBtnImg", 11);
+  LOBYTE(v88) = 27;
+  v18 = sub_100018E0(&v87);
+  QVariant::operator=(v18, v82);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v82);
+  QVariant::QVariant(v82, &v86);
+  LOBYTE(v88) = 28;
+  v87 = QString::fromAscii_helper("ToolBarInfo", 11);
+  LOBYTE(v88) = 29;
+  v19 = sub_100018E0(&v87);
+  QVariant::operator=(v19, v82);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v82);
+  v84 = (char *)v1 + 260;
+  isValid = QRect::isValid((HHDocPlayer *)((char *)v1 + 260));
+  QVariant::QVariant((QVariant *)v77, isValid);
+  LOBYTE(v88) = 30;
+  v87 = QString::fromAscii_helper("ToolBarStyle", 12);
+  LOBYTE(v88) = 31;
+  v21 = sub_100018E0(&v87);
+  QVariant::operator=(v21, v77);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v77);
+  v87 = QString::fromAscii_helper("leftlaunchToolBar", 17);
+  LOBYTE(v88) = 32;
+  *((_DWORD *)v1 + 20) = HHDocPlayer::createLaunchToolBar((int)&v87, (int)&v85, nullptr);
+  LOBYTE(v88) = 15;
+  QString::~QString((QString *)&v87);
+  QVariant::QVariant((QVariant *)v77, "imageDir:/AnnotationMore/ID_POPUPBTN_RIGHT.png");
+  LOBYTE(v88) = 33;
+  v87 = QString::fromAscii_helper("popupBtnImg", 11);
+  LOBYTE(v88) = 34;
+  v22 = sub_100018E0(&v87);
+  QVariant::operator=(v22, v77);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v77);
+  QVariant::QVariant(v77, &v86);
+  LOBYTE(v88) = 35;
+  v87 = QString::fromAscii_helper("ToolBarInfo", 11);
+  LOBYTE(v88) = 36;
+  v23 = sub_100018E0(&v87);
+  QVariant::operator=(v23, v77);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v77);
+  v87 = QString::fromAscii_helper("rightlaunchToolBar", 18);
+  LOBYTE(v88) = 37;
+  *((_DWORD *)v1 + 21) = HHDocPlayer::createLaunchToolBar((int)&v87, (int)&v85, nullptr);
+  LOBYTE(v88) = 15;
+  QString::~QString((QString *)&v87);
+  v80 = (int)(v73 * 60.0);
+  v24 = QSize::QSize((QSize *)v78, v80, v80);
+  QVariant::QVariant((QVariant *)v67, v24);
+  LOBYTE(v88) = 38;
+  v87 = QString::fromAscii_helper("MinSize", 7);
+  LOBYTE(v88) = 39;
+  v25 = sub_100018E0(&v87);
+  QVariant::operator=(v25, v67);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v67);
+  v26 = QSize::QSize((QSize *)v78, (int)(v73 * 300.0), v80);
+  QVariant::QVariant((QVariant *)v67, v26);
+  LOBYTE(v88) = 40;
+  v87 = QString::fromAscii_helper("MaxSize", 7);
+  LOBYTE(v88) = 41;
+  v27 = sub_100018E0(&v87);
+  QVariant::operator=(v27, v67);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v67);
+  QVariant::QVariant((QVariant *)v77, 3);
+  LOBYTE(v88) = 42;
+  v87 = QString::fromAscii_helper("ButtonStyle", 11);
+  LOBYTE(v88) = 43;
+  v28 = sub_100018E0(&v87);
+  QVariant::operator=(v28, v77);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v77);
+  v79 = (int)(v73 * 72.0);
+  v29 = QSize::QSize((QSize *)v68, v79, v80);
+  QVariant::QVariant((QVariant *)v64, v29);
+  LOBYTE(v88) = 44;
+  v87 = QString::fromAscii_helper("buttonSize", 10);
+  LOBYTE(v88) = 45;
+  v30 = sub_100018E0(&v87);
+  QVariant::operator=(v30, v64);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v64);
+  v69 = (int)(v73 * 28.0);
+  v31 = QSize::QSize((QSize *)v65, v69, v69);
+  QVariant::QVariant((QVariant *)v70, v31);
+  LOBYTE(v88) = 46;
+  v87 = QString::fromAscii_helper("iconSize", 8);
+  LOBYTE(v88) = 47;
+  v32 = sub_100018E0(&v87);
+  QVariant::operator=(v32, v70);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v70);
+  QVariant::QVariant((QVariant *)v70, "imageDir:/AnnotationMore/checked_hor.png");
+  LOBYTE(v88) = 48;
+  v87 = QString::fromAscii_helper("checkedImg", 10);
+  LOBYTE(v88) = 49;
+  v33 = sub_100018E0(&v87);
+  QVariant::operator=(v33, v70);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v70);
+  QVariant::QVariant((QVariant *)v70, "imageDir:/AnnotationMore/ID_POPUPBTN_HOR.png");
+  LOBYTE(v88) = 50;
+  v87 = QString::fromAscii_helper("popupBtnImg", 11);
+  LOBYTE(v88) = 51;
+  v34 = sub_100018E0(&v87);
+  QVariant::operator=(v34, v70);
+  QString::~QString((QString *)&v87);
+  v35 = QVariant::~QVariant;
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v70);
+  QVariant::QVariant(v70, &v86);
+  LOBYTE(v88) = 52;
+  v87 = QString::fromAscii_helper("ToolBarInfo", 11);
+  LOBYTE(v88) = 53;
+  v36 = sub_100018E0(&v87);
+  QVariant::operator=(v36, v70);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 15;
+  QVariant::~QVariant((QVariant *)v70);
+  v87 = QString::fromAscii_helper("horlaunchToolBar", 16);
+  LOBYTE(v88) = 54;
+  *((_DWORD *)v1 + 22) = HHDocPlayer::createLaunchToolBar((int)&v87, (int)&v85, (void *)1);
+  LOBYTE(v88) = 15;
+  QString::~QString((QString *)&v87);
+  v87 = QString::fromAscii_helper("HLayout", 7);
+  LOBYTE(v88) = 55;
+  sub_1001C480(&v87);
+  LOBYTE(v88) = 15;
+  QString::~QString((QString *)&v87);
+  if ( QRect::isValid((HHDocPlayer *)((char *)v1 + 260)) )
+  {
+    v87 = QString::fromAscii_helper("horlaunchToolBar2", 17);
+    LOBYTE(v88) = 56;
+    *((_DWORD *)v1 + 23) = HHDocPlayer::createLaunchToolBar((int)&v87, (int)&v85, (void *)1);
+    LOBYTE(v88) = 15;
+    QString::~QString((QString *)&v87);
+    v87 = QString::fromAscii_helper("HLayout", 7);
+    LOBYTE(v88) = 57;
+    sub_1001C480(&v87);
+    LOBYTE(v88) = 15;
+    QString::~QString((QString *)&v87);
+    sub_1001BC90((char *)v1 + 260);
+    v37 = (char *)v1 + 244;
+    sub_1001BC90((char *)v1 + 244);
+    Block = operator new(0x40u);
+    LOBYTE(v88) = 58;
+    v87 = QString::fromAscii_helper("leftSwitchBtn", 13);
+    v57 = *((_DWORD *)v1 + 13);
+    LOBYTE(v88) = 59;
+    v74 = 1;
+    *((_DWORD *)v1 + 26) = sub_10021160((char *)v1 + 244, &v87, v57);
+    v88 = 15;
+    QString::~QString((QString *)&v87);
+    sub_10007130(&v87, *((_DWORD *)v1 + 26), (char)sub_10029770, 0, v1, HHDocPlayer::slotSwitchBtnClicked, 0, 0);
+    QMetaObject::Connection::~Connection((QMetaObject::Connection *)&v87);
+    Block = operator new(0x40u);
+    LOBYTE(v88) = 61;
+    v87 = QString::fromAscii_helper("rightSwitchBtn", 14);
+    LOBYTE(v88) = 62;
+    v74 = 2;
+    v38 = sub_10021160(v84, &v87, *((_DWORD *)v71 + 13));
+    v39 = v71;
+    v88 = 15;
+    *((_DWORD *)v71 + 27) = v38;
+    QString::~QString((QString *)&v87);
+    sub_10007130(&v84, *((_DWORD *)v39 + 27), (char)sub_10029770, 0, v39, HHDocPlayer::slotSwitchBtnClicked, 0, 0);
+    QMetaObject::Connection::~Connection((QMetaObject::Connection *)&v84);
+    v84 = operator new(0x40u);
+    LOBYTE(v88) = 64;
+    v87 = QString::fromAscii_helper("leftLabel", 9);
+    v1 = v71;
+    LOBYTE(v88) = 65;
+    v74 = 4;
+    *((_DWORD *)v1 + 28) = sub_1001F7D0(v37, &v87, *((_DWORD *)v71 + 13));
+    v88 = 15;
+    QString::~QString((QString *)&v87);
+    v84 = operator new(0x40u);
+    v5 = QString::fromAscii_helper;
+    LOBYTE(v88) = 67;
+    v87 = QString::fromAscii_helper("rightLabel", 10);
+    v58 = *((_DWORD *)v1 + 14);
+    LOBYTE(v88) = 68;
+    v74 = 8;
+    *((_DWORD *)v1 + 29) = sub_1001F7D0((char *)v1 + 260, &v87, v58);
+    v88 = 15;
+    QString::~QString((QString *)&v87);
+    v35 = QVariant::~QVariant;
+  }
+  v72 = QListData::shared_null;
+  LOBYTE(v88) = 70;
+  v84 = (void *)v5("ID_TEACH_NEXTPAGE", 17);
+  LOBYTE(v88) = 71;
+  v87 = v5("ID_TEACH_LASTPAGE", 17);
+  LOBYTE(v88) = 72;
+  sub_10007E10(&v87);
+  sub_10007E10(&v84);
+  QString::~QString((QString *)&v87);
+  QString::~QString((QString *)&v84);
+  v75 = (struct QMapNodeBase **)QMapDataBase::shared_null;
+  LOBYTE(v88) = 73;
+  QVariant::QVariant((QVariant *)v70, (const struct QStringList *)&v72);
+  LOBYTE(v88) = 74;
+  v87 = v5("IDList", 6);
+  LOBYTE(v88) = 75;
+  v40 = sub_100018E0(&v87);
+  QVariant::operator=(v40, v70);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 73;
+  v35((QVariant *)v70);
+  QVariant::QVariant((QVariant *)v61, 3);
+  LOBYTE(v88) = 76;
+  v87 = v5("ButtonStyle", 11);
+  LOBYTE(v88) = 77;
+  v41 = sub_100018E0(&v87);
+  QVariant::operator=(v41, v61);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 73;
+  v35((QVariant *)v61);
+  v42 = QSize::QSize((QSize *)v65, v79, v80);
+  QVariant::QVariant((QVariant *)v61, v42);
+  LOBYTE(v88) = 78;
+  v87 = v5("buttonSize", 10);
+  LOBYTE(v88) = 79;
+  v43 = sub_100018E0(&v87);
+  QVariant::operator=(v43, v61);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 73;
+  v35((QVariant *)v61);
+  v44 = QSize::QSize((QSize *)v68, v69, v69);
+  QVariant::QVariant((QVariant *)v61, v44);
+  LOBYTE(v88) = 80;
+  v87 = v5("iconSize", 8);
+  LOBYTE(v88) = 81;
+  v45 = sub_100018E0(&v87);
+  QVariant::operator=(v45, v61);
+  QString::~QString((QString *)&v87);
+  v35((QVariant *)v61);
+  v76 = (struct QMapNodeBase **)QMapDataBase::shared_null;
+  LOBYTE(v88) = 82;
+  QVariant::QVariant(v63, &v75);
+  LOBYTE(v88) = 83;
+  v87 = v5("SlideToolBarInfo", 16);
+  LOBYTE(v88) = 84;
+  v46 = sub_100018E0(&v87);
+  QVariant::operator=(v46, v63);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 82;
+  v35((QVariant *)v63);
+  v47 = QSize::QSize((QSize *)v78, v79, v80);
+  QVariant::QVariant((QVariant *)v63, v47);
+  LOBYTE(v88) = 85;
+  v87 = v5("MinSize", 7);
+  LOBYTE(v88) = 86;
+  v48 = sub_100018E0(&v87);
+  QVariant::operator=(v48, v63);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 82;
+  v35((QVariant *)v63);
+  v49 = QSize::QSize((QSize *)&v73, (int)(v73 * 144.0), v80);
+  QVariant::QVariant((QVariant *)v63, v49);
+  LOBYTE(v88) = 87;
+  v87 = v5("MaxSize", 7);
+  LOBYTE(v88) = 88;
+  v50 = sub_100018E0(&v87);
+  QVariant::operator=(v50, v63);
+  QString::~QString((QString *)&v87);
+  LOBYTE(v88) = 82;
+  v35((QVariant *)v63);
+  v87 = v5("leftslideToolBar", 16);
+  LOBYTE(v88) = 89;
+  *((_DWORD *)v1 + 24) = HHDocPlayer::createPageToolBar(&v87, &v76);
+  LOBYTE(v88) = 82;
+  QString::~QString((QString *)&v87);
+  v87 = v5("rightslideToolBar", 17);
+  LOBYTE(v88) = 90;
+  *((_DWORD *)v1 + 25) = HHDocPlayer::createPageToolBar(&v87, &v76);
+  LOBYTE(v88) = 82;
+  QString::~QString((QString *)&v87);
+  if ( *((_BYTE *)v1 + 182) )
+  {
+    v51 = **((_DWORD **)v1 + 15);
+    v52 = (*(int (__thiscall **)(_DWORD))(**((_DWORD **)v1 + 11) + 112))(*((_DWORD *)v1 + 11));
+    if ( !(*(int (__thiscall **)(_DWORD, int))(v51 + 36))(*((_DWORD *)v1 + 15), v52) )
+      HHDocPlayer::showToolBar(v1, 0);
+  }
+  v53 = v76;
+  LOBYTE(v88) = 91;
+  if ( *v76 )
+  {
+    if ( *v76 == (struct QMapNodeBase *)-1 || _InterlockedExchangeAdd((volatile signed __int32 *)v76, 0xFFFFFFFF) )
+      goto LABEL_13;
+    v53 = v76;
+  }
+  if ( v53[3] )
+  {
+    sub_100021A0();
+    QMapDataBase::freeTree((QMapDataBase *)v53, v53[3], 8);
+  }
+  QMapDataBase::freeData((struct QMapDataBase *)v53);
+LABEL_13:
+  v54 = v75;
+  LOBYTE(v88) = 92;
+  if ( *v75 )
+  {
+    if ( *v75 == (struct QMapNodeBase *)-1 || _InterlockedExchangeAdd((volatile signed __int32 *)v75, 0xFFFFFFFF) )
+      goto LABEL_20;
+    v54 = v75;
+  }
+  if ( v54[3] )
+  {
+    sub_100021A0();
+    QMapDataBase::freeTree((QMapDataBase *)v54, v54[3], 8);
+  }
+  QMapDataBase::freeData((struct QMapDataBase *)v54);
+LABEL_20:
+  sub_10001250(v59);
+  v55 = v86;
+  LOBYTE(v88) = 93;
+  if ( *v86 )
+  {
+    if ( *v86 == (struct QMapNodeBase *)-1 || _InterlockedExchangeAdd((volatile signed __int32 *)v86, 0xFFFFFFFF) )
+      goto LABEL_27;
+    v55 = v86;
+  }
+  if ( v55[3] )
+  {
+    sub_100021A0();
+    QMapDataBase::freeTree((QMapDataBase *)v55, v55[3], 8);
+  }
+  QMapDataBase::freeData((struct QMapDataBase *)v55);
+LABEL_27:
+  v56 = (struct QMapNodeBase **)v85;
+  LOBYTE(v88) = 94;
+  if ( *(_DWORD *)v85 )
+  {
+    if ( *(_DWORD *)v85 == -1 || _InterlockedDecrement((volatile signed __int32 *)v85) )
+      goto LABEL_34;
+    v56 = (struct QMapNodeBase **)v85;
+  }
+  if ( v56[3] )
+  {
+    sub_100021A0();
+    QMapDataBase::freeTree((QMapDataBase *)v56, v56[3], 8);
+  }
+  QMapDataBase::freeData((struct QMapDataBase *)v56);
+LABEL_34:
+  sub_10001250(v60);
+}
+
+====================================================================================================
+// ?createLaunchToolBar@HHDocPlayer@@AAEPAVHHLaunchToolBar@@ABVQString@@ABV?$QMap@VQString@@VQVariant@@@@_N@Z @ 0x100083E0
+QObject *__thiscall HHDocPlayer::createLaunchToolBar(_DWORD *this, const struct QString *a2, int a3, void *Block)
+{
+  char v4; // bl
+  QMessageLogger *v5; // eax
+  int v6; // eax
+  const struct QString *v7; // edi
+  int v8; // eax
+  int v9; // eax
+  QObject *v10; // ebx
+  _DWORD *v11; // edi
+  int v13; // [esp-8h] [ebp-44h]
+  void *v14; // [esp-4h] [ebp-40h]
+  char v15[24]; // [esp+10h] [ebp-2Ch] BYREF
+  char v16[4]; // [esp+28h] [ebp-14h] BYREF
+  _DWORD *v17; // [esp+2Ch] [ebp-10h]
+  int v18; // [esp+38h] [ebp-4h]
+
+  v17 = this;
+  v4 = (char)Block;
+  v14 = Block;
+  v5 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v15,
+         "MainUI\\HHDocPlayer.cpp",
+         3354,
+         "class HHLaunchToolBar *__thiscall HHDocPlayer::createLaunchToolBar(const class QString &,const class QMap<class"
+         " QString,class QVariant> &,bool)");
+  v6 = QMessageLogger::info(v5);
+  v7 = a2;
+  v18 = 0;
+  v8 = QDebug::operator<<(v6, "HHDocPlayer::createLaunchToolBar");
+  v13 = *(_DWORD *)QDebug::operator<<(v8);
+  ++*(_DWORD *)(v13 + 12);
+  v9 = sub_10006560(&Block, v13, v14);
+  LOBYTE(v18) = 1;
+  QDebug::operator<<(v9);
+  QDebug::~QDebug((QDebug *)&Block);
+  v18 = -1;
+  QDebug::~QDebug((QDebug *)v16);
+  Block = operator new(0x90u);
+  v18 = 2;
+  v10 = (QObject *)sub_10019A90(v4, v17);
+  v18 = -1;
+  QObject::setObjectName(v10, v7);
+  v11 = v17;
+  sub_1001A200(v17[16]);
+  sub_1001BF50(v11[17]);
+  sub_1001A890(a3);
+  QObject::installEventFilter(v10);
+  if ( v11[14] )
+    QObject::installEventFilter(v10);
+  sub_10006AD0(&a3, v10, (char)sub_10029100, 0, v11, HHDocPlayer::slotToolBarStyleChanged, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006B50(&a3, v10, (char)sub_10028FC0, 0, v11, HHDocPlayer::slotShowPopupBtn, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006E50(&a3, v10, (char)sub_10028EF0, 0, v11, HHDocPlayer::slotHidePopupBtn, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_100069D0(&a3, v10, (char)sub_10028F90, 0, v11, HHDocPlayer::slotPenInfo, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006A50(&a3, v10, (char)sub_10028F40, 0, v11, HHDocPlayer::slotPenChanged, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006D50(&a3, v10, (char)sub_10029130, 0, v11, HHDocPlayer::slotToolBarBtnToDo, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006C50(&a3, v10, (char)sub_10029040, 0, v11, HHDocPlayer::slotShowToolBoxWidget, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006AD0(&a3, v10, (char)sub_10028F10, 0, v11, HHDocPlayer::slotPenBoxHide, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006BD0(&a3, v10, (char)sub_10029070, 0, v11, &HHDocPlayer::slotToolBarMove, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006DD0(&a3, v10, (char)sub_100291A0, 0, v11, &HHDocPlayer::slotKeyPressed, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006E50(&a3, v10, (char)sub_100291F0, 0, v11, HHDocPlayer::slotToolBarMoved, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006E50(&a3, v10, (char)&loc_100291D0, 0, v11, HHDocPlayer::slotPixelSizeChanged, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006CD0(&a2, v10, (char)sub_10028E60, 0, v11, &HHDocPlayer::slotDoubleModelChange, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a2);
+  return v10;
+}
+
+====================================================================================================
+// ?createPageToolBar@HHDocPlayer@@AAEPAVHHPageToolBar@@ABVQString@@ABV?$QMap@VQString@@VQVariant@@@@@Z @ 0x100087E0
+QObject *__thiscall HHDocPlayer::createPageToolBar(_DWORD *this, const struct QString *a2, int a3)
+{
+  QMessageLogger *v4; // eax
+  int v5; // eax
+  const struct QString *v6; // edi
+  int v7; // eax
+  QObject *v8; // ebx
+  _DWORD *v9; // edi
+  int v11; // [esp-8h] [ebp-48h]
+  int v12; // [esp-4h] [ebp-44h]
+  char v13[20]; // [esp+10h] [ebp-30h] BYREF
+  void *Block; // [esp+24h] [ebp-1Ch]
+  _DWORD *v15; // [esp+28h] [ebp-18h]
+  char v16[4]; // [esp+2Ch] [ebp-14h] BYREF
+  char v17[4]; // [esp+30h] [ebp-10h] BYREF
+  int v18; // [esp+3Ch] [ebp-4h]
+
+  v15 = this;
+  v12 = a3;
+  v4 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v13,
+         "MainUI\\HHDocPlayer.cpp",
+         3384,
+         "class HHPageToolBar *__thiscall HHDocPlayer::createPageToolBar(const class QString &,const class QMap<class QSt"
+         "ring,class QVariant> &)");
+  v5 = QMessageLogger::info(v4);
+  v6 = a2;
+  v18 = 0;
+  v7 = QDebug::operator<<(v5, "HHDocPlayer::createPageToolBar");
+  v11 = *(_DWORD *)QDebug::operator<<(v7);
+  ++*(_DWORD *)(v11 + 12);
+  sub_10006560(v17, v11, v12);
+  QDebug::~QDebug((QDebug *)v17);
+  v18 = -1;
+  QDebug::~QDebug((QDebug *)v16);
+  Block = operator new(0x60u);
+  v18 = 1;
+  v8 = (QObject *)sub_1001FDA0(this);
+  v18 = -1;
+  QObject::setObjectName(v8, v6);
+  v9 = v15;
+  sub_10020390(v15[16]);
+  sub_100209B0(a3);
+  QObject::connect(&a3, v8, "2siganlBtnTo(QString)", v9, "1slotToolBarBtnToDo(QString)", 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a3);
+  sub_10006FB0(&a2, v8, (char)sub_100295D0, 0, v9, &HHDocPlayer::slotKeyPressed, 0, 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&a2);
+  return v8;
+}
+
+====================================================================================================
+// ?showUI@HHDocPlayer@@AAEXXZ @ 0x100102A0
+void __thiscall HHDocPlayer::showUI(HHDocPlayer *this)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  int v4; // eax
+  int v5; // eax
+  QWidget *v6; // ecx
+  QWidget *v7; // ecx
+  QVariant *v8; // eax
+  int v9; // eax
+  int v10; // esi
+  _BYTE v11[20]; // [esp+Ch] [ebp-3Ch] BYREF
+  _BYTE v12[16]; // [esp+20h] [ebp-28h] BYREF
+  _BYTE v13[4]; // [esp+30h] [ebp-18h] BYREF
+  _BYTE v14[8]; // [esp+34h] [ebp-14h] BYREF
+  int v15; // [esp+44h] [ebp-4h]
+
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v11,
+         "MainUI\\HHDocPlayer.cpp",
+         291,
+         "void __thiscall HHDocPlayer::showUI(void)");
+  v3 = QMessageLogger::info(v2);
+  v15 = 0;
+  v4 = QDebug::operator<<(v3, "HHDocPlayer::showUI");
+  QDebug::operator<<(v4);
+  v15 = -1;
+  QDebug::~QDebug((QDebug *)v13);
+  v5 = *((_DWORD *)this + 53);
+  if ( (!v5 || (*(_BYTE *)(*(_DWORD *)(v5 + 20) + 6) & 1) != 0) && *((_BYTE *)this + 161) )
+  {
+    v6 = *((QWidget **)this + 13);
+    if ( v6 )
+    {
+      QWidget::setGeometry(v6, (HHDocPlayer *)((char *)this + 244));
+      QWidget::show(*((QWidget **)this + 13));
+      QWidget::activateWindow(*((QWidget **)this + 13));
+    }
+    v7 = *((QWidget **)this + 14);
+    if ( v7 )
+    {
+      QWidget::setGeometry(v7, (HHDocPlayer *)((char *)this + 260));
+      QWidget::show(*((QWidget **)this + 14));
+      QWidget::activateWindow(*((QWidget **)this + 14));
+    }
+    QString::QString((QString *)v14);
+    v15 = 1;
+    v8 = (QVariant *)QObject::property(QCoreApplication::self, v12, "frameOpenVLayout");
+    LOBYTE(v15) = 2;
+    v9 = QVariant::toInt(v8, nullptr);
+    LOBYTE(v15) = 1;
+    v10 = v9;
+    QVariant::~QVariant((QVariant *)v12);
+    if ( v10 == 1 )
+      QString::operator=("ID_ITEM_VERTICAL");
+    else
+      QString::operator=("ID_ITEM_HORIZONTAL");
+    HHDocPlayer::slotToolBarStyleChanged(this, (const struct QString *)v14);
+    QString::~QString((QString *)v14);
+  }
+}
+
+====================================================================================================
+// ?hideUI@HHDocPlayer@@AAEXXZ @ 0x10009E20
+void __thiscall HHDocPlayer::hideUI(HHDocPlayer *this)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  QWidget *v4; // ecx
+  QWidget *v5; // ecx
+  _BYTE v6[20]; // [esp+8h] [ebp-24h] BYREF
+  _BYTE v7[4]; // [esp+1Ch] [ebp-10h] BYREF
+  int v8; // [esp+28h] [ebp-4h]
+
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v6,
+         "MainUI\\HHDocPlayer.cpp",
+         331,
+         "void __thiscall HHDocPlayer::hideUI(void)");
+  v3 = QMessageLogger::info(v2);
+  v8 = 0;
+  QDebug::operator<<(v3, "HHDocPlayer::hideUI");
+  v8 = -1;
+  QDebug::~QDebug((QDebug *)v7);
+  v4 = *((QWidget **)this + 13);
+  if ( v4 )
+    QWidget::hide(v4);
+  v5 = *((QWidget **)this + 14);
+  if ( v5 )
+    QWidget::hide(v5);
+  HHDocPlayer::hideToolBar(this);
+}
+
+====================================================================================================
+// ?enterTeachMode@HHDocPlayer@@AAEXXZ @ 0x10008F60
+void __thiscall HHDocPlayer::enterTeachMode(HHDocPlayer *this)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  int v4; // eax
+  int v5; // ecx
+  int v6; // eax
+  int v7; // ecx
+  _BYTE v8[24]; // [esp+Ch] [ebp-28h] BYREF
+  _BYTE v9[4]; // [esp+24h] [ebp-10h] BYREF
+  int v10; // [esp+30h] [ebp-4h]
+
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v8,
+         "MainUI\\HHDocPlayer.cpp",
+         201,
+         "void __thiscall HHDocPlayer::enterTeachMode(void)");
+  v3 = QMessageLogger::info(v2);
+  v10 = 0;
+  QDebug::operator<<(v3, "HHDocPlayer::enterTeachMode");
+  v10 = -1;
+  QDebug::~QDebug((QDebug *)v9);
+  HHDocPlayer::setLinkageStatus(this, 2);
+  QTimer::singleShot(30000, this, "1slotLinkageLve()");
+  HHDocPlayer::setGestrue(this);
+  HHDocPlayer::showUI(this);
+  HHDocPlayer::getGlobalPenInfo(this);
+  if ( *((_DWORD *)this + 16) )
+  {
+    v4 = QString::fromAscii_helper("ID_EVENT_APP_START", 18);
+    v5 = (*(int (__thiscall **)(_DWORD, int))(**((_DWORD **)this + 16) + 4))(*((_DWORD *)this + 16), v4);
+    if ( v5 )
+      (*(void (__thiscall **)(int))(*(_DWORD *)v5 + 32))(v5);
+    v6 = QString::fromAscii_helper("ID_ITEM_STROKE_SELECT", 21);
+    v7 = (*(int (__thiscall **)(_DWORD, int))(**((_DWORD **)this + 16) + 4))(*((_DWORD *)this + 16), v6);
+    if ( v7 )
+      (*(void (__thiscall **)(int))(*(_DWORD *)v7 + 32))(v7);
+  }
+  if ( *((_BYTE *)this + 163) )
+    HHDocPlayer::autoSoftwareUpdate(this);
+}
+
+====================================================================================================
+// ?exitTeachMode@HHDocPlayer@@AAEXXZ @ 0x10009450
+void __thiscall HHDocPlayer::exitTeachMode(QWidget **this)
+{
+  QMessageLogger *v2; // eax
+  int (__thiscall *v3)(QMessageLogger *); // esi
+  int v4; // eax
+  int v5; // edi
+  int v6; // eax
+  int v7; // ecx
+  int v8; // ecx
+  QMessageLogger *v9; // eax
+  int v10; // eax
+  QWidget *v11; // ecx
+  QWidget *v12; // ecx
+  _BYTE v13[20]; // [esp+10h] [ebp-40h] BYREF
+  _BYTE v14[24]; // [esp+24h] [ebp-2Ch] BYREF
+  int v15; // [esp+3Ch] [ebp-14h] BYREF
+  int v16; // [esp+40h] [ebp-10h] BYREF
+  int v17; // [esp+4Ch] [ebp-4h]
+
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v14,
+         "MainUI\\HHDocPlayer.cpp",
+         256,
+         "void __thiscall HHDocPlayer::exitTeachMode(void)");
+  v3 = (int (__thiscall *)(QMessageLogger *))QMessageLogger::info;
+  v4 = QMessageLogger::info(v2);
+  v17 = 0;
+  QDebug::operator<<(v4, "HHDocPlayer::exitTeachMode");
+  v17 = -1;
+  QDebug::~QDebug((QDebug *)&v16);
+  HHDocPlayer::resetPenInfo((HHDocPlayer *)this);
+  v5 = 0;
+  v15 = (*(int (__thiscall **)(_DWORD))(*(_DWORD *)*(this + 15) + 28))(*(this + 15));
+  if ( v15 > 0 )
+  {
+    do
+    {
+      v16 = (*(int (__thiscall **)(_DWORD, int))(*(_DWORD *)*(this + 15) + 32))(*(this + 15), v5);
+      if ( v16 )
+      {
+        v6 = QString::fromAscii_helper("ID_ITEM_DELETE_ALL", 18);
+        (*(void (__thiscall **)(int, int))(*(_DWORD *)v16 + 12))(v16, v6);
+      }
+      ++v5;
+    }
+    while ( v5 < v15 );
+    v3 = (int (__thiscall *)(QMessageLogger *))QMessageLogger::info;
+  }
+  v7 = (int)*(this + 11);
+  if ( v7 )
+  {
+    (*(void (__thiscall **)(int, _DWORD, int))(*(_DWORD *)v7 + 136))(v7, 0, 1);
+    (*(void (__thiscall **)(_DWORD, int, int))(*(_DWORD *)*(this + 11) + 136))(*(this + 11), 1, 1);
+  }
+  v8 = (int)*(this + 12);
+  if ( v8 )
+  {
+    (*(void (__thiscall **)(int, _DWORD, int))(*(_DWORD *)v8 + 136))(v8, 0, 1);
+    (*(void (__thiscall **)(_DWORD, int, int))(*(_DWORD *)*(this + 12) + 136))(*(this + 12), 1, 1);
+  }
+  v9 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v13,
+         "MainUI\\HHDocPlayer.cpp",
+         331,
+         "void __thiscall HHDocPlayer::hideUI(void)");
+  v10 = v3(v9);
+  v17 = 1;
+  QDebug::operator<<(v10, "HHDocPlayer::hideUI");
+  v17 = -1;
+  QDebug::~QDebug((QDebug *)&v15);
+  v11 = *(this + 13);
+  if ( v11 )
+    QWidget::hide(v11);
+  v12 = *(this + 14);
+  if ( v12 )
+    QWidget::hide(v12);
+  HHDocPlayer::hideToolBar((HHDocPlayer *)this);
+  *((_BYTE *)this + 162) = 0;
+  HHDocPlayer::setLinkageStatus((HHDocPlayer *)this, 3);
+}
+
+====================================================================================================
+// ?slotDoubleModelChange@HHDocPlayer@@QAEXVQString@@0@Z @ 0x10010770
+void __thiscall HHDocPlayer::slotDoubleModelChange(int this, char a2, int a3)
+{
+  QMessageLogger *v4; // eax
+  int v5; // eax
+  int v6; // eax
+  int v7; // eax
+  int v8; // edi
+  int v9; // eax
+  int v10; // ecx
+  QMessageLogger *v11; // eax
+  int v12; // eax
+  int v13; // eax
+  bool v14[20]; // [esp+Ch] [ebp-28h] BYREF
+  bool v15[4]; // [esp+20h] [ebp-14h] BYREF
+  _BYTE v16[4]; // [esp+24h] [ebp-10h] BYREF
+  int v17; // [esp+30h] [ebp-4h]
+
+  v17 = 1;
+  v4 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v14,
+         "MainUI\\HHDocPlayer.cpp",
+         2702,
+         "void __thiscall HHDocPlayer::slotDoubleModelChange(class QString,class QString)");
+  v5 = QMessageLogger::info(v4);
+  LOBYTE(v17) = 2;
+  v6 = QDebug::operator<<(v5, "HHDocPlayer::slotDoubleModelChange");
+  v7 = QDebug::operator<<(v6);
+  QDebug::operator<<(v7);
+  LOBYTE(v17) = 1;
+  QDebug::~QDebug((QDebug *)v15);
+  if ( (unsigned __int8)QString::operator==(&a2, "ID_ITEM_COPY") )
+  {
+    v8 = 0;
+  }
+  else if ( (unsigned __int8)QString::operator==(&a2, "ID_ITEM_LNPAGE") )
+  {
+    v8 = 1;
+  }
+  else if ( (unsigned __int8)QString::operator==(&a2, "ID_ITEM_COMBINE") )
+  {
+    v8 = 2;
+  }
+  else
+  {
+    if ( !(unsigned __int8)QString::operator==(&a2, "ID_ITEM_BOARD") )
+    {
+      v11 = QMessageLogger::QMessageLogger(
+              (QMessageLogger *)v14,
+              "MainUI\\HHDocPlayer.cpp",
+              2723,
+              "void __thiscall HHDocPlayer::slotDoubleModelChange(class QString,class QString)");
+      v12 = QMessageLogger::critical(v11);
+      LOBYTE(v17) = 3;
+      v13 = QDebug::operator<<(v12, "HHDocPlayer::slotDoubleModelChange");
+      QDebug::operator<<(v13);
+      QDebug::~QDebug((QDebug *)v15);
+      goto LABEL_22;
+    }
+    v8 = 3;
+  }
+  if ( *(_DWORD *)(this + 232) != v8 )
+  {
+    if ( *(_DWORD *)(this + 80) )
+      sub_10019F70(&a2);
+    if ( *(_DWORD *)(this + 84) )
+      sub_10019F70(&a2);
+    if ( *(_DWORD *)(this + 88) )
+      sub_10019F70(&a2);
+    if ( *(_DWORD *)(this + 92) )
+      sub_10019F70(&a2);
+    *(_DWORD *)(this + 232) = v8;
+    HHDocPlayer::setDoubleBtnVisible((QWidget **)this);
+    v15[0] = (*(_DWORD *)(*(_DWORD *)(*(_DWORD *)(this + 96) + 20) + 4) & 0x8000) != 0;
+    HHDocPlayer::setToolBarParent((HHDocPlayer *)this, v15[0], (const struct QString *)&a3);
+    v9 = sub_10001A10(v15, &a3, "/");
+    LOBYTE(v17) = 4;
+    sub_100019A0(v16, v9, &a2);
+    LOBYTE(v17) = 6;
+    QString::~QString((QString *)v15);
+    HHDocPlayer::slotToolBarBtnToDo((HHDocPlayer *)this, (const struct QString *)v16);
+    v10 = *(_DWORD *)(this + 120);
+    if ( v10 )
+      (*(void (__thiscall **)(int, char *))(*(_DWORD *)v10 + 12))(v10, &a2);
+    QString::~QString((QString *)v16);
+  }
+LABEL_22:
+  QString::~QString((QString *)&a2);
+  QString::~QString((QString *)&a3);
+}
+
+====================================================================================================
+// ?slotBridgeExit@HHDocPlayer@@AAEXXZ @ 0x100105D0
+void __thiscall HHDocPlayer::slotBridgeExit(HHDocPlayer *this)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  int v4; // ecx
+  int v5; // [esp-4h] [ebp-34h] BYREF
+  _BYTE v6[24]; // [esp+8h] [ebp-28h] BYREF
+  _BYTE v7[4]; // [esp+20h] [ebp-10h] BYREF
+  int v8; // [esp+2Ch] [ebp-4h]
+
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v6,
+         "MainUI\\HHDocPlayer.cpp",
+         2688,
+         "void __thiscall HHDocPlayer::slotBridgeExit(void)");
+  v3 = QMessageLogger::info(v2);
+  v8 = 0;
+  QDebug::operator<<(v3, "HHDocPlayer::slotBridgeExit");
+  v8 = -1;
+  QDebug::~QDebug((QDebug *)v7);
+  if ( *((_DWORD *)this + 49) == 44 )
+  {
+    v4 = *((_DWORD *)this + 34);
+    if ( v4 )
+      (*(void (__thiscall **)(int))(*(_DWORD *)v4 + 204))(v4);
+    v5 = v4;
+    QString::QString((QString *)&v5, (HHDocPlayer *)((char *)this + 124));
+    HHDocPlayer::sigDeleteBridgeStartPpt(this, v5);
+  }
+}
+
+====================================================================================================
+// ?slotBoardExit@HHDocPlayer@@QAEXXZ @ 0x10010510
+void __thiscall HHDocPlayer::slotBoardExit(HHDocPlayer *this)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  int v4; // eax
+  _BYTE *v5; // ecx
+  _BYTE *v6; // [esp-4h] [ebp-34h] BYREF
+  _BYTE v7[24]; // [esp+8h] [ebp-28h] BYREF
+  _BYTE v8[4]; // [esp+20h] [ebp-10h] BYREF
+  int v9; // [esp+2Ch] [ebp-4h]
+
+  v6 = v8;
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v7,
+         "MainUI\\HHDocPlayer.cpp",
+         2779,
+         "void __thiscall HHDocPlayer::slotBoardExit(void)");
+  v3 = QMessageLogger::info(v2);
+  v6 = *((_BYTE **)this + 58);
+  v9 = 0;
+  v4 = QDebug::operator<<(v3, "HHDocPlayer::slotBoardExit");
+  QDebug::operator<<(v4);
+  v9 = -1;
+  QDebug::~QDebug((QDebug *)v8);
+  if ( QRect::isValid((HHDocPlayer *)((char *)this + 260)) && *((_DWORD *)this + 58) == 3 )
+  {
+    v6 = v5;
+    QString::QString((QString *)&v6, (HHDocPlayer *)((char *)this + 124));
+    HHDocPlayer::sigBoardExit(this, v6);
+  }
+}
+
+====================================================================================================
+// ?eventFilter@HHDocPlayer@@MAE_NPAVQObject@@PAVQEvent@@@Z @ 0x10009080
+bool __thiscall HHDocPlayer::eventFilter(HHDocPlayer *this, struct QObject *a2, struct QEvent *a3)
+{
+  struct QObject *v4; // ecx
+  struct QWidget *v5; // edi
+  QAbstractScrollArea *v6; // ecx
+  struct QEvent *v7; // esi
+  QAbstractScrollArea *v8; // ecx
+  QAbstractScrollArea *v10; // ecx
+  int v11; // eax
+  QDateTime *v12; // eax
+  unsigned int v13; // eax
+  int v14; // eax
+  int v15; // eax
+  int v16; // eax
+  QVariant *v17; // eax
+  QVariant *v18; // eax
+  int v19; // eax
+  int v20; // edi
+  QDateTime *v21; // eax
+  unsigned int v22; // eax
+  unsigned int v23; // esi
+  bool v24; // zf
+  struct QWidget *v25; // esi
+  struct QObject *v26; // ecx
+  char v27; // al
+  QAbstractScrollArea *v28; // ecx
+  QAbstractScrollArea *v29; // ecx
+  QAbstractScrollArea *v30; // ecx
+  int v31; // ecx
+  int v32; // ecx
+  int v33; // eax
+  int v34; // ecx
+  _BYTE v35[16]; // [esp+10h] [ebp-24h] BYREF
+  _BYTE v36[7]; // [esp+20h] [ebp-14h] BYREF
+  bool v37; // [esp+27h] [ebp-Dh]
+  int v38; // [esp+30h] [ebp-4h]
+
+  v4 = *((struct QObject **)this + 13);
+  v5 = a2;
+  if ( a2 != v4 && v5 != QAbstractScrollArea::viewport(v4) || !*((_DWORD *)this + 13) )
+  {
+    v6 = *((QAbstractScrollArea **)this + 14);
+    if ( v5 != v6 && v5 != QAbstractScrollArea::viewport(v6) )
+      goto LABEL_63;
+    if ( !*((_DWORD *)this + 14) )
+      goto LABEL_63;
+  }
+  v7 = a3;
+  if ( *((_WORD *)a3 + 4) == 17 )
+  {
+    v8 = *((QAbstractScrollArea **)this + 13);
+    if ( v5 == v8 || v5 == QAbstractScrollArea::viewport(v8) )
+    {
+      QWidget::show(*((QWidget **)this + 13));
+      QWidget::raise(*((QWidget **)this + 13));
+      return 1;
+    }
+    if ( *((_WORD *)v7 + 4) == 17 )
+    {
+      v10 = *((QAbstractScrollArea **)this + 14);
+      if ( v5 == v10 || v5 == QAbstractScrollArea::viewport(v10) )
+      {
+        QWidget::show(*((QWidget **)this + 14));
+        QWidget::raise(*((QWidget **)this + 14));
+        return 1;
+      }
+    }
+  }
+  v11 = *((unsigned __int16 *)v7 + 4);
+  if ( v11 == 2 || (_WORD)v11 == 194 )
+  {
+    *((_WORD *)v7 + 5) |= 4u;
+    *((_BYTE *)this + 180) = 1;
+    v12 = (QDateTime *)QDateTime::currentDateTime(v36);
+    v38 = 0;
+    v13 = QDateTime::toTime_t(v12);
+    QVariant::QVariant((QVariant *)v35, v13);
+    LOBYTE(v38) = 1;
+    QObject::setProperty(QCoreApplication::self, "GESTURETIME", (const struct QVariant *)v35);
+    QVariant::~QVariant((QVariant *)v35);
+    v38 = -1;
+    QDateTime::~QDateTime((QDateTime *)v36);
+  }
+  v14 = *((unsigned __int16 *)v7 + 4);
+  if ( v14 != 6 )
+  {
+    if ( v14 != 19 || !*((_DWORD *)this + 16) )
+      return QObject::eventFilter(this, v5, v7);
+    v16 = QString::fromAscii_helper("ID_HH_FILE_CLOSE", 16);
+    goto LABEL_61;
+  }
+  v15 = *((_DWORD *)v7 + 6);
+  if ( v15 == 16777239 || v15 == 16777238 || v15 == 16777234 || v15 == 16777236 || v15 == 16777235 || v15 == 16777237 )
+  {
+    v17 = (QVariant *)QObject::property(QCoreApplication::self, v35, "frameOpenFingersWrite");
+    v38 = 2;
+    v37 = QVariant::toBool(v17);
+    v38 = -1;
+    QVariant::~QVariant((QVariant *)v35);
+    v18 = (QVariant *)QObject::property(QCoreApplication::self, v35, "GESTURETIME");
+    v38 = 3;
+    v19 = QVariant::toInt(v18, nullptr);
+    v38 = -1;
+    v20 = v19;
+    QVariant::~QVariant((QVariant *)v35);
+    v21 = (QDateTime *)QDateTime::currentDateTime(v36);
+    v38 = 4;
+    v22 = QDateTime::toTime_t(v21);
+    v38 = -1;
+    v23 = v22 - v20;
+    QDateTime::~QDateTime((QDateTime *)v36);
+    if ( v23 > 1 )
+      *((_BYTE *)this + 180) = 0;
+    if ( *((_BYTE *)this + 180) && v37 )
+      goto LABEL_57;
+    v24 = *((_DWORD *)this + 11) == 0;
+    v25 = a2;
+    v37 = 0;
+    if ( !v24 && ((v26 = *((struct QObject **)this + 13), a2 == v26) || v25 == QAbstractScrollArea::viewport(v26)) )
+    {
+      v27 = (*(int (__thiscall **)(_DWORD))(**((_DWORD **)this + 11) + 220))(*((_DWORD *)this + 11));
+    }
+    else if ( *((_DWORD *)this + 12)
+           && ((v28 = *((QAbstractScrollArea **)this + 14), v25 == v28) || v25 == QAbstractScrollArea::viewport(v28)) )
+    {
+      v27 = (*(int (__thiscall **)(_DWORD))(**((_DWORD **)this + 12) + 220))(*((_DWORD *)this + 12));
+    }
+    else
+    {
+      v27 = v37;
+    }
+    if ( *((_BYTE *)this + 180) && *((_DWORD *)this + 54) == 1 && !v27 )
+    {
+      v29 = *((QAbstractScrollArea **)this + 13);
+      if ( v25 == v29 || v25 == QAbstractScrollArea::viewport(v29) )
+      {
+        v31 = *((_DWORD *)this + 11);
+        goto LABEL_53;
+      }
+      v30 = *((QAbstractScrollArea **)this + 14);
+      if ( v25 == v30 || v25 == QAbstractScrollArea::viewport(v30) )
+      {
+        v31 = *((_DWORD *)this + 12);
+LABEL_53:
+        v32 = (*(int (__thiscall **)(int))(*(_DWORD *)v31 + 4))(v31);
+        if ( v32 )
+        {
+          v33 = (*(int (__thiscall **)(int))(*(_DWORD *)v32 + 24))(v32);
+          if ( v33 )
+            (*(void (__thiscall **)(int))(*(_DWORD *)v33 + 68))(v33);
+        }
+      }
+    }
+    HHDocPlayer::slotKeyPressed(this, *((_DWORD *)a3 + 6));
+LABEL_57:
+    *((_BYTE *)this + 180) = 0;
+    return 1;
+  }
+  if ( *(_DWORD *)QKeyEvent::modifiers(v7, &a2) != 0x4000000 || *((_DWORD *)v7 + 6) != 90 )
+  {
+    if ( *((_DWORD *)v7 + 6) == 0x1000000 )
+      HHDocPlayer::slotKeyPressed(this, 0x1000000);
+    return QObject::eventFilter(this, v5, v7);
+  }
+  if ( *((_DWORD *)this + 16) )
+  {
+    v16 = QString::fromAscii_helper("ID_HH_EDIT_UNDO", 15);
+LABEL_61:
+    v34 = (*(int (__thiscall **)(_DWORD, int))(**((_DWORD **)this + 16) + 4))(*((_DWORD *)this + 16), v16);
+    if ( v34 )
+      (*(void (__thiscall **)(int))(*(_DWORD *)v34 + 32))(v34);
+LABEL_63:
+    v7 = a3;
+  }
+  return QObject::eventFilter(this, v5, v7);
+}
+
+====================================================================================================
+// ?askPptAndBridge@HHDocPlayer@@QAEXXZ @ 0x10007EC0
+void __thiscall HHDocPlayer::askPptAndBridge(HHDocPlayer *this)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  int v4; // eax
+  int v5; // ecx
+  _BYTE v6[4]; // [esp+8h] [ebp-34h] BYREF
+  _BYTE v7[16]; // [esp+Ch] [ebp-30h] BYREF
+  _BYTE v8[8]; // [esp+1Ch] [ebp-20h] BYREF
+  _BYTE v9[4]; // [esp+24h] [ebp-18h] BYREF
+  _BYTE v10[4]; // [esp+28h] [ebp-14h] BYREF
+  int v11; // [esp+2Ch] [ebp-10h] BYREF
+  int v12; // [esp+38h] [ebp-4h]
+
+  v2 = QMessageLogger::QMessageLogger(
+         (QMessageLogger *)v6,
+         "MainUI\\HHDocPlayer.cpp",
+         1782,
+         "void __thiscall HHDocPlayer::askPptAndBridge(void)");
+  v3 = QMessageLogger::info(v2);
+  v12 = 0;
+  QDebug::operator<<(v3, "HHDocPlayer::askPptAndBridge");
+  v12 = -1;
+  QDebug::~QDebug((QDebug *)v10);
+  if ( *((_DWORD *)this + 33) )
+  {
+    QJsonObject::QJsonObject((QJsonObject *)v8);
+    v12 = 1;
+    QJsonValue::QJsonValue((QJsonValue *)v7, "ID_APP_HITEBRIDGE");
+    LOBYTE(v12) = 2;
+    v11 = QString::fromAscii_helper("to", 2);
+    LOBYTE(v12) = 3;
+    v4 = QJsonObject::operator[](v8, v9, &v11, v7);
+    QJsonValueRef::operator=(v4);
+    QString::~QString((QString *)&v11);
+    LOBYTE(v12) = 1;
+    QJsonValue::~QJsonValue((QJsonValue *)v7);
+    v11 = QString::fromAscii_helper("ID_EVENT_PPT_PLAYING", 20);
+    v5 = *((_DWORD *)this + 33);
+    LOBYTE(v12) = 4;
+    (*(void (__thiscall **)(int, int *, _BYTE *, _DWORD))(*(_DWORD *)v5 + 36))(v5, &v11, v8, 0);
+    QString::~QString((QString *)&v11);
+    QJsonObject::~QJsonObject((QJsonObject *)v8);
+  }
+}

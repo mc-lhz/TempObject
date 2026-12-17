@@ -1,0 +1,538 @@
+﻿Module,Encoding,Offset,String
+HiteAddIn.exe,ASCII,0x1284c,C:\ProgramData\HiClass\HiteWPSHelper\temp\Slide%1.png
+HiteAddIn.exe,ASCII,0x12bcc,C:/ProgramData/HiClass/HiteWPSHelper/Log
+HiteAddIn.exe,ASCII,0x12c74,/version.ini
+HiteAddIn.exe,ASCII,0x12fc4,"QtSingleCoreApplication: listen on local socket failed, %s"
+HiteAddIn.exe,ASCII,0x13194,127.0.0.1
+HiteAddIn.exe,ASCII,0x131cc,1slotError(QAbstractSocket::SocketError)
+HiteAddIn.exe,ASCII,0x131f8,2error(QAbstractSocket::SocketError)
+HiteAddIn.exe,ASCII,0x13268,1slotStateChanged(QAbstractSocket::SocketState)
+HiteAddIn.exe,ASCII,0x13298,2stateChanged(QAbstractSocket::SocketState)
+HiteAddIn.exe,ASCII,0x1337c,write msg to ppt:
+HiteAddIn.exe,ASCII,0x13688,LightBoardPos
+HiteAddIn.exe,ASCII,0x136d4,1sltGetWpsCmd(QString)
+HiteAddIn.exe,ASCII,0x13724,"1sltWpsPlayWindowHwnd(bool,QList<shared_ptr<HwdStruct>>)"
+HiteAddIn.exe,ASCII,0x13760,"2sigPPTPlayWindowHwnd(bool,QList<shared_ptr<HwdStruct>>)"
+HiteAddIn.exe,ASCII,0x1398c,HiteBridge
+HiteAddIn.exe,ASCII,0x13998,Hiteclass
+HiteAddIn.exe,ASCII,0x139b4,HKEY_LOCAL_MACHINE\SOFTWARE\HiClass\HiteLightBoard
+HiteAddIn.exe,ASCII,0x139e8,HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\HiClass\HiteLightBoard
+HiteAddIn.exe,ASCII,0x13a28,UIManager::startLightBorad
+HiteAddIn.exe,ASCII,0x13a44,UIManager::showLightBorad
+HiteAddIn.exe,ASCII,0x13b68,/HiteLightBoard.exe
+HiteAddIn.exe,ASCII,0x13b7c,showScreen|0
+HiteAddIn.exe,ASCII,0x13b94,showScreen|1
+HiteAddIn.exe,ASCII,0x13bbc,The LightBoard doesn't exist!
+HiteAddIn.exe,ASCII,0x13bdc,UIManager::sltWpsPlayWindowHwnd
+HiteAddIn.exe,ASCII,0x13c00,UIManager::sltGetWpsCmd
+HiteAddIn.exe,ASCII,0x13c18,SlideShowBegin
+HiteAddIn.exe,ASCII,0x13c28,SlideShowEnd
+HiteAddIn.exe,ASCII,0x13d78,wpp.exe
+HiteAddIn.exe,ASCII,0x13d9c,POWERPNT.EXE
+HiteAddIn.exe,ASCII,0x144ba,QAbstractSocket::SocketState
+HiteAddIn.exe,ASCII,0x144e1,QAbstractSocket::SocketError
+HiteAddIn.exe,ASCII,0x145e4,QAbstractSocket::SocketState
+HiteAddIn.exe,ASCII,0x14604,QAbstractSocket::SocketError
+HiteAddIn.exe,ASCII,0x147f2,sltWpsPlayWindowHwnd
+HiteAddIn.exe,ASCII,0x1483f,sltGetWpsCmd
+HiteAddIn.exe,ASCII,0x14b60,WpsMonitor
+HiteAddIn.exe,ASCII,0x14b6b,sigPPTPlayWindowHwnd
+HiteAddIn.exe,ASCII,0x15c1c,E:\workspace\shuangping-merge\Project\HiteWPSHelper_ui_dll\Bin\Release\X86\HiteAddIn.pdb
+HiteAddIn.exe,ASCII,0x18e8a,?updateUIGeometry@HHDocPlayer@@QAEXXZ
+HiteAddIn.exe,ASCII,0x18eb2,?askPptAndBridge@HHDocPlayer@@QAEXXZ
+HiteAddIn.exe,ASCII,0x18f62,?showCanvas@HHDocPlayer@@QAEXABVQString@@_N@Z
+HiteAddIn.exe,ASCII,0x18f92,?setCanvasGmy@HHDocPlayer@@QAEXABVQRect@@0@Z
+HiteAddIn.exe,ASCII,0x19088,?eventFilter@HHDocPlayer@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HiteAddIn.exe,ASCII,0x1a866,?listen@QLocalServer@@QAE_NABVQString@@@Z
+HiteAddIn.exe,ASCII,0x1a892,??0QLocalSocket@@QAE@PAVQObject@@@Z
+HiteAddIn.exe,ASCII,0x1a8b8,??1QLocalSocket@@UAE@XZ
+HiteAddIn.exe,ASCII,0x1a8d2,?connectToServer@QLocalSocket@@QAEXABVQString@@V?$QFlags@W4OpenModeFlag@QIODevice@@@@@Z
+HiteAddIn.exe,ASCII,0x1a92c,?waitForBytesWritten@QLocalSocket@@UAE_NH@Z
+HiteAddIn.exe,ASCII,0x1a95a,?waitForConnected@QLocalSocket@@QAE_NH@Z
+HiteAddIn.exe,ASCII,0x1a986,?waitForDisconnected@QLocalSocket@@QAE_NH@Z
+HiteAddIn.exe,ASCII,0x1a9b4,?waitForReadyRead@QLocalSocket@@UAE_NH@Z
+HiteAddIn.exe,ASCII,0x1aa6e,?nextPendingConnection@QLocalServer@@UAEPAVQLocalSocket@@XZ
+HiteAddIn.exe,ASCII,0x1ab14,??6@YA?AVQDebug@@V0@W4SocketError@QAbstractSocket@@@Z
+HiteAddIn.exe,ASCII,0x1ab4c,??6@YA?AVQDebug@@V0@W4SocketState@QAbstractSocket@@@Z
+HiteAddIn.exe,ASCII,0x1ab84,??0QTcpSocket@@QAE@PAVQObject@@@Z
+HiteAddIn.exe,ASCII,0x1aba8,??1QTcpSocket@@UAE@XZ
+HiteAddIn.exe,ASCII,0x1abc0,?atEnd@QAbstractSocket@@UBE_NXZ
+HiteAddIn.exe,ASCII,0x1abe2,?bytesAvailable@QAbstractSocket@@UBE_JXZ
+HiteAddIn.exe,ASCII,0x1ac0e,?bytesToWrite@QAbstractSocket@@UBE_JXZ
+HiteAddIn.exe,ASCII,0x1ac38,?canReadLine@QAbstractSocket@@UBE_NXZ
+HiteAddIn.exe,ASCII,0x1ac60,?close@QAbstractSocket@@UAEXXZ
+HiteAddIn.exe,ASCII,0x1ac82,?connectToHost@QAbstractSocket@@UAEXABVQHostAddress@@GV?$QFlags@W4OpenModeFlag@QIODevice@@@@@Z
+HiteAddIn.exe,ASCII,0x1ace4,?connectToHost@QAbstractSocket@@UAEXABVQString@@GV?$QFlags@W4OpenModeFlag@QIODevice@@@@W4NetworkLayerProtocol@1@@Z
+HiteAddIn.exe,ASCII,0x1ad5a,?disconnectFromHost@QAbstractSocket@@UAEXXZ
+HiteAddIn.exe,ASCII,0x1ad88,?isSequential@QAbstractSocket@@UBE_NXZ
+HiteAddIn.exe,ASCII,0x1adb2,?metaObject@QTcpSocket@@UBEPBUQMetaObject@@XZ
+HiteAddIn.exe,ASCII,0x1ade2,?qt_metacall@QTcpSocket@@UAEHW4Call@QMetaObject@@HPAPAX@Z
+HiteAddIn.exe,ASCII,0x1ae1e,?qt_metacast@QTcpSocket@@UAEPAXPBD@Z
+HiteAddIn.exe,ASCII,0x1ae46,?readData@QAbstractSocket@@MAE_JPAD_J@Z
+HiteAddIn.exe,ASCII,0x1ae70,?readLineData@QAbstractSocket@@MAE_JPAD_J@Z
+HiteAddIn.exe,ASCII,0x1ae9e,?resume@QAbstractSocket@@UAEXXZ
+HiteAddIn.exe,ASCII,0x1aec0,?setReadBufferSize@QAbstractSocket@@UAEX_J@Z
+HiteAddIn.exe,ASCII,0x1aef0,?setSocketDescriptor@QAbstractSocket@@UAE_NHW4SocketState@1@V?$QFlags@W4OpenModeFlag@QIODevice@@@@@Z
+HiteAddIn.exe,ASCII,0x1af58,?setSocketOption@QAbstractSocket@@UAEXW4SocketOption@1@ABVQVariant@@@Z
+HiteAddIn.exe,ASCII,0x1afa2,?socketDescriptor@QAbstractSocket@@UBEHXZ
+HiteAddIn.exe,ASCII,0x1afce,?socketOption@QAbstractSocket@@UAE?AVQVariant@@W4SocketOption@1@@Z
+HiteAddIn.exe,ASCII,0x1b014,?waitForBytesWritten@QAbstractSocket@@UAE_NH@Z
+HiteAddIn.exe,ASCII,0x1b046,?waitForConnected@QAbstractSocket@@UAE_NH@Z
+HiteAddIn.exe,ASCII,0x1b074,?waitForDisconnected@QAbstractSocket@@UAE_NH@Z
+HiteAddIn.exe,ASCII,0x1b0a6,?waitForReadyRead@QAbstractSocket@@UAE_NH@Z
+HiteAddIn.exe,ASCII,0x1b0d4,?writeData@QAbstractSocket@@MAE_JPBD_J@Z
+HiteAddIn.exe,ASCII,0x1b100,?staticMetaObject@QAbstractSocket@@2UQMetaObject@@B
+HiteAddIn.exe,ASCII,0x1b6da,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+HiteAddIn.exe,ASCII,0x1b842,??0QAbstractNativeEventFilter@@QAE@XZ
+HiteAddIn.exe,ASCII,0x1b86a,??1QAbstractNativeEventFilter@@UAE@XZ
+HiteAddIn.exe,ASCII,0x1c000,?installNativeEventFilter@QCoreApplication@@QAEXPAVQAbstractNativeEventFilter@@@Z
+HiteAddIn.exe,ASCII,0x1e620,.?AVHHNativeEventFilter@@
+HiteAddIn.exe,ASCII,0x1e644,.?AVQAbstractNativeEventFilter@@
+HiteAddIn.exe,ASCII,0x1e80c,.?AVQTcpSocket@@
+HiteAddIn.exe,ASCII,0x1e828,.?AVQAbstractSocket@@
+HiteAddIn.exe,ASCII,0x1e920,.?AV?$_Ref_count_obj@USlideShowStruct@@@std@@
+HiteAddIn.exe,ASCII,0x1e958,.?AVWpsMonitor@@
+HiteAddIn.exe,UTF-16LE,0x12b7c,//HiClass//
+HiteAddInPaiVsto.dll,ASCII,0x9c1d,get_SlideShowHWND
+HiteAddInPaiVsto.dll,ASCII,0x9da7,BindToData
+HiteAddInPaiVsto.dll,ASCII,0x9e47,get_SlideShowId
+HiteAddInPaiVsto.dll,ASCII,0x9e57,set_SlideShowId
+HiteAddInPaiVsto.dll,ASCII,0x9e7a,listenThread
+HiteAddInPaiVsto.dll,ASCII,0xa018,ppSlideShowPaused
+HiteAddInPaiVsto.dll,ASCII,0xa064,SlideShowExited
+HiteAddInPaiVsto.dll,ASCII,0xa10e,<SlideShowId>k__BackingField
+HiteAddInPaiVsto.dll,ASCII,0xa371,add_SlideShowNextBuild
+HiteAddInPaiVsto.dll,ASCII,0xa388,remove_SlideShowNextBuild
+HiteAddInPaiVsto.dll,ASCII,0xa3a2,App_SlideShowNextBuild
+HiteAddInPaiVsto.dll,ASCII,0xa3d0,add_SlideShowEnd
+HiteAddInPaiVsto.dll,ASCII,0xa3e1,remove_SlideShowEnd
+HiteAddInPaiVsto.dll,ASCII,0xa3f5,App_SlideShowEnd
+HiteAddInPaiVsto.dll,ASCII,0xa40b,Bind
+HiteAddInPaiVsto.dll,ASCII,0xa516,add_SlideShowNextSlide
+HiteAddInPaiVsto.dll,ASCII,0xa52d,remove_SlideShowNextSlide
+HiteAddInPaiVsto.dll,ASCII,0xa547,App_SlideShowNextSlide
+HiteAddInPaiVsto.dll,ASCII,0xa9c5,ppSlideShowDone
+HiteAddInPaiVsto.dll,ASCII,0xaa24,PpSlideShowRangeType
+HiteAddInPaiVsto.dll,ASCII,0xaa55,SocketType
+HiteAddInPaiVsto.dll,ASCII,0xad26,PpSlideShowState
+HiteAddInPaiVsto.dll,ASCII,0xb2bf,log4net.Config
+HiteAddInPaiVsto.dll,ASCII,0xb341,ppSlideShowRunning
+HiteAddInPaiVsto.dll,ASCII,0xb59c,add_SlideShowNextClick
+HiteAddInPaiVsto.dll,ASCII,0xb5b3,remove_SlideShowNextClick
+HiteAddInPaiVsto.dll,ASCII,0xb5cd,App_SlideShowNextClick
+HiteAddInPaiVsto.dll,ASCII,0xb821,ppSlideShowWhiteScreen
+HiteAddInPaiVsto.dll,ASCII,0xb838,ppSlideShowBlackScreen
+HiteAddInPaiVsto.dll,ASCII,0xb96c,Listen
+HiteAddInPaiVsto.dll,ASCII,0xb98f,add_SlideShowBegin
+HiteAddInPaiVsto.dll,ASCII,0xb9a2,remove_SlideShowBegin
+HiteAddInPaiVsto.dll,ASCII,0xb9b8,App_SlideShowBegin
+HiteAddInPaiVsto.dll,ASCII,0xc092,Microsoft.CSharp.RuntimeBinder
+HiteAddInPaiVsto.dll,ASCII,0xc0b1,CallSiteBinder
+HiteAddInPaiVsto.dll,ASCII,0xc1c8,EApplication_SlideShowNextBuildEventHandler
+HiteAddInPaiVsto.dll,ASCII,0xc1f4,EApplication_SlideShowEndEventHandler
+HiteAddInPaiVsto.dll,ASCII,0xc248,EApplication_SlideShowNextSlideEventHandler
+HiteAddInPaiVsto.dll,ASCII,0xc534,EApplication_SlideShowNextClickEventHandler
+HiteAddInPaiVsto.dll,ASCII,0xc61a,EApplication_SlideShowBeginEventHandler
+HiteAddInPaiVsto.dll,ASCII,0xc6b8,EApplication_SlideShowOnPreviousEventHandler
+HiteAddInPaiVsto.dll,ASCII,0xc747,EApplication_SlideShowOnNextEventHandler
+HiteAddInPaiVsto.dll,ASCII,0xcae9,CSharpBinderFlags
+HiteAddInPaiVsto.dll,ASCII,0xcb01,InitializeDataBindings
+HiteAddInPaiVsto.dll,ASCII,0xcb18,get_SlideShowSettings
+HiteAddInPaiVsto.dll,ASCII,0xcda3,System.Net.Sockets
+HiteAddInPaiVsto.dll,ASCII,0xce9c,add_SlideShowOnPrevious
+HiteAddInPaiVsto.dll,ASCII,0xceb4,remove_SlideShowOnPrevious
+HiteAddInPaiVsto.dll,ASCII,0xcecf,App_SlideShowOnPrevious
+HiteAddInPaiVsto.dll,ASCII,0xcf93,ListenClientConnect
+HiteAddInPaiVsto.dll,ASCII,0xcfb9,close_Socket
+HiteAddInPaiVsto.dll,ASCII,0xcfc6,serverSocket
+HiteAddInPaiVsto.dll,ASCII,0xcfd3,socket
+HiteAddInPaiVsto.dll,ASCII,0xcfda,log4net
+HiteAddInPaiVsto.dll,ASCII,0xd16b,isPowerPnt
+HiteAddInPaiVsto.dll,ASCII,0xd2e8,SlideShowToolbarRequest
+HiteAddInPaiVsto.dll,ASCII,0xd327,add_SlideShowOnNext
+HiteAddInPaiVsto.dll,ASCII,0xd33b,remove_SlideShowOnNext
+HiteAddInPaiVsto.dll,ASCII,0xd352,App_SlideShowOnNext
+HiteAddInPaiVsto.dll,ASCII,0xd3ac,SlideShowView
+HiteAddInPaiVsto.dll,ASCII,0xd418,get_SlideShowWindow
+HiteAddInPaiVsto.dll,ASCII,0xd42c,RemoveSlideShowWindow
+HiteAddInPaiVsto.dll,ASCII,0xd442,GetSlideShowWindow
+HiteAddInPaiVsto.dll,ASCII,0xd455,SetSlideShowWindow
+HiteAddInPaiVsto.dll,ASCII,0xd468,_slideShowWindow
+HiteAddInPaiVsto.dll,ASCII,0xd479,ISlideShow
+HiteAddInPaiVsto.dll,ASCII,0xd484,get_SlideShow
+HiteAddInPaiVsto.dll,ASCII,0xd492,ppShowNamedSlideShow
+HiteAddInPaiVsto.dll,ASCII,0xd4a7,CreateSlideShow
+HiteAddInPaiVsto.dll,ASCII,0x1138b,$91493440-5a91-11cf-8700-00aa0060263bKMicrosoft.Office.Interop.PowerPoint.EApplication_SlideShowBeginEventHandler
+HiteAddInPaiVsto.dll,ASCII,0x11401,$91493440-5a91-11cf-8700-00aa0060263bIMicrosoft.Office.Interop.PowerPoint.EApplication_SlideShowEndEventHandler
+HiteAddInPaiVsto.dll,ASCII,0x11475,$91493440-5a91-11cf-8700-00aa0060263bOMicrosoft.Office.Interop.PowerPoint.EApplication_SlideShowNextBuildEventHandler
+HiteAddInPaiVsto.dll,ASCII,0x114ef,$91493440-5a91-11cf-8700-00aa0060263bOMicrosoft.Office.Interop.PowerPoint.EApplication_SlideShowNextClickEventHandler
+HiteAddInPaiVsto.dll,ASCII,0x11569,$91493440-5a91-11cf-8700-00aa0060263bOMicrosoft.Office.Interop.PowerPoint.EApplication_SlideShowNextSlideEventHandler
+HiteAddInPaiVsto.dll,ASCII,0x115e3,$91493440-5a91-11cf-8700-00aa0060263bLMicrosoft.Office.Interop.PowerPoint.EApplication_SlideShowOnNextEventHandler
+HiteAddInPaiVsto.dll,ASCII,0x1165a,$91493440-5a91-11cf-8700-00aa0060263bPMicrosoft.Office.Interop.PowerPoint.EApplication_SlideShowOnPreviousEventHandler
+HiteAddInPaiVsto.dll,ASCII,0x11a4e,$91493440-5a91-11cf-8700-00aa0060263b8Microsoft.Office.Interop.PowerPoint.PpSlideShowRangeType
+HiteAddInPaiVsto.dll,ASCII,0x11adb,$91493440-5a91-11cf-8700-00aa0060263b4Microsoft.Office.Interop.PowerPoint.PpSlideShowState
+HiteAddInPaiVsto.dll,UTF-16LE,0xd7d2,SlideShowOnPrevious
+HiteAddInPaiVsto.dll,UTF-16LE,0xd7fa,SlideShowOnNext
+HiteAddInPaiVsto.dll,UTF-16LE,0xd892,SlideShowNextClick
+HiteAddInPaiVsto.dll,UTF-16LE,0xd95a,SlideShowEnd
+HiteAddInPaiVsto.dll,UTF-16LE,0xd974,SlideShowNextSlide
+HiteAddInPaiVsto.dll,UTF-16LE,0xd99a,SlideShowNextBuild
+HiteAddInPaiVsto.dll,UTF-16LE,0xd9c0,SlideShowBegin
+HiteAddInPaiVsto.dll,UTF-16LE,0xdc06,EventApp_SlideShowNextSlide err:
+HiteAddInPaiVsto.dll,UTF-16LE,0xdc48,EventApp_SlideShowOnPrevious err:
+HiteAddInPaiVsto.dll,UTF-16LE,0xdc8c,EventApp_SlideShowOnNext err:
+HiteAddInPaiVsto.dll,UTF-16LE,0xdd10,App_SlideShowBegin err:
+HiteAddInPaiVsto.dll,UTF-16LE,0xdd40,App_SlideShowEnd err:
+HiteAddInPaiVsto.dll,UTF-16LE,0xe06a,App_SlideShowNextClick
+HiteAddInPaiVsto.dll,UTF-16LE,0xe184,App_SlideShowNextBuild
+HiteAddInPaiVsto.dll,UTF-16LE,0xe534,POWERPNT
+HiteAddInPaiVsto.dll,UTF-16LE,0xe574,SlideShowEnd::
+HiteAddInPaiVsto.dll,UTF-16LE,0xe600,SlideShowBegin:
+HiteAddInPaiVsto.dll,UTF-16LE,0xe620,SlideShowBegin::
+HiteAddInPaiVsto.dll,UTF-16LE,0xe788,\version.ini
+HiteAddInPaiVsto.dll,UTF-16LE,0xe940,SOFTWARE\WOW6432Node\HiClass\HiteWPSHelper
+HiteAddInPaiVsto.dll,UTF-16LE,0xe9b4,HiteWPSHelper_
+HiteAddInPaiVsto.dll,UTF-16LE,0xec98,C:\ProgramData\HiClass\HiteWPSHelper\temp
+HiteAddInPaiVsto.dll,UTF-16LE,0xee98,log4net.config
+HiteAddInPaiVsto.dll,UTF-16LE,0xeef4,127.0.0.1
+HiteAddInPaiVsto.dll,UTF-16LE,0xef38,ListenClientConnect:
+HiteAddInPaiVsto.dll,UTF-16LE,0xefe2,socket = null:
+HHDocPlayer.dll,ASCII,0x32480,/version.ini
+HHDocPlayer.dll,ASCII,0x33944,HiClass
+HHDocPlayer.dll,ASCII,0x3394c,HiteWPSHelper
+HHDocPlayer.dll,ASCII,0x33fb8,void __thiscall HHDocPlayer::hideToolBar(void)
+HHDocPlayer.dll,ASCII,0x33fe8,HHDocPlayer::hideToolBar
+HHDocPlayer.dll,ASCII,0x34220,"void __thiscall HHDocPlayer::setToolBarParent(bool,const class QString &)"
+HHDocPlayer.dll,ASCII,0x3426c,HHDocPlayer::setToolBarParent
+HHDocPlayer.dll,ASCII,0x343c8,void __thiscall HHDocPlayer::showToolBar(bool)
+HHDocPlayer.dll,ASCII,0x343f8,HHDocPlayer::showToolBar
+HHDocPlayer.dll,ASCII,0x344d8,LightBoardPos
+HHDocPlayer.dll,ASCII,0x34828,"void __thiscall HHDocPlayer::showCanvas(const class QString &,bool)"
+HHDocPlayer.dll,ASCII,0x3486c,HHDocPlayer::showCanvas
+HHDocPlayer.dll,ASCII,0x3499c,void __thiscall HHDocPlayer::updateUIGeometry(void)
+HHDocPlayer.dll,ASCII,0x349d0,HHDocPlayer::updateUIGeometry
+HHDocPlayer.dll,ASCII,0x349f0,void __thiscall HHDocPlayer::askPptAndBridge(void)
+HHDocPlayer.dll,ASCII,0x34a24,HHDocPlayer::askPptAndBridge
+HHDocPlayer.dll,ASCII,0x34a48,ID_APP_HITEBRIDGE
+HHDocPlayer.dll,ASCII,0x35b90,"void __thiscall HHDocPlayer::setCanvasGmy(const class QRect &,const class QRect &)"
+HHDocPlayer.dll,ASCII,0x35be4,HHDocPlayer::setCanvasGmy
+HHDocPlayer.dll,ASCII,0x35d28,useractioninfo.ini
+HHDocPlayer.dll,ASCII,0x36ce8,ID_APP_HITEANNOTATION
+HHDocPlayer.dll,ASCII,0x36d60,ID_APP_LIGHTBOARD
+HHDocPlayer.dll,ASCII,0x36db8,2sigRecvInfo(const QString &)
+HHDocPlayer.dll,ASCII,0x36f60,ID_Ppt_HiteBridge
+HHDocPlayer.dll,ASCII,0x37838,"bool __thiscall HHLaunchToolBar::eventFilter(class QObject *,class QEvent *)"
+HHDocPlayer.dll,ASCII,0x37888,HHLaunchToolBar::eventFilter
+HHDocPlayer.dll,ASCII,0x37ce4,HKEY_LOCAL_MACHINE\SOFTWARE\HiClass\HiteTools
+HHDocPlayer.dll,ASCII,0x3bff8,HHHiteBridgeAction
+HHDocPlayer.dll,ASCII,0x7e5ec,E:\workspace\shuangping-merge\Project\HiteWPSHelper_ui_dll\Bin\Release\X86\HHDocPlayer.pdb
+HHDocPlayer.dll,ASCII,0x85318,?askPptAndBridge@HHDocPlayer@@QAEXXZ
+HHDocPlayer.dll,ASCII,0x854d7,?eventFilter@HHDocPlayer@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HHDocPlayer.dll,ASCII,0x855f5,?hideToolBar@HHDocPlayer@@AAEXXZ
+HHDocPlayer.dll,ASCII,0x85a5d,?setCanvasGmy@HHDocPlayer@@QAEXABVQRect@@0@Z
+HHDocPlayer.dll,ASCII,0x85ba4,?setToolBarParent@HHDocPlayer@@AAEX_NABVQString@@@Z
+HHDocPlayer.dll,ASCII,0x85c36,?showCanvas@HHDocPlayer@@QAEXABVQString@@_N@Z
+HHDocPlayer.dll,ASCII,0x85c8d,?showToolBar@HHDocPlayer@@AAEX_N@Z
+HHDocPlayer.dll,ASCII,0x86680,?updateUIGeometry@HHDocPlayer@@QAEXXZ
+HHDocPlayer.dll,ASCII,0x885ac,?eventFilter@HHGestureHelpSingleWidget@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HHDocPlayer.dll,ASCII,0x885f6,?eventFilter@HHSettingWidget@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HHDocPlayer.dll,ASCII,0x88636,?eventFilter@HHToolboxWidget@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HHDocPlayer.dll,ASCII,0x8927c,?eventFilter@HHDoubleScreenModelWgt@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HHDocPlayer.dll,ASCII,0x892c2,?eventFilter@HHPencilBox@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HHDocPlayer.dll,ASCII,0x892fe,?eventFilter@HHRubberWgt@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HHDocPlayer.dll,ASCII,0x8933a,?eventFilter@HHToolBar@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HHDocPlayer.dll,ASCII,0x89912,?eventFilter@HHToolButton@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HHDocPlayer.dll,ASCII,0x89e96,?sentInfo@HHIPC@@QAEHABVQString@@@Z
+HHDocPlayer.dll,ASCII,0x8a94c,hhHidTouchInit
+HHDocPlayer.dll,ASCII,0x8a95e,hhHidTouchFree
+HHDocPlayer.dll,ASCII,0x8a96e,HHHidTouch.dll
+HHDocPlayer.dll,ASCII,0x8c3f8,?eventFilter@QDialog@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HHDocPlayer.dll,ASCII,0x8d7f8,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+HHDocPlayer.dll,ASCII,0x8ebf8,?installEventFilter@QObject@@QAEXPAV1@@Z
+HHDocPlayer.dll,ASCII,0x90c9a,?addBindValue@QSqlQuery@@QAEXABVQVariant@@V?$QFlags@W4ParamTypeFlag@QSql@@@@@Z
+HHDocPlayer.dll,ASCII,0x91b08,.?AVHHHiteBridgeAction@@
+Strokes.dll,ASCII,0x5c0a0,RenderWidget
+Strokes.dll,ASCII,0x5c328,ID_APP_HITEBRIDGE
+Strokes.dll,ASCII,0x5c698,LightBoardPos
+Strokes.dll,ASCII,0x5c96c,RenderMatrix
+Strokes.dll,ASCII,0x5d54c,hhstrokesbrush.cpp
+Strokes.dll,ASCII,0x5d580,"class QRectF __thiscall HHStrokesBrush::Quad_paintWidthStepPixmap(class std::vector<class HHInkPoint,class std::allocator<class HHInkPoint> > &,float)"
+Strokes.dll,ASCII,0x5d658,"void __thiscall HHStrokesBrush::Quad_creating(class QPointF,class QMap<class QString,class QVariant>)"
+Strokes.dll,ASCII,0x5d6e8,"class std::vector<class HHInkPoint,class std::allocator<class HHInkPoint> > __thiscall HHStrokesBrush::Quad_processEndCreate(void)"
+Strokes.dll,ASCII,0x5e4cc,HHInkPointVector *
+Strokes.dll,ASCII,0x63104,HHStrokesBrush
+Strokes.dll,ASCII,0x63190,HHStrokesBrush1
+Strokes.dll,ASCII,0x89610,?getJSONObj@HHPrimitiveItem@@UAEXAAVQJsonObject@@@Z
+Strokes.dll,ASCII,0x8b620,?createDrawWidget@HHModule@@IAEXPAVQWidget@@PAV1@_N@Z
+Strokes.dll,ASCII,0x8b658,?fromJSONObj@HHPrimitiveItemImpl@@UAEXAAVQJsonObject@@@Z
+Strokes.dll,ASCII,0x8bca8,?buildPathFromXY@HHStrokesVaryWidthPressure@@UAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@M@Z
+Strokes.dll,ASCII,0x8bd5c,?creating@HHStrokesVaryWidthBackwardTime@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@AAV?$QList@VQPointF@@@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+Strokes.dll,ASCII,0x8be2a,?creating@HHStrokesVaryWidthBackwardTime@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+Strokes.dll,ASCII,0x8bee2,?creating@HHStrokesVaryWidthPressure@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+Strokes.dll,ASCII,0x8bf96,?endCreate@HHStrokesVaryWidthBackwardTime@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+Strokes.dll,ASCII,0x8c04e,?endCreate@HHStrokesVaryWidthPressure@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+Strokes.dll,ASCII,0x8c102,?loadFromWholePoints@HHStrokesVaryWidthPressure@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@M@Z
+Strokes.dll,ASCII,0x8c27c,?startCreate@HHStrokesVaryWidthBackwardTime@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+Strokes.dll,ASCII,0x8c336,?startCreate@HHStrokesVaryWidthPressure@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+Strokes.dll,ASCII,0x8c434,?buildPathFromXY@HHStrokesFixWidthFill@@UAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@M@Z
+Strokes.dll,ASCII,0x8c4b6,?buildPathFromXY@HHStrokesFixWidthFill@@UAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@MPAV1@AAV?$vector@HV?$allocator@H@std@@@3@@Z
+Strokes.dll,ASCII,0x8c562,?creating@HHStrokesFixWidthFill@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+Strokes.dll,ASCII,0x8c610,?endCreate@HHStrokesFixWidthFill@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+Strokes.dll,ASCII,0x8c6c0,?loadFromWholePoints@HHStrokesFixWidth@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@M@Z
+Strokes.dll,ASCII,0x8c792,?startCreate@HHStrokesFixWidthFill@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+Strokes.dll,ASCII,0x8c85a,?sentInfo@HHIPC@@QAEHABVQString@@@Z
+Strokes.dll,ASCII,0x8c88a,hhHidTouchIsFinePen
+Strokes.dll,ASCII,0x8c89e,HHHidTouch.dll
+Strokes.dll,ASCII,0x8c8b0,strokeAccelerateInit
+Strokes.dll,ASCII,0x8c8c8,strokeAccelerateStart
+Strokes.dll,ASCII,0x8c8e0,strokeAccelerateRevert
+Strokes.dll,ASCII,0x8c8f8,StrokeAccelerate.dll
+Strokes.dll,ASCII,0x8d02a,?sceneEventFilter@QGraphicsItem@@MAE_NPAV1@PAVQEvent@@@Z
+Strokes.dll,ASCII,0x8fbd4,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+Strokes.dll,ASCII,0x930d8,.?AVHHInkPoint@@
+Strokes.dll,ASCII,0x93318,.?AVHHStrokesBrush@@
+Strokes.dll,ASCII,0x934bc,.?AVHHStrokesBrush1@@
+StrokesAlgorithm.dll,ASCII,0x1fd12,?bezireToPoints@HHStrokesFixWidth@@IAE?AV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAV23@_NVHHInkPoint@@@Z
+StrokesAlgorithm.dll,ASCII,0x1fd8f,?buildPathFromXY@HHStrokesFixWidth@@UAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@M@Z
+StrokesAlgorithm.dll,ASCII,0x1fe0b,?buildPathFromXY@HHStrokesFixWidthFill@@UAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@M@Z
+StrokesAlgorithm.dll,ASCII,0x1fe8b,?buildPathFromXY@HHStrokesFixWidthFill@@UAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@MPAV1@AAV?$vector@HV?$allocator@H@std@@@3@@Z
+StrokesAlgorithm.dll,ASCII,0x1ff34,?buildPathFromXY@HHStrokesVaryWidthPressure@@UAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@M@Z
+StrokesAlgorithm.dll,ASCII,0x200da,?computeBackwardPaths@HHStrokesFixWidthFill@@QAE?AVQPainterPath@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@HHMAAVQRectF@@@Z
+StrokesAlgorithm.dll,ASCII,0x2016b,?computeConnectPaths@HHStrokesVaryWidthBackwardExtend@@IAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@HHM@Z
+StrokesAlgorithm.dll,ASCII,0x201f5,?computeConnectPathsAccordPressure@HHStrokesVaryWidthPressure@@IAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@HHM@Z
+StrokesAlgorithm.dll,ASCII,0x20287,?computePaths@HHStrokesFixWidthFill@@IAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@HHM@Z
+StrokesAlgorithm.dll,ASCII,0x2034a,?computePressure@HHStrokesVaryWidthTime@@IAEMAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@MMHM@Z
+StrokesAlgorithm.dll,ASCII,0x2042f,?creating@HHStrokesFixWidth@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x204d7,?creating@HHStrokesFixWidthFill@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x20583,?creating@HHStrokesVaryWidthBackwardExtend@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x2063a,?creating@HHStrokesVaryWidthBackwardTime@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@AAV?$QList@VQPointF@@@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x20706,?creating@HHStrokesVaryWidthBackwardTime@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x207bb,?creating@HHStrokesVaryWidthPressure@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x2086c,?creating@HHStrokesVaryWidthTime@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x20919,?creatingContract@HHStrokesFixWidth@@IAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@VHHInkPoint@@1M0@Z
+StrokesAlgorithm.dll,ASCII,0x20994,?creatingContract@HHStrokesFixWidth@@IAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@VHHInkPoint@@1M@Z
+StrokesAlgorithm.dll,ASCII,0x20a0e,?creatingExtend@HHStrokesFixWidth@@IAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@VHHInkPoint@@1M0@Z
+StrokesAlgorithm.dll,ASCII,0x20a87,?creatingExtend@HHStrokesFixWidth@@IAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@VHHInkPoint@@1M@Z
+StrokesAlgorithm.dll,ASCII,0x20aff,?creatingOnlyBackward@HHStrokesFixWidthFill@@QAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAV?$QList@VQPointF@@@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x20bb3,?creatingOnlyBackward@HHStrokesVaryWidthBackwardTime@@QAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAV?$QList@VQPointF@@@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x20c70,?creatingYuanShi@HHStrokesVaryWidthBackwardTime@@QAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAV?$QList@VQPointF@@@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x20d28,?endCreate@HHStrokesFixWidth@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x20dd1,?endCreate@HHStrokesFixWidthFill@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x20e7e,?endCreate@HHStrokesVaryWidthBackwardExtend@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x20f36,?endCreate@HHStrokesVaryWidthBackwardTime@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x20fec,?endCreate@HHStrokesVaryWidthPressure@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x2109e,?endCreate@HHStrokesVaryWidthTime@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x2114c,?endCreateOnlyBackward@HHStrokesFixWidthFill@@QAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x21205,?endCreateOnlyBackward@HHStrokesVaryWidthBackwardTime@@QAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x21421,?fillLastIndexsInPath@HHStrokesFixWidthFill@@IAE_NAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@MAAVHHInkPoint@@1@Z
+StrokesAlgorithm.dll,ASCII,0x21551,?getPtAccordBaseDistance@HHStrokesFixWidth@@IAE?AVHHInkPoint@@AAV2@0M@Z
+StrokesAlgorithm.dll,ASCII,0x21599,?getPtAccordDesDistance@HHStrokesFixWidth@@IAE?AVHHInkPoint@@AAV2@0M@Z
+StrokesAlgorithm.dll,ASCII,0x215e0,?getSmoothPressure@HHStrokesVaryWidthPressure@@IAEMAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@HM@Z
+StrokesAlgorithm.dll,ASCII,0x2168c,?loadFromWholePoints@HHStrokesFixWidth@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@M@Z
+StrokesAlgorithm.dll,ASCII,0x21716,?loadFromWholePoints@HHStrokesVaryWidthPressure@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@M@Z
+StrokesAlgorithm.dll,ASCII,0x218c9,?prepareBackwardPath@HHStrokesVaryWidthBackwardExtend@@IAE_NAAV?$QVector@VHHBackwardInfo@@@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAHVQPointF@@M@Z
+StrokesAlgorithm.dll,ASCII,0x21975,?prepareBackwardPath@HHStrokesVaryWidthBackwardTime@@IAE_NAAV?$QVector@VHHBackwardInfo@@@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAHVQPointF@@M@Z
+StrokesAlgorithm.dll,ASCII,0x21a93,?setPointsPressureInfo@HHStrokesVaryWidthBackwardExtend@@IAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAV?$QVector@VHHBackwardInfo@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x21bfe,?smoothPressures@HHStrokesVaryWidthPressure@@IAEXAAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@HH@Z
+StrokesAlgorithm.dll,ASCII,0x21c73,?startCreate@HHStrokesFixWidth@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x21d1e,?startCreate@HHStrokesFixWidthFill@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x21dcd,?startCreate@HHStrokesVaryWidthBackwardExtend@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x21e87,?startCreate@HHStrokesVaryWidthBackwardTime@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x21f3f,?startCreate@HHStrokesVaryWidthPressure@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x21ff3,?startCreate@HHStrokesVaryWidthTime@@UAE?AVQRectF@@AAV?$vector@VHHInkPoint@@V?$allocator@VHHInkPoint@@@std@@@std@@AAVQPainterPath@@VQPointF@@V?$QMap@VQString@@VQVariant@@@@M@Z
+StrokesAlgorithm.dll,ASCII,0x23a24,.?AVHHInkPoint@@
+ControlCenter.dll,ASCII,0x184d4,2sigRecvInfo(QString)
+ControlCenter.dll,ASCII,0x1d439,?eventFilter@HHEventManager@@EAE_NPAVQObject@@PAVQEvent@@@Z
+ControlCenter.dll,ASCII,0x1d53b,?getHHEventFilter@HHControllerFactory@@SAPAVIHHEventFillter@@XZ
+ControlCenter.dll,ASCII,0x1e5aa,hhHidTouchPixelToMM
+ControlCenter.dll,ASCII,0x1e5be,HHHidTouch.dll
+ControlCenter.dll,ASCII,0x20b84,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+HHIPC.dll,ASCII,0x247c,127.0.0.1
+HHIPC.dll,ASCII,0x24c0,bind failed%d!
+HHIPC.dll,ASCII,0x24d0,recvfrom failed !
+HHIPC.dll,ASCII,0x252e,sigRecvInfo
+HHIPC.dll,ASCII,0x25d0,MyUdpSocket
+HHIPC.dll,ASCII,0x2fe4,?getRemotHost@HHIPC@@QAE?AVQString@@XZ
+HHIPC.dll,ASCII,0x30d0,?sentInfo@HHIPC@@QAEHABVQString@@@Z
+HHIPC.dll,ASCII,0x30f4,?sigRecvInfo@HHIPC@@QAEXABVQString@@@Z
+HHIPC.dll,ASCII,0x36c2,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+HHIPC.dll,ASCII,0x4098,.?AVMyUdpSocket@@
+HHBaseClass.dll,ASCII,0x42b2,?eventFilter@QDialog@@MAE_NPAVQObject@@PAVQEvent@@@Z
+HHBaseClass.dll,ASCII,0x515a,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+HHIM.dll,ASCII,0xa0b2,SendMsg
+HHIM.dll,ASCII,0xa650,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+Foundation.dll,ASCII,0x898ac,socketTouchPoint
+Foundation.dll,ASCII,0x89f9c,fromJSONObj
+Foundation.dll,ASCII,0x8b8bc,HKEY_LOCAL_MACHINE\SOFTWARE
+Foundation.dll,ASCII,0x8b8d8,\Wow6432Node\HiClass\HiteTouchPro
+Foundation.dll,ASCII,0x8c0c8,processPenInfo
+Foundation.dll,ASCII,0x8c17c,processPenInfoWin7
+Foundation.dll,ASCII,0x8d130,e:\workspace\shuangping-merge\project\hitewpshelper_ui_dll\commonwhiteboard\qtsingleapplication\qtlockedfile.cpp
+Foundation.dll,ASCII,0x8d2e0,e:\workspace\shuangping-merge\project\hitewpshelper_ui_dll\commonwhiteboard\qtsingleapplication\qtlockedfile_win.cpp
+Foundation.dll,ASCII,0x8d4f8,"QtSingleCoreApplication: listen on local socket failed, %s"
+Foundation.dll,ASCII,0xa5245,?bindPresentation@HHSimpleCanvas@@UAEXPAVIHHPresentation@@@Z
+Foundation.dll,ASCII,0xa5826,?createDrawWidget@HHModule@@IAEXPAVQWidget@@PAV1@_N@Z
+Foundation.dll,ASCII,0xa64fb,?fromJSONObj@HHPresentation@@UAEXAAVQJsonObject@@@Z
+Foundation.dll,ASCII,0xa652f,?fromJSONObj@HHPrimitiveItemImpl@@UAEXAAVQJsonObject@@@Z
+Foundation.dll,ASCII,0xa6568,?fromJSONObj@HHSlide@@UAEXAAVQJsonObject@@@Z
+Foundation.dll,ASCII,0xa6fc8,?getEventFilter@HHSimpleCanvas@@UAEPAVIHHEventFillter@@XZ
+Foundation.dll,ASCII,0xa7583,?getJSONObj@HHPresentation@@UAEXAAVQJsonObject@@@Z
+Foundation.dll,ASCII,0xa75b6,?getJSONObj@HHPrimitiveItem@@UAEXAAVQJsonObject@@@Z
+Foundation.dll,ASCII,0xa75ea,?getJSONObj@HHPrimitiveItemImpl@@UAEXAAVQJsonObject@@@Z
+Foundation.dll,ASCII,0xa7622,?getJSONObj@HHSlide@@UAEXAAVQJsonObject@@@Z
+Foundation.dll,ASCII,0xac37c,?redoCommand@HHCommandPump@@UAEHXZ
+Foundation.dll,ASCII,0xac4a8,?removeLastRedoCommandByType@HHCommandPump@@UAEXABH@Z
+Foundation.dll,ASCII,0xac4de,?removeLastUndoCommandByType@HHCommandPump@@UAEXABH@Z
+Foundation.dll,ASCII,0xac9f6,?saveAllItemsToImage@HHSlide@@UAEXVQString@@VQRectF@@0@Z
+Foundation.dll,ASCII,0xaca2f,?saveToImage@HHSlide@@UAEXVQString@@VQRectF@@HH0@Z
+Foundation.dll,ASCII,0xad335,?setGeometryRect@HHSimpleCanvas@@UAEXVQRect@@@Z
+Foundation.dll,ASCII,0xad365,?setGeometryRect@HHThumbnailCanvas@@UAEXVQRect@@@Z
+Foundation.dll,ASCII,0xadc77,?setTransparentEnble@HHSimpleCanvas@@UAEH_N0@Z
+Foundation.dll,ASCII,0xaed0d,?undoCommand@HHCommandPump@@UAEHXZ
+Foundation.dll,ASCII,0xaf222,?viewMouseMoveEvent@HHSimpleCanvas@@UAEXPAVQMouseEvent@@@Z
+Foundation.dll,ASCII,0xaf25d,?viewMousePressEvent@HHSimpleCanvas@@UAEXPAVQMouseEvent@@@Z
+Foundation.dll,ASCII,0xaf299,?viewMouseReleaseEvent@HHSimpleCanvas@@UAEXPAVQMouseEvent@@@Z
+Foundation.dll,ASCII,0xb0828,?eventFilter@HHEventManager@@EAE_NPAVQObject@@PAVQEvent@@@Z
+Foundation.dll,ASCII,0xb09c4,?getHHEventFilter@HHControllerFactory@@SAPAVIHHEventFillter@@XZ
+Foundation.dll,ASCII,0xb0aea,hhHidTouchGetDeviceHandle
+Foundation.dll,ASCII,0xb0b04,HHHidTouch.dll
+Foundation.dll,ASCII,0xb1378,?sceneEventFilter@QGraphicsItem@@MAE_NPAV1@PAVQEvent@@@Z
+Foundation.dll,ASCII,0xb1fce,?eventFilter@QAbstractScrollArea@@MAE_NPAVQObject@@PAVQEvent@@@Z
+Foundation.dll,ASCII,0xb3ca4,?eventFilter@QGraphicsScene@@MAE_NPAVQObject@@PAVQEvent@@@Z
+Foundation.dll,ASCII,0xb607a,?listen@QLocalServer@@QAE_NABVQString@@@Z
+Foundation.dll,ASCII,0xb60a6,??0QLocalSocket@@QAE@PAVQObject@@@Z
+Foundation.dll,ASCII,0xb60cc,??1QLocalSocket@@UAE@XZ
+Foundation.dll,ASCII,0xb60e6,?connectToServer@QLocalSocket@@QAEXABVQString@@V?$QFlags@W4OpenModeFlag@QIODevice@@@@@Z
+Foundation.dll,ASCII,0xb6140,?waitForBytesWritten@QLocalSocket@@UAE_NH@Z
+Foundation.dll,ASCII,0xb616e,?waitForConnected@QLocalSocket@@QAE_NH@Z
+Foundation.dll,ASCII,0xb619a,?waitForDisconnected@QLocalSocket@@QAE_NH@Z
+Foundation.dll,ASCII,0xb61c8,?waitForReadyRead@QLocalSocket@@UAE_NH@Z
+Foundation.dll,ASCII,0xb6282,?nextPendingConnection@QLocalServer@@UAEPAVQLocalSocket@@XZ
+Foundation.dll,ASCII,0xb673c,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+Foundation.dll,ASCII,0xb761e,?installEventFilter@QObject@@QAEXPAV1@@Z
+Foundation.dll,ASCII,0xbb790,.?AVHHInkPoint@@
+HiteStrokeAccelerate.exe,ASCII,0x624c,[hitestrokeaccelerate]
+HiteStrokeAccelerate.exe,ASCII,0x627c,HiteStrokeAccelerate.exe
+HiteStrokeAccelerate.exe,ASCII,0x62e0,"HiteStrokeAccelerate already running, exit."
+HiteStrokeAccelerate.exe,ASCII,0x6398,strokeAccelerate-createWnd Error: 
+HiteStrokeAccelerate.exe,ASCII,0x6468,ID_SDK_STROKEACCELERATE
+HiteStrokeAccelerate.exe,ASCII,0x68ac,HHStrokeAccelerateVerShm
+HiteStrokeAccelerate.exe,ASCII,0x875c,?sentInfo@HHIPC@@QAEHABVQString@@@Z
+HiteStrokeAccelerate.exe,ASCII,0x8782,?sigRecvInfo@HHIPC@@QAEXABVQString@@@Z
+HiteStrokeAccelerate.exe,ASCII,0xa930,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+HiteStrokeAccelerate.exe,UTF-16LE,0x62b4,HiteStrokeAccelerate
+StrokeAccelerate.dll,ASCII,0x6de8,127.0.0.1
+StrokeAccelerate.dll,ASCII,0x6e2c,bind failed%d!
+StrokeAccelerate.dll,ASCII,0x6e3c,recvfrom failed !
+StrokeAccelerate.dll,ASCII,0x6eb8,HHStrokeAccelerateSDKMtx
+StrokeAccelerate.dll,ASCII,0x6ed4,HHStrokeAccelerateSDKShm
+StrokeAccelerate.dll,ASCII,0x6f2c,ID_SDK_STROKEACCELERATE
+StrokeAccelerate.dll,ASCII,0x6f64,[strokeaccelerate]
+StrokeAccelerate.dll,ASCII,0x6fbc,StrokeAccelerate::sltRecvInfo
+StrokeAccelerate.dll,ASCII,0x7090,strokeAccelerateShowWnd Create Window Error!
+StrokeAccelerate.dll,ASCII,0x70c0,strokeAccelerateInit
+StrokeAccelerate.dll,ASCII,0x70d8,HiteStrokeAccelerate.exe
+StrokeAccelerate.dll,ASCII,0x70f4,start HiteStrokeAccelerate:
+StrokeAccelerate.dll,ASCII,0x7128,strokeAccelerateEnable 
+StrokeAccelerate.dll,ASCII,0x7140,please call strokeAccelerateInit() first.
+StrokeAccelerate.dll,ASCII,0x716c,strokeAccelerateStart 
+StrokeAccelerate.dll,ASCII,0x72c0,strokeAccelerateRevert 
+StrokeAccelerate.dll,ASCII,0x72d8,strokeAccelerateVersion 
+StrokeAccelerate.dll,ASCII,0x72f4,strokeAccelerateScreenYear
+StrokeAccelerate.dll,ASCII,0x7488,MyUdpSocket2
+StrokeAccelerate.dll,ASCII,0x7518,StrokeAccelerate
+StrokeAccelerate.dll,ASCII,0x8970,StrokeAccelerate.dll
+StrokeAccelerate.dll,ASCII,0x8985,strokeAccelerateEnable
+StrokeAccelerate.dll,ASCII,0x899c,strokeAccelerateInit
+StrokeAccelerate.dll,ASCII,0x89b1,strokeAccelerateRevert
+StrokeAccelerate.dll,ASCII,0x89c8,strokeAccelerateStart
+StrokeAccelerate.dll,ASCII,0x90e6,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+StrokeAccelerate.dll,ASCII,0xa4f0,.?AVMyUdpSocket2@@
+StrokeAccelerate.dll,ASCII,0xa50c,.?AVMyUdpThread2@@
+StrokeAccelerate.dll,ASCII,0xa540,.?AV?$_Binder@U_Unforced@std@@P8StrokeAccelerate@@AEH_N@ZQAV3@_N@std@@
+StrokeAccelerate.dll,ASCII,0xa590,.?AV?$_Binder@U_Unforced@std@@P8StrokeAccelerate@@AEXABVQString@@@ZQAV3@ABU?$_Ph@$00@2@@std@@
+StrokeAccelerate.dll,ASCII,0xa628,.?AVStrokeAccelerate@@
+StrokeAccelerate.dll,ASCII,0xa670,.?AV?$_Func_impl@V?$_Binder@U_Unforced@std@@P8StrokeAccelerate@@AEXABVQString@@@ZQAV3@ABU?$_Ph@$00@2@@std@@V?$allocator@H@2@XABVQString@@@std@@
+StrokeAccelerate.dll,ASCII,0xa708,.?AV?$_Func_impl@V?$_Binder@U_Unforced@std@@P8StrokeAccelerate@@AEH_N@ZQAV3@_N@std@@V?$allocator@H@2@H$$V@std@@
+PressurePen.dll,ASCII,0x1642,processPenInfo
+PressurePenWin7.dll,ASCII,0x1cc6,processPenInfoWin7
+Gesture.dll,ASCII,0x19746,hhHidTouchIsEraser
+Gesture.dll,ASCII,0x1975a,HHHidTouch.dll
+Gesture.dll,ASCII,0x198e8,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+HHHidTouch.dll,ASCII,0x93b0,HHHidTouch Create Window Error!
+HHHidTouch.dll,ASCII,0x93d0,HHHidTouch RegisterRawInputDevices failed: 
+HHHidTouch.dll,ASCII,0x9404,hhHidTouchParsePoints failed:
+HHHidTouch.dll,ASCII,0x9424,[hhhidtouch]
+HHHidTouch.dll,ASCII,0x944c,HHHidTouch::init:
+HHHidTouch.dll,ASCII,0x94f0, Warning: please call hhHidTouchGetDeviceHandle when recieve WM_TOUCH message.
+HHHidTouch.dll,ASCII,0x9540, Error: need to call hhHidTouchGetDeviceHandle.
+HHHidTouch.dll,ASCII,0x9644,please call hhHidTouchInit first.
+HHHidTouch.dll,ASCII,0x9668,hhHidTouchLogicalToMM mm_width/mm_height param error:
+HHHidTouch.dll,ASCII,0x96a0,hhHidTouchLogicalToMM get touch desc error
+HHHidTouch.dll,ASCII,0x96cc,hhHidTouchPixelToMM mm_width/mm_height param error:
+HHHidTouch.dll,ASCII,0x9700,hhHidTouchPixelToMM screen param error:
+HHHidTouch.dll,ASCII,0x9728,hhHidTouchXYLogicalToMM mm_x/mm_y param error:
+HHHidTouch.dll,ASCII,0x9758,hhHidTouchXYLogicalToMM: get touch desc error
+HHHidTouch.dll,ASCII,0x9788,hhHidTouchXYLogicalToMM: touch device logical width/height error:
+HHHidTouch.dll,ASCII,0x97cc,hhHidTouchXYPixelToMM mm_x/mm_y param error:
+HHHidTouch.dll,ASCII,0x97fc,hhHidTouchXYPixelToMM screen param error:
+HHHidTouch.dll,ASCII,0x9828,hhHidTouchXYPixelToMM get touch desc error.
+HHHidTouch.dll,ASCII,0x9884,hhHidTouchGetDeviceHandle get info failed.
+HHHidTouch.dll,ASCII,0x98e8,hhHidTouchMMToLogical param:
+HHHidTouch.dll,ASCII,0x9918,hhHidTouchMMToLogical logical_width/logical_height param error:
+HHHidTouch.dll,ASCII,0x9958,hhHidTouchMMToLogical get touch desc error
+HHHidTouch.dll,ASCII,0x9984,hhHidTouchMMToPixel param:
+HHHidTouch.dll,ASCII,0x99b4,hhHidTouchMMToPixel px_width/px_height param error:
+HHHidTouch.dll,ASCII,0x99e8,hhHidTouchMMToPixel screen param error:
+HHHidTouch.dll,ASCII,0x9a10,hhHidTouchXYMMToLogical param:
+HHHidTouch.dll,ASCII,0x9a40,hhHidTouchXYMMToLogical logical_x/logical_y param error:
+HHHidTouch.dll,ASCII,0x9a7c,hhHidTouchXYMMToLogical: get touch desc error
+HHHidTouch.dll,ASCII,0x9aac,hhHidTouchXYMMToPixel param:
+HHHidTouch.dll,ASCII,0x9ad4,hhHidTouchXYMMToPixel px_x/px_y param error:
+HHHidTouch.dll,ASCII,0x9b04,hhHidTouchXYMMToPixel screen param error:
+HHHidTouch.dll,ASCII,0x9b30,hhHidTouchXYMMToPixel get touch desc error.
+HHHidTouch.dll,ASCII,0xa780,D:\bricks\hhhidtouch\bin\x86\release\HHHidTouch.pdb
+HHHidTouch.dll,ASCII,0xb76c,HHHidTouch.dll
+HHHidTouch.dll,ASCII,0xb88b,?hhHidTouchSetSync@@YAXPAXH@Z
+HHHidTouch.dll,ASCII,0xb9a0,hhHidTouchFree
+HHHidTouch.dll,ASCII,0xb9af,hhHidTouchGetDeviceHandle
+HHHidTouch.dll,ASCII,0xb9c9,hhHidTouchInit
+HHHidTouch.dll,ASCII,0xb9d8,hhHidTouchIsEraser
+HHHidTouch.dll,ASCII,0xb9eb,hhHidTouchIsFinePen
+HHHidTouch.dll,ASCII,0xb9ff,hhHidTouchLogicalToMM
+HHHidTouch.dll,ASCII,0xba15,hhHidTouchMMToLogical
+HHHidTouch.dll,ASCII,0xba2b,hhHidTouchMMToPixel
+HHHidTouch.dll,ASCII,0xba3f,hhHidTouchPixelToMM
+HHHidTouch.dll,ASCII,0xba53,hhHidTouchXYLogicalToMM
+HHHidTouch.dll,ASCII,0xba6b,hhHidTouchXYMMToLogical
+HHHidTouch.dll,ASCII,0xba83,hhHidTouchXYMMToPixel
+HHHidTouch.dll,ASCII,0xba99,hhHidTouchXYPixelToMM
+HHHidTouch.dll,ASCII,0xbf64,hid_enumerate
+HHHidTouch.dll,ASCII,0xbf74,hid_free_enumeration
+HHHidTouch.dll,ASCII,0xbf8c,hid_init
+HHHidTouch.dll,ASCII,0xbf98,hid_open_path
+HHHidTouch.dll,ASCII,0xbfa8,hid_write
+HHHidTouch.dll,ASCII,0xbfb4,hid_read
+HHHidTouch.dll,ASCII,0xbfc0,hid_set_nonblocking
+HHHidTouch.dll,ASCII,0xbfd6,hid_close
+HHHidTouch.dll,ASCII,0xbfe2,hid_error
+HHHidTouch.dll,ASCII,0xc648,?eventFilter@QObject@@UAE_NPAV1@PAVQEvent@@@Z
+HHHidTouch.dll,UTF-16LE,0x9384,HHHIDTOUCHWNDCLS
+hidapi.dll,ASCII,0x2727,hid_close
+hidapi.dll,ASCII,0x2731,hid_enumerate
+hidapi.dll,ASCII,0x273f,hid_error
+hidapi.dll,ASCII,0x2749,hid_exit
+hidapi.dll,ASCII,0x2752,hid_free_enumeration
+hidapi.dll,ASCII,0x2767,hid_get_feature_report
+hidapi.dll,ASCII,0x277e,hid_get_indexed_string
+hidapi.dll,ASCII,0x2795,hid_get_manufacturer_string
+hidapi.dll,ASCII,0x27b1,hid_get_product_string
+hidapi.dll,ASCII,0x27c8,hid_get_serial_number_string
+hidapi.dll,ASCII,0x27e5,hid_init
+hidapi.dll,ASCII,0x27ee,hid_open
+hidapi.dll,ASCII,0x27f7,hid_open_path
+hidapi.dll,ASCII,0x2805,hid_read
+hidapi.dll,ASCII,0x280e,hid_read_timeout
+hidapi.dll,ASCII,0x281f,hid_send_feature_report
+hidapi.dll,ASCII,0x2837,hid_set_nonblocking
+hidapi.dll,ASCII,0x284b,hid_write

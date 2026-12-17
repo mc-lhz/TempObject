@@ -1,0 +1,148 @@
+
+=== UIManager ===
+EA 0x414964
+xref 0x406F62
+// sub_406E90 0x406E90
+int __thiscall sub_406E90(int this, struct QObject *a2)
+{
+  QMessageLogger *v3; // eax
+  int v4; // eax
+  int v5; // eax
+  HHDeviceIdentify *Instance; // eax
+  int v8; // [esp-8h] [ebp-40h]
+  int v9; // [esp-4h] [ebp-3Ch]
+  _BYTE v10[4]; // [esp+Ch] [ebp-2Ch] BYREF
+  _BYTE v11[20]; // [esp+10h] [ebp-28h] BYREF
+  int v12; // [esp+24h] [ebp-14h]
+  _BYTE v13[4]; // [esp+28h] [ebp-10h] BYREF
+  int v14; // [esp+34h] [ebp-4h]
+
+  v12 = this;
+  QObject::QObject((QObject *)this, a2);
+  v14 = 0;
+  *(_DWORD *)(this + 8) = &IHHNativeCallback::`vftable';
+  *(_DWORD *)this = &UIManager::`vftable';
+  *(_DWORD *)(this + 8) = &UIManager::`vftable';
+  *(_DWORD *)(this + 12) = 0;
+  *(_DWORD *)(this + 16) = 0;
+  *(_DWORD *)(this + 20) = QListData::shared_null;
+  *(_DWORD *)(this + 24) = QListData::shared_null;
+  *(_DWORD *)(this + 28) = QMapDataBase::shared_null;
+  *(_BYTE *)(this + 32) = 1;
+  *(_DWORD *)(this + 36) = QListData::shared_null;
+  LOBYTE(v14) = 5;
+  *(_BYTE *)(this + 40) = 1;
+  QRect::QRect((QRect *)(this + 44));
+  QRect::QRect((QRect *)(this + 60));
+  *(_DWORD *)(this + 76) = 0;
+  *(_DWORD *)(this + 80) = 0;
+  *(_DWORD *)(this + 84) = 0;
+  v3 = QMessageLogger::QMessageLogger((QMessageLogger *)v10, nullptr, 0, nullptr);
+  v4 = QMessageLogger::debug(v3);
+  LOBYTE(v14) = 6;
+  v5 = QDebug::operator<<(v4);
+  v8 = *(_DWORD *)QDebug::operator<<(v5);
+  ++*(_DWORD *)(v8 + 12);
+  operator<<(&a2, v8, v9);
+  QDebug::~QDebug((QDebug *)&a2);
+  LOBYTE(v14) = 5;
+  QDebug::~QDebug((QDebug *)v13);
+  if ( HHDeviceIdentify::getInstance()
+    && (Instance = (HHDeviceIdentify *)HHDeviceIdentify::getInstance(), HHDeviceIdentify::isTouchScreen(Instance)) )
+  {
+    QVariant::QVariant((QVariant *)v11, "INTERACTIVE_DEVICE");
+    LOBYTE(v14) = 7;
+  }
+  else
+  {
+    QVariant::QVariant((QVariant *)v11, "PC");
+    LOBYTE(v14) = 8;
+  }
+  QObject::setProperty(QCoreApplication::self, "platform", (const struct QVariant *)v11);
+  QVariant::~QVariant((QVariant *)v11);
+  return this;
+}
+
+
+=== sltWpsPlayWindowHwnd ===
+EA 0x414B24
+xref 0x40A764
+// sub_40A6D0 0x40A6D0
+int __thiscall sub_40A6D0(_DWORD *this)
+{
+  _BYTE v3[4]; // [esp+8h] [ebp-14h] BYREF
+  void *Block; // [esp+Ch] [ebp-10h] BYREF
+  int v5; // [esp+18h] [ebp-4h]
+
+  Block = operator new(0xCu);
+  *(this + 4) = sub_40D7C0(0);
+  v5 = -1;
+  QMetaObject::normalizedType(&Block, "QList<shared_ptr<HwdStruct>>");
+  v5 = 1;
+  QMetaType::registerNormalizedType(&Block, sub_407710, sub_407690, 4, 7, 0);
+  v5 = -1;
+  QByteArray::~QByteArray((QByteArray *)&Block);
+  QObject::connect(
+    v3,
+    *(this + 4),
+    "2sigPPTPlayWindowHwnd(bool,QList<shared_ptr<HwdStruct>>)",
+    this,
+    "1sltWpsPlayWindowHwnd(bool,QList<shared_ptr<HwdStruct>>)",
+    0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)v3);
+  return QThread::start(*(this + 4), 7);
+}
+
+
+=== sltGetWpsCmd ===
+EA 0x414AD4
+xref 0x4095C8
+// sub_409570 0x409570
+int __thiscall sub_409570(_DWORD *this)
+{
+  _BYTE v3[4]; // [esp+Ch] [ebp-10h] BYREF
+  int v4; // [esp+18h] [ebp-4h]
+
+  operator new(0x10u);
+  v4 = -1;
+  *(this + 3) = sub_406330(nullptr);
+  sub_406610();
+  QObject::connect(v3, *(this + 3), "2sigReceiceMsg(QString)", this, "1sltGetWpsCmd(QString)", 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)v3);
+  sub_40A6D0(this);
+  return sub_409610();
+}
+
+
+=== sigPPTPlayWindowHwnd ===
+EA 0x414B60
+xref 0x40A76A
+// sub_40A6D0 0x40A6D0
+int __thiscall sub_40A6D0(_DWORD *this)
+{
+  _BYTE v3[4]; // [esp+8h] [ebp-14h] BYREF
+  void *Block; // [esp+Ch] [ebp-10h] BYREF
+  int v5; // [esp+18h] [ebp-4h]
+
+  Block = operator new(0xCu);
+  *(this + 4) = sub_40D7C0(0);
+  v5 = -1;
+  QMetaObject::normalizedType(&Block, "QList<shared_ptr<HwdStruct>>");
+  v5 = 1;
+  QMetaType::registerNormalizedType(&Block, sub_407710, sub_407690, 4, 7, 0);
+  v5 = -1;
+  QByteArray::~QByteArray((QByteArray *)&Block);
+  QObject::connect(
+    v3,
+    *(this + 4),
+    "2sigPPTPlayWindowHwnd(bool,QList<shared_ptr<HwdStruct>>)",
+    this,
+    "1sltWpsPlayWindowHwnd(bool,QList<shared_ptr<HwdStruct>>)",
+    0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)v3);
+  return QThread::start(*(this + 4), 7);
+}
+
+
+=== staticMetaObject ===
+EA 0x41B9C4

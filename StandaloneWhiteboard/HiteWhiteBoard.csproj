@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net40</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>false</UseWPF>
+    <PlatformTarget>x86</PlatformTarget>
+    <AssemblyName>HiteWhiteBoard</AssemblyName>
+    <RootNamespace>HiteWhiteBoard</RootNamespace>
+    <ApplicationIcon>HiteWPSHelper.ico</ApplicationIcon>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="WhiteboardApp.cs" />
+    <Compile Include="NativeMethods.cs" />
+    <Compile Include="WpsMonitor.cs" />
+    <Compile Include="OverlayManager.cs" />
+    <Compile Include="StrokeEngine.cs" />
+    <Compile Include="ToolbarManager.cs" />
+    <Compile Include="WhiteboardForm.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+
+</Project>

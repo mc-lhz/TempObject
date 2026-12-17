@@ -1,0 +1,4838 @@
+Key decompilation for HiteAddIn.exe
+
+
+====================================================================================================
+// _WinMain@16 @ 0x410900
+int __stdcall WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine, int nShowCmd)
+{
+  const WCHAR *CommandLineW; // eax
+  LPWSTR *v5; // ebx
+  int v7; // eax
+  int v8; // ecx
+  char *v9; // ebp
+  int v10; // eax
+  const WCHAR *v11; // ebx
+  int v12; // esi
+  CHAR *v13; // edi
+  int v14; // eax
+  bool v15; // cc
+  int v16; // esi
+  int v17; // edi
+  int pNumArgs; // [esp+4h] [ebp-18h] BYREF
+  int v19; // [esp+8h] [ebp-14h]
+  int v20; // [esp+10h] [ebp-Ch]
+  char *v21; // [esp+14h] [ebp-8h]
+  LPWSTR *v22; // [esp+18h] [ebp-4h]
+
+  CommandLineW = GetCommandLineW();
+  v5 = CommandLineToArgvW(CommandLineW, &pNumArgs);
+  v22 = v5;
+  if ( !v5 )
+    return -1;
+  v7 = unknown_libname_2((unsigned __int64)(unsigned int)(pNumArgs + 1) >> 30 != 0 ? -1 : 4 * (pNumArgs + 1));
+  v8 = pNumArgs;
+  v19 = 0;
+  v9 = (char *)v7;
+  v21 = (char *)v7;
+  if ( pNumArgs > 0 )
+  {
+    v10 = (int)v5 - v7;
+    v20 = (char *)v5 - v9;
+    do
+    {
+      v11 = *(const WCHAR **)&v9[v10];
+      v12 = WideCharToMultiByte(0, 0, v11, -1, nullptr, 0, nullptr, nullptr);
+      v13 = (CHAR *)unknown_libname_2(v12);
+      WideCharToMultiByte(0, 0, v11, -1, v13, v12, nullptr, nullptr);
+      v9 += 4;
+      v14 = v19 + 1;
+      *((_DWORD *)v9 - 1) = v13;
+      v8 = pNumArgs;
+      v15 = v14 < pNumArgs;
+      v19 = v14;
+      v10 = v20;
+    }
+    while ( v15 );
+    v9 = v21;
+    v5 = v22;
+  }
+  *(_DWORD *)&v9[4 * v8] = 0;
+  LocalFree(v5);
+  v16 = 0;
+  v17 = sub_404C90(pNumArgs, v9);
+  while ( v16 < pNumArgs )
+  {
+    if ( !*(_DWORD *)&v9[4 * v16] )
+      break;
+    j_j_free(*(void **)&v9[4 * v16++]);
+  }
+  j_j_free(v9);
+  return v17;
+}
+
+
+====================================================================================================
+// sub_404C90 @ 0x404C90
+int __cdecl sub_404C90(int a1, int a2)
+{
+  int v2; // esi
+  const struct QByteArray *v3; // eax
+  _DWORD *v4; // esi
+  struct QAbstractNativeEventFilter *v5; // eax
+  int v7[4]; // [esp+8h] [ebp-20h] BYREF
+  void *Block; // [esp+18h] [ebp-10h] BYREF
+  int v9; // [esp+24h] [ebp-4h]
+
+  SetUnhandledExceptionFilter(TopLevelExceptionFilter);
+  sub_4061E0((int)v7, (int)&a1, a2, (void *)1);
+  v9 = 0;
+  if ( (unsigned __int8)sub_406310(v7) )
+  {
+    Block = (void *)QString::fromAscii_helper("raise_window_noop", 17);
+    LOBYTE(v9) = 1;
+    sub_406320(&Block, 5000);
+    QString::~QString((QString *)&Block);
+    v2 = 0;
+  }
+  else
+  {
+    QByteArray::QByteArray((QByteArray *)&Block, "1", -1);
+    LOBYTE(v9) = 2;
+    qputenv("QT_PAN_TOUCHPOINTS", (const struct QByteArray *)&Block);
+    LOBYTE(v9) = 0;
+    QByteArray::~QByteArray((QByteArray *)&Block);
+    v3 = (const struct QByteArray *)QByteArray::number(&Block, -1, 10);
+    LOBYTE(v9) = 3;
+    qputenv("QT_BEARER_POLL_TIMEOUT", v3);
+    LOBYTE(v9) = 0;
+    QByteArray::~QByteArray((QByteArray *)&Block);
+    QGuiApplication::setQuitOnLastWindowClosed(0);
+    if ( sub_403C80() == 1 )
+      qInstallMessageHandler((void (__cdecl __high *)(enum QtMsgType, const struct QMessageLogContext *, const struct QString *))sub_403E70);
+    Block = operator new(0x58u);
+    LOBYTE(v9) = 4;
+    v4 = (_DWORD *)sub_406E90(0);
+    LOBYTE(v9) = 0;
+    sub_409570(v4);
+    Block = operator new(0xCu);
+    LOBYTE(v9) = 5;
+    v5 = (struct QAbstractNativeEventFilter *)sub_401D30(v4);
+    LOBYTE(v9) = 0;
+    QCoreApplication::installNativeEventFilter((QCoreApplication *)v7, v5);
+    v2 = QApplication::exec();
+  }
+  QApplication::~QApplication((QApplication *)v7);
+  return v2;
+}
+
+
+====================================================================================================
+// sub_40D2B0 @ 0x40D2B0
+void __thiscall sub_40D2B0(void *this, int a2)
+{
+  QVariant *v2; // eax
+  int v3; // eax
+  int v4; // eax
+  int v5; // eax
+  int v6; // eax
+  int v7; // eax
+  int v8; // eax
+  int v9; // eax
+  int v10; // eax
+  QMessageLogger *v11; // eax
+  int v12; // eax
+  int v13; // eax
+  int v14; // ecx
+  int v15; // ecx
+  int v16; // [esp-8h] [ebp-80h] BYREF
+  int v17; // [esp-4h] [ebp-7Ch] BYREF
+  _BYTE v18[4]; // [esp+10h] [ebp-68h] BYREF
+  _BYTE v19[16]; // [esp+14h] [ebp-64h] BYREF
+  _BYTE v20[16]; // [esp+24h] [ebp-54h] BYREF
+  _BYTE v21[8]; // [esp+34h] [ebp-44h] BYREF
+  _BYTE v22[8]; // [esp+3Ch] [ebp-3Ch] BYREF
+  _BYTE v23[8]; // [esp+44h] [ebp-34h] BYREF
+  void *v24; // [esp+4Ch] [ebp-2Ch]
+  _BYTE v25[4]; // [esp+50h] [ebp-28h] BYREF
+  _BYTE v26[4]; // [esp+54h] [ebp-24h] BYREF
+  int v27; // [esp+58h] [ebp-20h] BYREF
+  int v28; // [esp+5Ch] [ebp-1Ch] BYREF
+  int v29; // [esp+60h] [ebp-18h] BYREF
+  int v30; // [esp+64h] [ebp-14h] BYREF
+  int v31; // [esp+68h] [ebp-10h] BYREF
+  int v32; // [esp+74h] [ebp-4h]
+
+  v24 = this;
+  v31 = QString::fromAscii_helper(byte_4139A0, 0);
+  v32 = 2;
+  v29 = QString::fromAscii_helper("HiteBridge", 10);
+  v30 = QString::fromAscii_helper("Hiteclass", 9);
+  QSettings::QSettings(v21, 0, 1, &v30, &v29, 0);
+  QString::~QString((QString *)&v30);
+  LOBYTE(v32) = 5;
+  QString::~QString((QString *)&v29);
+  v28 = QString::fromAscii_helper("StartShellPath", 14);
+  v2 = QVariant::QVariant((QVariant *)v22);
+  LOBYTE(v32) = 7;
+  v3 = QSettings::value(v21, v20, &v28, v2);
+  LOBYTE(v32) = 8;
+  v4 = QVariant::toString(v3, &v27);
+  QString::operator=(&v31, v4);
+  QString::~QString((QString *)&v27);
+  QVariant::~QVariant((QVariant *)v20);
+  QVariant::~QVariant((QVariant *)v22);
+  LOBYTE(v32) = 5;
+  QString::~QString((QString *)&v28);
+  if ( !*(_DWORD *)(v31 + 4) )
+  {
+    v28 = QString::fromAscii_helper("HKEY_LOCAL_MACHINE\\SOFTWARE\\HiClass\\HiteLightBoard", 50);
+    LOBYTE(v32) = 9;
+    QSettings::QSettings(v23, &v28, 0, 0);
+    LOBYTE(v32) = 11;
+    QString::~QString((QString *)&v28);
+    QVariant::QVariant((QVariant *)v20, byte_4139A0);
+    LOBYTE(v32) = 12;
+    v27 = QString::fromAscii_helper("StartShellPath", 14);
+    LOBYTE(v32) = 13;
+    v5 = QSettings::value(v23, v19, &v27, v20);
+    LOBYTE(v32) = 14;
+    v6 = QVariant::toString(v5, v25);
+    LOBYTE(v32) = 15;
+    v7 = QString::trimmed(v6, v26);
+    QString::operator=(&v31, v7);
+    QString::~QString((QString *)v26);
+    QString::~QString((QString *)v25);
+    QVariant::~QVariant((QVariant *)v19);
+    QString::~QString((QString *)&v27);
+    QVariant::~QVariant((QVariant *)v20);
+    LOBYTE(v32) = 5;
+    QSettings::~QSettings((QSettings *)v23);
+    if ( !*(_DWORD *)(v31 + 4) )
+    {
+      v27 = QString::fromAscii_helper("HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\HiClass\\HiteLightBoard", 62);
+      LOBYTE(v32) = 16;
+      QSettings::QSettings(v23, &v27, 0, 0);
+      LOBYTE(v32) = 18;
+      QString::~QString((QString *)&v27);
+      QVariant::QVariant((QVariant *)v20, byte_4139A0);
+      LOBYTE(v32) = 19;
+      v28 = QString::fromAscii_helper("StartShellPath", 14);
+      LOBYTE(v32) = 20;
+      v8 = QSettings::value(v23, v19, &v28, v20);
+      LOBYTE(v32) = 21;
+      v9 = QVariant::toString(v8, v26);
+      LOBYTE(v32) = 22;
+      v10 = QString::trimmed(v9, v25);
+      QString::operator=(&v31, v10);
+      QString::~QString((QString *)v25);
+      QString::~QString((QString *)v26);
+      QVariant::~QVariant((QVariant *)v19);
+      QString::~QString((QString *)&v28);
+      QVariant::~QVariant((QVariant *)v20);
+      LOBYTE(v32) = 5;
+      QSettings::~QSettings((QSettings *)v23);
+    }
+  }
+  v11 = QMessageLogger::QMessageLogger((QMessageLogger *)v18, nullptr, 0, nullptr);
+  v12 = QMessageLogger::debug(v11);
+  LOBYTE(v32) = 23;
+  v13 = QDebug::operator<<(v12, "UIManager::startLightBorad", &v31);
+  QDebug::operator<<(v13);
+  LOBYTE(v32) = 5;
+  QDebug::~QDebug((QDebug *)v25);
+  v17 = 1;
+  v16 = v14;
+  QChar::QChar((QChar *)&v16, 47);
+  v17 = v15;
+  QChar::QChar((QChar *)&v17, 92);
+  QString::replace(&v31);
+  sub_40B880(a2, &v31);
+  QSettings::~QSettings((QSettings *)v21);
+  QString::~QString((QString *)&v31);
+}
+
+
+====================================================================================================
+// sub_40B880 @ 0x40B880
+void __thiscall sub_40B880(struct QObject *this, int a2, const struct QString *a3)
+{
+  QMessageLogger *v4; // eax
+  int v5; // eax
+  const struct QString *v6; // esi
+  int v7; // eax
+  int v8; // eax
+  void (__thiscall *v9)(QMetaObject::Connection *__hidden); // esi
+  _DWORD *v10; // esi
+  int v11; // eax
+  int v12; // ebx
+  QMessageLogger *v13; // eax
+  int v14; // eax
+  int v15; // eax
+  QMessageLogger *v16; // eax
+  int v17; // eax
+  int v18; // eax
+  _BYTE v19[20]; // [esp+10h] [ebp-40h] BYREF
+  _BYTE v20[20]; // [esp+24h] [ebp-2Ch] BYREF
+  _BYTE v21[4]; // [esp+38h] [ebp-18h] BYREF
+  void *Block; // [esp+3Ch] [ebp-14h] BYREF
+  int v23; // [esp+40h] [ebp-10h] BYREF
+  int v24; // [esp+4Ch] [ebp-4h]
+
+  v4 = QMessageLogger::QMessageLogger((QMessageLogger *)v20, nullptr, 0, nullptr);
+  v5 = QMessageLogger::info(v4);
+  v6 = a3;
+  v24 = 0;
+  v7 = QDebug::operator<<(v5);
+  v8 = QDebug::operator<<(v7);
+  QDebug::operator<<(v8);
+  v24 = -1;
+  QDebug::~QDebug((QDebug *)&Block);
+  QFileInfo::QFileInfo((QFileInfo *)v21, v6);
+  v24 = 1;
+  if ( !QFileInfo::exists((QFileInfo *)v21) )
+  {
+    v16 = QMessageLogger::QMessageLogger((QMessageLogger *)v19, nullptr, 0, nullptr);
+    v17 = QMessageLogger::critical(v16);
+    LOBYTE(v24) = 9;
+    v18 = QDebug::operator<<(v17);
+    QDebug::operator<<(v18);
+    QDebug::~QDebug((QDebug *)&a2);
+    goto LABEL_14;
+  }
+  v9 = QMetaObject::Connection::~Connection;
+  if ( !*((_DWORD *)this + 19) )
+  {
+    v10 = operator new(8u);
+    Block = v10;
+    LOBYTE(v24) = 2;
+    QProcess::QProcess((QProcess *)v10, this);
+    *v10 = &QProcess::`vftable';
+    LOBYTE(v24) = 1;
+    *((_DWORD *)this + 19) = v10;
+    QObject::connect(&Block, v10, "2started()", this, "1sltStarted()", 0);
+    v9 = QMetaObject::Connection::~Connection;
+    QMetaObject::Connection::~Connection((QMetaObject::Connection *)&Block);
+    QObject::connect(
+      &Block,
+      *((_DWORD *)this + 19),
+      "2finished(int,QProcess::ExitStatus)",
+      this,
+      "1sltFinished(int,QProcess::ExitStatus)",
+      0);
+    QMetaObject::Connection::~Connection((QMetaObject::Connection *)&Block);
+    QObject::connect(
+      &Block,
+      *((_DWORD *)this + 19),
+      "2errorOccurred(QProcess::ProcessError)",
+      this,
+      "1sltErrorOccurred(QProcess::ProcessError)",
+      0);
+    QMetaObject::Connection::~Connection((QMetaObject::Connection *)&Block);
+  }
+  if ( !*((_DWORD *)this + 20) )
+  {
+    Block = operator new(0x10u);
+    LOBYTE(v24) = 3;
+    v11 = sub_401EB0(this);
+    *((_DWORD *)this + 20) = v11;
+    LOBYTE(v24) = 1;
+    QObject::connect(
+      &Block,
+      v11,
+      "2signalIsExist(const QString &, bool)",
+      this,
+      "1sltIsExist(const QString &, bool)",
+      0);
+    v9((QMetaObject::Connection *)&Block);
+  }
+  sub_4024C0(*((_DWORD *)this + 20));
+  Block = (void *)QString::fromAscii_helper("/HiteLightBoard.exe", 19);
+  LOBYTE(v24) = 4;
+  sub_402200(&Block);
+  QString::~QString((QString *)&Block);
+  v23 = QListData::shared_null;
+  v12 = a2;
+  LOBYTE(v24) = 5;
+  if ( (unsigned __int8)QString::operator==(a2, "left") )
+  {
+    a2 = QString::fromAscii_helper("showScreen|0", 12);
+    LOBYTE(v24) = 6;
+  }
+  else
+  {
+    if ( !(unsigned __int8)QString::operator==(v12, "right") )
+    {
+      v13 = QMessageLogger::QMessageLogger((QMessageLogger *)v20, nullptr, 0, nullptr);
+      v14 = QMessageLogger::critical(v13);
+      LOBYTE(v24) = 8;
+      v15 = QDebug::operator<<(v14);
+      QDebug::operator<<(v15);
+      LOBYTE(v24) = 5;
+      QDebug::~QDebug((QDebug *)&a2);
+      goto LABEL_12;
+    }
+    a2 = QString::fromAscii_helper("showScreen|1", 12);
+    LOBYTE(v24) = 7;
+  }
+  sub_402150(&a2);
+  LOBYTE(v24) = 5;
+  QString::~QString((QString *)&a2);
+LABEL_12:
+  QProcess::start(*((_DWORD *)this + 19), a3, &v23, 3);
+  sub_401EF0();
+LABEL_14:
+  QFileInfo::~QFileInfo((QFileInfo *)v21);
+}
+
+
+====================================================================================================
+// sub_40DEC0 @ 0x40DEC0
+_DWORD *__stdcall sub_40DEC0(_DWORD *a1)
+{
+  char v1; // al
+  volatile signed __int32 *v2; // eax
+  HWND *v3; // ebx
+  HWND *v4; // esi
+  WCHAR *v5; // edi
+  int v6; // edi
+  int v7; // eax
+  unsigned int v8; // eax
+  LPARAM v9; // edi
+  int v10; // eax
+  volatile signed __int32 *v11; // edi
+  unsigned int v12; // eax
+  HWND *v13; // eax
+  unsigned int v14; // ebx
+  void *Block; // [esp+10h] [ebp-3Ch] BYREF
+  HWND *v17; // [esp+14h] [ebp-38h]
+  int v18; // [esp+18h] [ebp-34h]
+  LPARAM lParam; // [esp+1Ch] [ebp-30h] BYREF
+  volatile signed __int32 *v20; // [esp+20h] [ebp-2Ch]
+  char v21[4]; // [esp+24h] [ebp-28h] BYREF
+  int v22; // [esp+28h] [ebp-24h] BYREF
+  int v23; // [esp+2Ch] [ebp-20h] BYREF
+  char v24[4]; // [esp+30h] [ebp-1Ch] BYREF
+  unsigned int v25; // [esp+34h] [ebp-18h]
+  unsigned int v26; // [esp+38h] [ebp-14h]
+  char v27; // [esp+3Fh] [ebp-Dh]
+  int v28; // [esp+48h] [ebp-4h]
+
+  *a1 = QListData::shared_null;
+  v28 = 0;
+  v26 = 1;
+  v25 = 1;
+  v1 = QString::fromAscii_helper("wpp.exe", 7);
+  v2 = (volatile signed __int32 *)sub_40D890(v1);
+  if ( v2 )
+  {
+    Block = nullptr;
+    v17 = nullptr;
+    v18 = 0;
+    v20 = v2;
+    lParam = (LPARAM)&Block;
+    v28 = 1;
+    EnumWindows(EnumFunc, (LPARAM)&lParam);
+    v3 = (HWND *)Block;
+    v4 = v17;
+    if ( Block != v17 )
+    {
+      do
+      {
+        if ( !GetParent(*v3) )
+        {
+          v5 = (WCHAR *)unknown_libname_2(500);
+          GetWindowTextW(*v3, v5, 249);
+          QString::fromWCharArray(v24, v5, -1);
+          LOBYTE(v28) = 2;
+          v22 = QString::fromAscii_helper("WPS", 3);
+          v6 = v26 | 2;
+          LOBYTE(v28) = 3;
+          v26 = v6;
+          v25 = v6;
+          if ( QString::indexOf(v24, &v22, 0, 1) == -1
+            || (v23 = QString::fromAscii_helper(" - [", 4),
+                v28 = 4,
+                v26 = v6 | 4,
+                v25 = v6 | 4,
+                v7 = QString::indexOf(v24, &v23, 0, 1),
+                v27 = 1,
+                v7 == -1) )
+          {
+            v27 = 0;
+          }
+          v8 = v26;
+          if ( (v26 & 4) != 0 )
+          {
+            v26 &= ~4u;
+            QString::~QString((QString *)&v23);
+            v8 = v26;
+          }
+          v28 = 2;
+          v26 = v8 & 0xFFFFFFFD;
+          v25 = v8 & 0xFFFFFFFD;
+          QString::~QString((QString *)&v22);
+          if ( v27 )
+          {
+            sub_40D6E0(&lParam);
+            v9 = lParam;
+            LOBYTE(v28) = 5;
+            QString::operator=(lParam, "wps");
+            v10 = sub_4074A0(v21, "hht_play:", v24);
+            QString::operator=(v9 + 4, v10);
+            QString::~QString((QString *)v21);
+            *(_DWORD *)(v9 + 8) = *v3;
+            sub_40DB00(&lParam);
+            v11 = v20;
+            if ( v20 )
+            {
+              if ( !_InterlockedExchangeAdd(v20 + 1, 0xFFFFFFFF) )
+              {
+                (**(void (__thiscall ***)(volatile signed __int32 *))v11)(v11);
+                if ( !_InterlockedExchangeAdd(v11 + 2, 0xFFFFFFFF) )
+                  (*(void (__thiscall **)(volatile signed __int32 *))(*v11 + 4))(v11);
+              }
+            }
+          }
+          LOBYTE(v28) = 1;
+          QString::~QString((QString *)v24);
+        }
+        ++v3;
+      }
+      while ( v3 != v4 );
+      v3 = (HWND *)Block;
+    }
+    if ( v3 )
+    {
+      v12 = (v18 - (int)v3) >> 2;
+      if ( v12 > 0x3FFFFFFF )
+        invalid_parameter_noinfo_noreturn();
+      if ( 4 * v12 >= 0x1000 )
+      {
+        if ( ((unsigned __int8)v3 & 0x1F) != 0 )
+          invalid_parameter_noinfo_noreturn();
+        v13 = (HWND *)*(v3 - 1);
+        if ( v13 >= v3 )
+          invalid_parameter_noinfo_noreturn();
+        v14 = (char *)v3 - (char *)v13;
+        if ( v14 < 4 )
+          invalid_parameter_noinfo_noreturn();
+        if ( v14 > 0x23 )
+          invalid_parameter_noinfo_noreturn();
+        v3 = v13;
+      }
+      j_free(v3);
+    }
+  }
+  return a1;
+}
+
+
+====================================================================================================
+// sub_40DBA0 @ 0x40DBA0
+_DWORD *__stdcall sub_40DBA0(_DWORD *a1)
+{
+  int v1; // ebx
+  char v2; // al
+  volatile signed __int32 *v3; // eax
+  HWND *v4; // ecx
+  HWND *v5; // esi
+  WCHAR *v6; // edi
+  int v7; // ebx
+  int v8; // eax
+  int v9; // eax
+  bool v10; // bl
+  LPARAM v11; // edi
+  int v12; // eax
+  volatile signed __int32 *v13; // edi
+  unsigned int v14; // eax
+  HWND *v15; // eax
+  unsigned int v16; // ecx
+  void *Block; // [esp+10h] [ebp-48h] BYREF
+  HWND *v19; // [esp+14h] [ebp-44h]
+  int v20; // [esp+18h] [ebp-40h]
+  LPARAM lParam; // [esp+1Ch] [ebp-3Ch] BYREF
+  volatile signed __int32 *v22; // [esp+20h] [ebp-38h]
+  unsigned int v23; // [esp+24h] [ebp-34h]
+  char v24[4]; // [esp+28h] [ebp-30h] BYREF
+  char v25[4]; // [esp+2Ch] [ebp-2Ch] BYREF
+  int v26; // [esp+30h] [ebp-28h] BYREF
+  int v27; // [esp+34h] [ebp-24h] BYREF
+  int v28; // [esp+38h] [ebp-20h] BYREF
+  HWND *v29; // [esp+3Ch] [ebp-1Ch]
+  unsigned int v30; // [esp+40h] [ebp-18h]
+  int v31; // [esp+44h] [ebp-14h] BYREF
+  char v32; // [esp+4Bh] [ebp-Dh]
+  int v33; // [esp+54h] [ebp-4h]
+
+  *a1 = QListData::shared_null;
+  v33 = 0;
+  v1 = 1;
+  v30 = 1;
+  v2 = QString::fromAscii_helper("POWERPNT.EXE", 12);
+  v3 = (volatile signed __int32 *)sub_40D890(v2);
+  if ( v3 )
+  {
+    Block = nullptr;
+    v19 = nullptr;
+    v20 = 0;
+    v22 = v3;
+    lParam = (LPARAM)&Block;
+    v33 = 1;
+    EnumWindows(EnumFunc, (LPARAM)&lParam);
+    v4 = (HWND *)Block;
+    v5 = v19;
+    v29 = (HWND *)Block;
+    if ( Block != v19 )
+    {
+      do
+      {
+        if ( !GetParent(*v4) )
+        {
+          v6 = (WCHAR *)unknown_libname_2(500);
+          GetWindowTextW(*v29, v6, 249);
+          QString::fromWCharArray(&v31, v6, -1);
+          LOBYTE(v33) = 2;
+          v27 = QString::fromAscii_helper("PowerPoint", 10);
+          LOBYTE(v33) = 3;
+          v7 = v1 | 2;
+          v30 = v7;
+          if ( QString::indexOf(&v31, &v27, 0, 1) == -1
+            || (v28 = QString::fromAscii_helper(" - ", 3),
+                v33 = 4,
+                v7 |= 4u,
+                v30 = v7,
+                v8 = QString::indexOf(&v31, &v28, 0, 1),
+                v32 = 1,
+                v8 == -1) )
+          {
+            v32 = 0;
+          }
+          if ( (v7 & 4) != 0 )
+          {
+            v7 &= ~4u;
+            QString::~QString((QString *)&v28);
+          }
+          v33 = 2;
+          v23 = v7 & 0xFFFFFFFD;
+          v30 = v7 & 0xFFFFFFFD;
+          QString::~QString((QString *)&v27);
+          if ( v32 )
+          {
+            if ( *(int *)(v31 + 4) <= 12 )
+              goto LABEL_36;
+            v26 = QString::fromAscii_helper("- PowerPoint", 12);
+            LOBYTE(v33) = 5;
+            v9 = QString::right(&v31, v25, 12);
+            LOBYTE(v33) = 6;
+            v10 = QString::indexOf(v9, &v26, 0, 1) != -1;
+            QString::~QString((QString *)v25);
+            LOBYTE(v33) = 2;
+            QString::~QString((QString *)&v26);
+            if ( !v10 )
+            {
+LABEL_36:
+              sub_40D6E0(&lParam);
+              v11 = lParam;
+              LOBYTE(v33) = 7;
+              QString::operator=(lParam, "office");
+              v12 = sub_4074A0(v24, "hht_play:", &v31);
+              QString::operator=(v11 + 4, v12);
+              QString::~QString((QString *)v24);
+              *(_DWORD *)(v11 + 8) = *v29;
+              sub_40DB00(&lParam);
+              v13 = v22;
+              if ( v22 )
+              {
+                if ( !_InterlockedExchangeAdd(v22 + 1, 0xFFFFFFFF) )
+                {
+                  (**(void (__thiscall ***)(volatile signed __int32 *))v13)(v13);
+                  if ( !_InterlockedExchangeAdd(v13 + 2, 0xFFFFFFFF) )
+                    (*(void (__thiscall **)(volatile signed __int32 *))(*v13 + 4))(v13);
+                }
+              }
+            }
+          }
+          LOBYTE(v33) = 1;
+          QString::~QString((QString *)&v31);
+          v1 = v23;
+        }
+        v4 = v29 + 1;
+        v29 = v4;
+      }
+      while ( v4 != v5 );
+      v4 = (HWND *)Block;
+    }
+    if ( v4 )
+    {
+      v14 = (v20 - (int)v4) >> 2;
+      if ( v14 > 0x3FFFFFFF )
+        invalid_parameter_noinfo_noreturn();
+      if ( 4 * v14 >= 0x1000 )
+      {
+        if ( ((unsigned __int8)v4 & 0x1F) != 0 )
+          invalid_parameter_noinfo_noreturn();
+        v15 = (HWND *)*(v4 - 1);
+        if ( v15 >= v4 )
+          invalid_parameter_noinfo_noreturn();
+        v16 = (char *)v4 - (char *)v15;
+        if ( v16 < 4 )
+          invalid_parameter_noinfo_noreturn();
+        if ( v16 > 0x23 )
+          invalid_parameter_noinfo_noreturn();
+        v4 = v15;
+      }
+      j_free(v4);
+    }
+  }
+  return a1;
+}
+
+
+====================================================================================================
+// sub_40A6D0 @ 0x40A6D0
+int __thiscall sub_40A6D0(_DWORD *this)
+{
+  _BYTE v3[4]; // [esp+8h] [ebp-14h] BYREF
+  void *Block; // [esp+Ch] [ebp-10h] BYREF
+  int v5; // [esp+18h] [ebp-4h]
+
+  Block = operator new(0xCu);
+  *(this + 4) = sub_40D7C0(0);
+  v5 = -1;
+  QMetaObject::normalizedType(&Block, "QList<shared_ptr<HwdStruct>>");
+  v5 = 1;
+  QMetaType::registerNormalizedType(&Block, sub_407710, sub_407690, 4, 7, 0);
+  v5 = -1;
+  QByteArray::~QByteArray((QByteArray *)&Block);
+  QObject::connect(
+    v3,
+    *(this + 4),
+    "2sigPPTPlayWindowHwnd(bool,QList<shared_ptr<HwdStruct>>)",
+    this,
+    "1sltWpsPlayWindowHwnd(bool,QList<shared_ptr<HwdStruct>>)",
+    0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)v3);
+  return QThread::start(*(this + 4), 7);
+}
+
+
+====================================================================================================
+// sub_409570 @ 0x409570
+int __thiscall sub_409570(_DWORD *this)
+{
+  _BYTE v3[4]; // [esp+Ch] [ebp-10h] BYREF
+  int v4; // [esp+18h] [ebp-4h]
+
+  operator new(0x10u);
+  v4 = -1;
+  *(this + 3) = sub_406330(nullptr);
+  sub_406610();
+  QObject::connect(v3, *(this + 3), "2sigReceiceMsg(QString)", this, "1sltGetWpsCmd(QString)", 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)v3);
+  sub_40A6D0(this);
+  return sub_409610();
+}
+
+
+====================================================================================================
+// sub_40CCB0 @ 0x40CCB0
+void __thiscall sub_40CCB0(char *this, char a2, int a3, int a4, int a5, int a6)
+{
+  QMessageLogger *v7; // eax
+  int v8; // eax
+  int v9; // eax
+  int v10; // eax
+  __int128 v11; // xmm0
+  __int128 v12; // xmm0
+  QListData *v13; // ebx
+  int v14; // edi
+  int *v15; // eax
+  volatile signed __int32 *v16; // esi
+  int v17; // ebx
+  int v18; // eax
+  int v19; // [esp-Ch] [ebp-88h]
+  int v20; // [esp-8h] [ebp-84h]
+  int v21; // [esp-8h] [ebp-84h]
+  const char *v22; // [esp-4h] [ebp-80h]
+  UINT v23; // [esp+0h] [ebp-7Ch]
+  _BYTE v24[4]; // [esp+10h] [ebp-6Ch] BYREF
+  _BYTE v25[16]; // [esp+14h] [ebp-68h] BYREF
+  __int128 v26; // [esp+24h] [ebp-58h] BYREF
+  __int128 v27; // [esp+34h] [ebp-48h] BYREF
+  __int128 v28; // [esp+44h] [ebp-38h] BYREF
+  int v29; // [esp+54h] [ebp-28h]
+  volatile signed __int32 *v30; // [esp+58h] [ebp-24h]
+  _BYTE v31[4]; // [esp+5Ch] [ebp-20h] BYREF
+  _BYTE v32[4]; // [esp+60h] [ebp-1Ch] BYREF
+  _BYTE v33[4]; // [esp+64h] [ebp-18h] BYREF
+  char *v34; // [esp+68h] [ebp-14h]
+  _BYTE v35[4]; // [esp+6Ch] [ebp-10h] BYREF
+  int v36; // [esp+78h] [ebp-4h]
+
+  v34 = this;
+  v36 = 0;
+  v7 = QMessageLogger::QMessageLogger((QMessageLogger *)v24, nullptr, 0, nullptr);
+  v8 = QMessageLogger::info(v7);
+  LOBYTE(v36) = 1;
+  v9 = QDebug::operator<<(v8);
+  v20 = *(_DWORD *)QDebug::operator<<(v9);
+  ++*(_DWORD *)(v20 + 12);
+  operator<<(v32, v20, &a3);
+  QDebug::~QDebug((QDebug *)v32);
+  LOBYTE(v36) = 0;
+  QDebug::~QDebug((QDebug *)v31);
+  v10 = QObject::property(QCoreApplication::self, v25, "LightBoardPos");
+  LOBYTE(v36) = 2;
+  QVariant::toString(v10, v33);
+  QVariant::~QVariant((QVariant *)v25);
+  QRect::QRect((QRect *)&v27);
+  QRect::QRect((QRect *)&v26);
+  if ( *(this + 40) )
+  {
+    v27 = *(_OWORD *)(this + 44);
+    v11 = *(_OWORD *)(this + 60);
+  }
+  else
+  {
+    v27 = *(_OWORD *)(this + 60);
+    v11 = *(_OWORD *)(this + 44);
+  }
+  v26 = v11;
+  QRect::QRect((QRect *)&v28);
+  QString::QString((QString *)v35);
+  LOBYTE(v36) = 5;
+  if ( (unsigned __int8)QString::operator==(v33, "left") )
+  {
+    v12 = v27;
+    v22 = "right";
+  }
+  else
+  {
+    v12 = v26;
+    v22 = "left";
+  }
+  v28 = v12;
+  QString::operator=(v35, v22);
+  v13 = (QListData *)(this + 20);
+  v14 = 0;
+  if ( (int)QListData::size(v13) > 0 )
+  {
+    do
+    {
+      v15 = (int *)*QListData::at(v13, v14);
+      v16 = (volatile signed __int32 *)v15[1];
+      v17 = *v15;
+      if ( v16 )
+        _InterlockedIncrement(v16 + 1);
+      v30 = v16;
+      v29 = v17;
+      LOBYTE(v36) = 6;
+      if ( (unsigned __int8)operator==(v17, &a2) )
+      {
+        v21 = QRect::height((QRect *)&v28);
+        v19 = QRect::width((QRect *)&v28);
+        QRect::top((QRect *)&v28);
+        v18 = QRect::left((QRect *)&v28);
+        SetWindowPos(*(HWND *)(v17 + 8), nullptr, v18, v19, v21, 64, v23);
+        QVariant::QVariant((QVariant *)v25, (const struct QString *)v35);
+        LOBYTE(v36) = 7;
+        QObject::setProperty(QCoreApplication::self, "LightBoardPos", (const struct QVariant *)v25);
+        LOBYTE(v36) = 6;
+        QVariant::~QVariant((QVariant *)v25);
+        HHDocPlayer::switchChangeCanvasGmy(*(HHDocPlayer **)(v17 + 4), (const struct QRect *)&v28);
+        sub_40D2B0(v34, (int)v35);
+      }
+      LOBYTE(v36) = 5;
+      if ( v16 )
+      {
+        if ( !_InterlockedExchangeAdd(v16 + 1, 0xFFFFFFFF) )
+        {
+          (**(void (__thiscall ***)(volatile signed __int32 *))v16)(v16);
+          if ( !_InterlockedExchangeAdd(v16 + 2, 0xFFFFFFFF) )
+            (*(void (__thiscall **)(volatile signed __int32 *))(*v16 + 4))(v16);
+        }
+      }
+      ++v14;
+      v13 = (QListData *)(v34 + 20);
+    }
+    while ( v14 < QListData::size((QListData *)(v34 + 20)) );
+  }
+  QString::~QString((QString *)v35);
+  QString::~QString((QString *)v33);
+  QString::~QString((QString *)&a2);
+}
+
+
+====================================================================================================
+// sub_40F370 @ 0x40F370
+QThread *__thiscall sub_40F370(QThread *this, const char *a2)
+{
+  int v4; // eax
+
+  if ( !a2 )
+    return nullptr;
+  v4 = strcmp(a2, "WpsMonitor");
+  if ( v4 )
+    v4 = v4 < 0 ? -1 : 1;
+  if ( v4 )
+    return (QThread *)QThread::qt_metacast(this, a2);
+  else
+    return this;
+}
+
+
+====================================================================================================
+// sub_407630 @ 0x407630
+void *__thiscall sub_407630(void *Block, char a2)
+{
+  sub_407330();
+  if ( (a2 & 1) != 0 )
+    sub_40F939(Block);
+  return Block;
+}
+
+
+====================================================================================================
+// sub_407517 @ 0x407517
+void *__thiscall sub_407517(char *this, char a2)
+{
+  return sub_407630(this - 8, a2);
+}
+
+
+====================================================================================================
+// sub_409CD0 @ 0x409CD0
+int __thiscall sub_409CD0(_DWORD *this, const struct QString *a2)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  int v4; // eax
+  void **v5; // eax
+  void **v6; // eax
+  int v7; // eax
+  bool v8; // bl
+  int v9; // ecx
+  void **v10; // eax
+  void **v11; // eax
+  char *v12; // esi
+  int v14; // [esp-4h] [ebp-54h] BYREF
+  char v15[20]; // [esp+10h] [ebp-40h] BYREF
+  _DWORD *v16; // [esp+24h] [ebp-2Ch]
+  int v17; // [esp+28h] [ebp-28h] BYREF
+  int v18; // [esp+2Ch] [ebp-24h] BYREF
+  char v19[4]; // [esp+30h] [ebp-20h] BYREF
+  char v20[4]; // [esp+34h] [ebp-1Ch] BYREF
+  char v21[4]; // [esp+38h] [ebp-18h] BYREF
+  char v22[4]; // [esp+3Ch] [ebp-14h] BYREF
+  char v23[4]; // [esp+40h] [ebp-10h] BYREF
+  int v24; // [esp+4Ch] [ebp-4h]
+
+  v16 = this;
+  v2 = QMessageLogger::QMessageLogger((QMessageLogger *)v15, nullptr, 0, nullptr);
+  v3 = QMessageLogger::info(v2);
+  v24 = 0;
+  v4 = QDebug::operator<<(v3);
+  QDebug::operator<<(v4);
+  v24 = -1;
+  QDebug::~QDebug((QDebug *)&v18);
+  v18 = QString::fromAscii_helper("::", 2);
+  v24 = 1;
+  QString::split(a2, v20, &v18, 0, 1);
+  QString::~QString((QString *)&v18);
+  QString::QString((QString *)v23);
+  QString::QString((QString *)v22);
+  QString::QString((QString *)v19);
+  LOBYTE(v24) = 6;
+  if ( (int)QListData::size((QListData *)v20) > 1 )
+  {
+    v5 = QListData::at((QListData *)v20, 0);
+    QString::operator=(v22, v5);
+    v6 = QListData::at((QListData *)v20, 1);
+    QString::operator=(v23, v6);
+  }
+  v18 = QString::fromAscii_helper("/", 1);
+  LOBYTE(v24) = 7;
+  v7 = QString::indexOf(v23, &v18, 0, 1);
+  LOBYTE(v24) = 6;
+  v8 = v7 != -1;
+  QString::~QString((QString *)&v18);
+  if ( v8 )
+  {
+    v17 = QString::fromAscii_helper("/", 1);
+    LOBYTE(v24) = 8;
+    QString::split(v23, v21, &v17, 0, 1);
+    LOBYTE(v24) = 6;
+    QString::~QString((QString *)&v17);
+    if ( (int)QListData::size((QListData *)v21) > 1 )
+    {
+      v10 = QListData::at((QListData *)v21, 0);
+      QString::operator=(v19, v10);
+      v11 = QListData::at((QListData *)v21, 1);
+      QString::operator=(v23, v11);
+    }
+    sub_401EF0();
+  }
+  v12 = (char *)(v16 - 2);
+  if ( v16[1] )
+  {
+    v14 = v9;
+    QString::QString((QString *)&v14, a2);
+    sub_4064B0(v14);
+  }
+  if ( (unsigned __int8)QString::operator==(v23, "ID_ITEM_COPY") )
+  {
+    sub_40B190((int)v12, (int)v22);
+  }
+  else if ( (unsigned __int8)QString::operator==(v23, "ID_ITEM_LNPAGE") )
+  {
+    sub_40B5B0((int)v12, (int)v22);
+  }
+  else if ( (unsigned __int8)QString::operator==(v23, "ID_ITEM_COMBINE") )
+  {
+    sub_40ABB0((int)v12, (int)v22);
+  }
+  else if ( (unsigned __int8)QString::operator==(v23, "ID_ITEM_BOARD") )
+  {
+    sub_40A7B0(v12, (int)v22, (const struct QString *)v19);
+  }
+  QString::~QString((QString *)v19);
+  QString::~QString((QString *)v22);
+  QString::~QString((QString *)v23);
+  return sub_401EF0();
+}
+
+
+====================================================================================================
+// sub_40F040 @ 0x40F040
+int *__thiscall sub_40F040(QObjectData **this)
+{
+  QObjectData *v1; // ecx
+
+  v1 = *(this + 1);
+  if ( *((_DWORD *)v1 + 6) )
+    return (int *)QObjectData::dynamicMetaObject(v1);
+  else
+    return &dword_4200AC;
+}
+
+
+====================================================================================================
+// sub_40F0D0 @ 0x40F0D0
+QObject *__thiscall sub_40F0D0(QObject *this, const char *a2)
+{
+  int v4; // eax
+  int v5; // eax
+
+  if ( !a2 )
+    return nullptr;
+  v4 = strcmp(a2, "UIManager");
+  if ( v4 )
+    v4 = v4 < 0 ? -1 : 1;
+  if ( !v4 )
+    return this;
+  v5 = strcmp(a2, "IHHNativeCallback");
+  if ( v5 )
+    v5 = v5 < 0 ? -1 : 1;
+  if ( v5 )
+    return (QObject *)QObject::qt_metacast(this, a2);
+  else
+    return this != nullptr ? (QObject *)((char *)this + 8) : nullptr;
+}
+
+
+====================================================================================================
+// sub_40F060 @ 0x40F060
+int __thiscall sub_40F060(void *this, int a2, int a3, _DWORD **a4)
+{
+  int result; // eax
+  int v5; // esi
+
+  result = QObject::qt_metacall(a2, a3, a4);
+  v5 = result;
+  if ( result >= 0 )
+  {
+    if ( a2 )
+    {
+      if ( a2 != 12 )
+        return v5;
+      if ( result < 12 )
+        **a4 = -1;
+    }
+    else if ( result < 12 )
+    {
+      sub_40F170(this, 0, result, a4);
+      return v5 - 12;
+    }
+    return result - 12;
+  }
+  return result;
+}
+
+
+====================================================================================================
+// sub_40F170 @ 0x40F170
+void __cdecl sub_40F170(char *a1, int a2, int a3, int a4)
+{
+  int v4; // ecx
+  __int128 *v5; // eax
+  __int128 *v6; // [esp-14h] [ebp-18h] BYREF
+  __int128 v7; // [esp-10h] [ebp-14h] BYREF
+
+  if ( !a2 )
+  {
+    switch ( a3 )
+    {
+      case 0:
+        HIDWORD(v7) = v4;
+        sub_406DE0((QListData *)((char *)&v7 + 12), *(QListData **)(a4 + 8));
+        sub_40CF40(**(unsigned __int8 **)(a4 + 4), HIDWORD(v7));
+        break;
+      case 1:
+        sub_40CC10(*(_DWORD *)(a4 + 4));
+        break;
+      case 2:
+        HIDWORD(v7) = v4;
+        QString::QString((QString *)((char *)&v7 + 12), *(const struct QString **)(a4 + 4));
+        sub_40C120(SBYTE12(v7));
+        break;
+      case 3:
+        HIDWORD(v7) = v4;
+        QString::QString((QString *)((char *)&v7 + 12), *(const struct QString **)(a4 + 4));
+        sub_40BDD0(SBYTE12(v7));
+        break;
+      case 4:
+        v5 = *(__int128 **)(a4 + 8);
+        v6 = &v7;
+        v7 = *v5;
+        QString::QString((QString *)&v6, *(const struct QString **)(a4 + 4));
+        sub_40CCB0(a1, (char)v6, v7, SDWORD1(v7), SDWORD2(v7), SHIDWORD(v7));
+        break;
+      case 5:
+        HIDWORD(v7) = v4;
+        QString::QString((QString *)((char *)&v7 + 12), *(const struct QString **)(a4 + 4));
+        sub_40BCC0(SBYTE12(v7));
+        break;
+      case 6:
+        sub_40BB80(a1, 0);
+        break;
+      case 7:
+        sub_40BFD0(**(_DWORD **)(a4 + 4));
+        break;
+      case 8:
+        sub_40C060(**(_DWORD **)(a4 + 4), **(_DWORD **)(a4 + 8));
+        break;
+      case 9:
+        sub_40CC40(a1);
+        break;
+      case 10:
+        sub_40C910(*(_DWORD *)(a4 + 4), **(unsigned __int8 **)(a4 + 8));
+        break;
+      case 11:
+        sub_40CA90(**(_DWORD **)(a4 + 4));
+        break;
+      default:
+        return;
+    }
+  }
+}
+
+
+====================================================================================================
+// sub_406440 @ 0x406440
+QObject *__thiscall sub_406440(QObject *Block, char a2)
+{
+  int v3; // ecx
+
+  v3 = *((_DWORD *)Block + 2);
+  *(_DWORD *)Block = &SClient::`vftable';
+  (*(void (__thiscall **)(int))(*(_DWORD *)v3 + 52))(v3);
+  QObject::~QObject(Block);
+  if ( (a2 & 1) != 0 )
+    sub_40F939(Block);
+  return Block;
+}
+
+
+====================================================================================================
+// sub_40ECC0 @ 0x40ECC0
+int __thiscall sub_40ECC0(void *this, int a2, int a3, int a4)
+{
+  int result; // eax
+  int v6; // esi
+
+  result = QObject::qt_metacall(a2, a3, a4);
+  v6 = result;
+  if ( result >= 0 )
+  {
+    if ( a2 )
+    {
+      if ( a2 != 12 )
+        return v6;
+      if ( result < 6 )
+        goto LABEL_7;
+    }
+    else if ( result < 6 )
+    {
+LABEL_7:
+      sub_40EEC0(this, a2, result, a4);
+    }
+    v6 -= 6;
+    return v6;
+  }
+  return result;
+}
+
+
+====================================================================================================
+// sub_40EEC0 @ 0x40EEC0
+void __cdecl sub_40EEC0(struct QObject *a1, int a2, int a3, int a4)
+{
+  int v4; // ecx
+  _DWORD **v5; // esi
+  _DWORD v6[2]; // [esp-4h] [ebp-8h] BYREF
+  int savedregs; // [esp+4h] [ebp+0h]
+
+  if ( a2 )
+  {
+    if ( a2 == 12 )
+    {
+      if ( a3 == 4 )
+      {
+        v5 = (_DWORD **)a4;
+        if ( !**(_DWORD **)(a4 + 4) )
+        {
+          **(_DWORD **)a4 = sub_40EE20();
+          return;
+        }
+      }
+      else
+      {
+        if ( a3 != 5 )
+        {
+          **(_DWORD **)a4 = -1;
+          return;
+        }
+        v5 = (_DWORD **)a4;
+        if ( !**(_DWORD **)(a4 + 4) )
+        {
+          **(_DWORD **)a4 = sub_40ED80(v6[1], savedregs);
+          return;
+        }
+      }
+      **v5 = -1;
+      return;
+    }
+    if ( a2 == 10 && **(void (__thiscall ***)(struct QObject *, char))(a4 + 4) == sub_40EFD0 )
+      **(_DWORD **)a4 = 0;
+  }
+  else
+  {
+    switch ( a3 )
+    {
+      case 0:
+        v6[0] = v4;
+        QString::QString((QString *)v6, *(const struct QString **)(a4 + 4));
+        sub_40EFD0(a1, v6[0]);
+        break;
+      case 1:
+        sub_406A10(a1, 0);
+        break;
+      case 2:
+        sub_4067F0(a1, 0);
+        break;
+      case 3:
+        sub_406860(a1);
+        break;
+      case 4:
+        sub_406970(**(_DWORD **)(a4 + 4));
+        break;
+      case 5:
+        sub_4068D0(**(_DWORD **)(a4 + 4));
+        break;
+      default:
+        return;
+    }
+  }
+}
+
+
+====================================================================================================
+// sub_406A10 @ 0x406A10
+void __thiscall sub_406A10(struct QObject *this)
+{
+  int v2; // ecx
+  struct QTextCodec *v3; // eax
+  QMessageLogger *v4; // eax
+  int v5; // eax
+  int v6; // eax
+  int v7; // ecx
+  int i; // esi
+  const struct QString *v9; // eax
+  int v10; // ecx
+  volatile signed __int32 *v11; // edi
+  QString *v12; // esi
+  QString *v13; // ebx
+  int v14; // [esp-8h] [ebp-48h] BYREF
+  _BYTE *v15; // [esp-4h] [ebp-44h]
+  _BYTE v16[20]; // [esp+10h] [ebp-30h] BYREF
+  _BYTE v17[4]; // [esp+24h] [ebp-1Ch] BYREF
+  _BYTE v18[4]; // [esp+28h] [ebp-18h] BYREF
+  _BYTE v19[4]; // [esp+2Ch] [ebp-14h] BYREF
+  volatile signed __int32 *v20; // [esp+30h] [ebp-10h] BYREF
+  int v21; // [esp+3Ch] [ebp-4h]
+
+  v2 = *((_DWORD *)this + 2);
+  v15 = v18;
+  QIODevice::readAll(v2);
+  v21 = 0;
+  v3 = QTextCodec::codecForName("UTF-8");
+  QTextCodec::toUnicode(v3, v19, v18);
+  LOBYTE(v21) = 1;
+  v4 = QMessageLogger::QMessageLogger((QMessageLogger *)v16, nullptr, 0, nullptr);
+  v5 = QMessageLogger::info(v4);
+  LOBYTE(v21) = 2;
+  v6 = QDebug::operator<<(v5);
+  QDebug::operator<<(v6);
+  LOBYTE(v21) = 1;
+  QDebug::~QDebug((QDebug *)v17);
+  v14 = v7;
+  QString::QString((QString *)&v14, (const struct QString *)v19);
+  sub_402D60(&v20, v15);
+  LOBYTE(v21) = 3;
+  for ( i = 0; i < QListData::size((QListData *)&v20); ++i )
+  {
+    v9 = (const struct QString *)QListData::at((QListData *)&v20, i);
+    v14 = v10;
+    QString::QString((QString *)&v14, v9);
+    sub_40EFD0(this, (char)v15);
+  }
+  v11 = v20;
+  LOBYTE(v21) = 4;
+  if ( *v20 )
+  {
+    if ( *v20 == -1 || _InterlockedExchangeAdd(v20, 0xFFFFFFFF) )
+      goto LABEL_10;
+    v11 = v20;
+  }
+  v12 = (QString *)&v11[*((_DWORD *)v11 + 3) + 4];
+  v13 = (QString *)&v11[*((_DWORD *)v11 + 2) + 4];
+  while ( v12 != v13 )
+  {
+    v12 = (QString *)((char *)v12 - 4);
+    QString::~QString(v12);
+  }
+  QListData::dispose((struct QListData::Data *)v11);
+LABEL_10:
+  QString::~QString((QString *)v19);
+  QByteArray::~QByteArray((QByteArray *)v18);
+}
+
+
+====================================================================================================
+// sub_402D60 @ 0x402D60
+int __thiscall sub_402D60(_DWORD *this, int a2, int a3)
+{
+  _DWORD *v3; // esi
+  int v4; // ecx
+  _DWORD v6[10]; // [esp-4h] [ebp-28h] BYREF
+
+  v6[4] = 0;
+  v3 = this + 3;
+  v6[6] = *(this + 3);
+  v6[9] = 0;
+  v6[5] = QListData::shared_null;
+  *(this + 3) = QListData::shared_null;
+  sub_401EF0();
+  sub_401EF0();
+  v6[0] = v4;
+  QString::QString((QString *)v6, (const struct QString *)&a3);
+  sub_402E20(v6[0]);
+  sub_402B90(v3);
+  QString::~QString((QString *)&a3);
+  return a2;
+}
+
+
+====================================================================================================
+// sub_402E20 @ 0x402E20
+void __thiscall sub_402E20(_DWORD *this, char a2)
+{
+  _DWORD *v2; // edi
+  int v3; // eax
+  int v4; // eax
+  int v5; // eax
+  int v6; // ecx
+  int v7; // esi
+  int v8; // eax
+  int v9; // eax
+  int v10; // eax
+  int v11; // ebx
+  int v12; // eax
+  int v13; // eax
+  int v14; // ecx
+  int v15; // [esp-Ch] [ebp-50h] BYREF
+  int v16; // [esp-8h] [ebp-4Ch] BYREF
+  int v17; // [esp-4h] [ebp-48h]
+  char v18[4]; // [esp+10h] [ebp-34h] BYREF
+  char v19[4]; // [esp+14h] [ebp-30h] BYREF
+  int v20; // [esp+18h] [ebp-2Ch] BYREF
+  int v21; // [esp+1Ch] [ebp-28h] BYREF
+  char v22[4]; // [esp+20h] [ebp-24h] BYREF
+  int v23; // [esp+24h] [ebp-20h] BYREF
+  char v24[4]; // [esp+28h] [ebp-1Ch] BYREF
+  _DWORD *v25; // [esp+2Ch] [ebp-18h]
+  char v26[4]; // [esp+30h] [ebp-14h] BYREF
+  int v27; // [esp+34h] [ebp-10h] BYREF
+  int v28; // [esp+40h] [ebp-4h]
+
+  v25 = this;
+  v2 = this + 2;
+  v3 = *(this + 2);
+  v28 = 0;
+  if ( *(_DWORD *)(v3 + 4) )
+  {
+    v4 = sub_402CB0(v24, this + 2, &a2);
+    QString::operator=(&a2, v4);
+    QString::~QString((QString *)v24);
+  }
+  QString::QString((QString *)&v27);
+  LOBYTE(v28) = 1;
+  v23 = QString::fromAscii_helper("(^\\[length=)(\\d+)(\\])", 21);
+  LOBYTE(v28) = 2;
+  QRegExp::QRegExp((QRegExp *)v26);
+  LOBYTE(v28) = 3;
+  QRegExp::setPattern((QRegExp *)v26, (const struct QString *)&v23);
+  if ( QRegExp::indexIn(v26, &a2, 0, 0) == -1 )
+  {
+    QString::operator=(v2, &a2);
+  }
+  else
+  {
+    QRegExp::cap(v26, v18, 0);
+    LOBYTE(v28) = 4;
+    QRegExp::cap(v26, v19, 1);
+    LOBYTE(v28) = 5;
+    QRegExp::cap(v26, v24, 2);
+    LOBYTE(v28) = 6;
+    v5 = QString::toInt((QString *)v24, nullptr, 10);
+    v17 = 1;
+    v16 = 0;
+    v15 = v6;
+    v7 = v5;
+    v21 = v5;
+    QChar::QChar((QChar *)&v15, 93);
+    v8 = QString::indexOf(&a2);
+    v17 = -1;
+    v20 = v8 + 1;
+    v9 = QString::mid(&a2, v22, v8 + 1);
+    QString::operator=(&v27, v9);
+    QString::~QString((QString *)v22);
+    v10 = *(_DWORD *)(v27 + 4);
+    if ( v10 == v7 )
+    {
+      sub_402150(&v27);
+      QString::operator=(v2, byte_4139A0);
+    }
+    else if ( v10 < v7 )
+    {
+      QString::operator=(v2, &a2);
+    }
+    v11 = v21;
+    if ( *(_DWORD *)(v27 + 4) > v21 )
+    {
+      v17 = v21;
+      v12 = QString::mid(&v27, &v21, 0);
+      QString::operator=(&v27, v12);
+      QString::~QString((QString *)&v21);
+      sub_402150(&v27);
+      QString::operator=(v2, byte_4139A0);
+      v16 = -1;
+      v13 = QString::mid(&a2, &v20, v11 + v20);
+      QString::operator=(&a2, v13);
+      QString::~QString((QString *)&v20);
+      v16 = v14;
+      QString::QString((QString *)&v16, (const struct QString *)&a2);
+      sub_402E20(v17);
+    }
+    QString::~QString((QString *)v24);
+    QString::~QString((QString *)v19);
+    QString::~QString((QString *)v18);
+  }
+  QRegExp::~QRegExp((QRegExp *)v26);
+  QString::~QString((QString *)&v23);
+  QString::~QString((QString *)&v27);
+  QString::~QString((QString *)&a2);
+}
+
+
+====================================================================================================
+// sub_4067F0 @ 0x4067F0
+void sub_4067F0()
+{
+  QMessageLogger *v0; // eax
+  int v1; // eax
+  _BYTE v2[20]; // [esp+4h] [ebp-24h] BYREF
+  _BYTE v3[4]; // [esp+18h] [ebp-10h] BYREF
+  int v4; // [esp+24h] [ebp-4h]
+
+  v0 = QMessageLogger::QMessageLogger((QMessageLogger *)v2, nullptr, 0, nullptr);
+  v1 = QMessageLogger::info(v0);
+  v4 = 0;
+  QDebug::operator<<(v1);
+  QDebug::~QDebug((QDebug *)v3);
+}
+
+
+====================================================================================================
+// sub_406860 @ 0x406860
+void sub_406860()
+{
+  QMessageLogger *v0; // eax
+  int v1; // eax
+  _BYTE v2[20]; // [esp+4h] [ebp-24h] BYREF
+  _BYTE v3[4]; // [esp+18h] [ebp-10h] BYREF
+  int v4; // [esp+24h] [ebp-4h]
+
+  v0 = QMessageLogger::QMessageLogger((QMessageLogger *)v2, nullptr, 0, nullptr);
+  v1 = QMessageLogger::info(v0);
+  v4 = 0;
+  QDebug::operator<<(v1);
+  QDebug::~QDebug((QDebug *)v3);
+}
+
+
+====================================================================================================
+// sub_406970 @ 0x406970
+void __stdcall sub_406970(int a1)
+{
+  QMessageLogger *v1; // eax
+  int v2; // eax
+  int v3; // [esp-Ch] [ebp-38h]
+  _BYTE v4[24]; // [esp+4h] [ebp-28h] BYREF
+  _BYTE v5[4]; // [esp+1Ch] [ebp-10h] BYREF
+  int v6; // [esp+28h] [ebp-4h]
+
+  v1 = QMessageLogger::QMessageLogger((QMessageLogger *)v4, nullptr, 0, nullptr);
+  v2 = QMessageLogger::info(v1);
+  v6 = 0;
+  v3 = *(_DWORD *)QDebug::operator<<(v2);
+  ++*(_DWORD *)(v3 + 12);
+  operator<<(&a1, v3, "SClient::slotStateChanged");
+  QDebug::~QDebug((QDebug *)&a1);
+  QDebug::~QDebug((QDebug *)v5);
+}
+
+
+====================================================================================================
+// sub_4068D0 @ 0x4068D0
+void __stdcall sub_4068D0(int a1)
+{
+  QMessageLogger *v1; // eax
+  int v2; // eax
+  int v3; // [esp-Ch] [ebp-38h]
+  _BYTE v4[24]; // [esp+4h] [ebp-28h] BYREF
+  _BYTE v5[4]; // [esp+1Ch] [ebp-10h] BYREF
+  int v6; // [esp+28h] [ebp-4h]
+
+  v1 = QMessageLogger::QMessageLogger((QMessageLogger *)v4, nullptr, 0, nullptr);
+  v2 = QMessageLogger::info(v1);
+  v6 = 0;
+  v3 = *(_DWORD *)QDebug::operator<<(v2);
+  ++*(_DWORD *)(v3 + 12);
+  operator<<(&a1, v3, "SClient::slotError");
+  QDebug::~QDebug((QDebug *)&a1);
+  QDebug::~QDebug((QDebug *)v5);
+}
+
+
+====================================================================================================
+// sub_40CF40 @ 0x40CF40
+void __thiscall sub_40CF40(char *this, char a2, volatile signed __int32 *a3)
+{
+  char *v3; // esi
+  void (__cdecl *v4)(struct QListData::Data *); // edi
+  volatile signed __int32 *v5; // edi
+  int v6; // ebx
+  QMessageLogger *v7; // eax
+  int v8; // eax
+  int v9; // eax
+  int v10; // eax
+  int v11; // eax
+  int v12; // eax
+  int *v13; // ecx
+  volatile signed __int32 *v14; // esi
+  char v15; // al
+  int *v16; // ecx
+  volatile signed __int32 *v17; // esi
+  char *v18; // esi
+  void **v19; // esi
+  void **v20; // edx
+  char *v21; // esi
+  int v22; // esi
+  bool v23; // zf
+  volatile signed __int32 *v24; // esi
+  volatile signed __int32 *v25; // esi
+  int *v26; // [esp-Ch] [ebp-64h] BYREF
+  int v27; // [esp-8h] [ebp-60h] BYREF
+  const char *v28; // [esp-4h] [ebp-5Ch]
+  char v29[20]; // [esp+10h] [ebp-48h] BYREF
+  volatile signed __int32 *v30; // [esp+24h] [ebp-34h] BYREF
+  int **v31; // [esp+28h] [ebp-30h]
+  int **v32; // [esp+2Ch] [ebp-2Ch]
+  int v33; // [esp+30h] [ebp-28h]
+  int v34; // [esp+34h] [ebp-24h]
+  volatile signed __int32 *v35; // [esp+38h] [ebp-20h]
+  int *v36; // [esp+3Ch] [ebp-1Ch]
+  char v37[4]; // [esp+40h] [ebp-18h] BYREF
+  int *v38; // [esp+44h] [ebp-14h]
+  char *v39; // [esp+48h] [ebp-10h]
+  int v40; // [esp+54h] [ebp-4h]
+
+  v3 = this;
+  v39 = this;
+  v4 = (void (__cdecl *)(struct QListData::Data *))QListData::dispose;
+  v40 = 0;
+  if ( !a2 )
+    goto LABEL_45;
+  sub_406D60(&v30, this + 24);
+  if ( !v33 )
+    goto LABEL_40;
+  while ( v31 != v32 )
+  {
+    v5 = (volatile signed __int32 *)(*v31)[1];
+    v6 = **v31;
+    if ( v5 )
+      _InterlockedIncrement(v5 + 1);
+    v35 = v5;
+    v34 = v6;
+    LOBYTE(v40) = 2;
+    if ( !v33 )
+      goto LABEL_34;
+    v28 = v37;
+    v7 = QMessageLogger::QMessageLogger((QMessageLogger *)v29, nullptr, 0, nullptr);
+    v8 = QMessageLogger::info(v7);
+    LOBYTE(v40) = 3;
+    v28 = (const char *)(v6 + 4);
+    v27 = v6;
+    v26 = (int *)(v6 + 8);
+    v9 = QDebug::operator<<(v8);
+    v10 = QDebug::operator<<(v9);
+    v11 = QDebug::operator<<(v10);
+    v12 = QDebug::operator<<(v11);
+    QDebug::operator<<(v12);
+    LOBYTE(v40) = 2;
+    QDebug::~QDebug((QDebug *)v37);
+    v28 = "1";
+    *((_DWORD *)v3 + 21) = 0;
+    if ( (unsigned __int8)QString::operator==(v6 + 8, v28) )
+    {
+      *((_DWORD *)v3 + 21) = 1;
+      v36 = &v27;
+      v13 = &v27;
+      v38 = &v27;
+      v27 = 0;
+      v28 = nullptr;
+      if ( v5 )
+        _InterlockedIncrement(v5 + 1);
+      v14 = (volatile signed __int32 *)v28;
+      if ( v28 && !_InterlockedExchangeAdd((volatile signed __int32 *)v28 + 1, 0xFFFFFFFF) )
+      {
+        (**(void (__thiscall ***)(volatile signed __int32 *))v14)(v14);
+        if ( !_InterlockedExchangeAdd(v14 + 2, 0xFFFFFFFF) )
+          (*(void (__thiscall **)(volatile signed __int32 *))(*v14 + 4))(v14);
+        v13 = v38;
+      }
+      v13[1] = (int)v5;
+      *v13 = v6;
+      v26 = v13;
+      LOBYTE(v40) = 4;
+      sub_406DE0((QListData *)&v26, (QListData *)&a3);
+      LOBYTE(v40) = 2;
+      v15 = sub_408010(v26, v27, v28);
+      goto LABEL_25;
+    }
+    if ( (unsigned __int8)QString::operator==(v6 + 8, "2") )
+    {
+      *((_DWORD *)v3 + 21) = 16;
+      v36 = &v27;
+      v16 = &v27;
+      v38 = &v27;
+      v27 = 0;
+      v28 = nullptr;
+      if ( v5 )
+        _InterlockedIncrement(v5 + 1);
+      v17 = (volatile signed __int32 *)v28;
+      if ( v28 && !_InterlockedExchangeAdd((volatile signed __int32 *)v28 + 1, 0xFFFFFFFF) )
+      {
+        (**(void (__thiscall ***)(volatile signed __int32 *, int))v17)(v17, v27);
+        if ( !_InterlockedExchangeAdd(v17 + 2, 0xFFFFFFFF) )
+          (*(void (__thiscall **)(volatile signed __int32 *))(*v17 + 4))(v17);
+        v16 = v38;
+      }
+      v16[1] = (int)v5;
+      *v16 = v6;
+      v26 = v16;
+      LOBYTE(v40) = 5;
+      sub_406DE0((QListData *)&v26, (QListData *)&a3);
+      LOBYTE(v40) = 2;
+      v15 = sub_407A30(v39, v26, v27, v28);
+LABEL_25:
+      if ( v15 )
+      {
+        v18 = v39;
+        if ( (int)QListData::size((QListData *)(v39 + 24)) > 0 )
+        {
+          v19 = QListData::at((QListData *)(v18 + 24), -1);
+          v20 = QListData::end((QListData *)(v39 + 24));
+          v21 = (char *)(v19 + 1);
+          if ( v21 != (char *)v20 )
+          {
+            while ( **(_DWORD **)v21 != v6 )
+            {
+              v21 += 4;
+              if ( v21 == (char *)v20 )
+                goto LABEL_34;
+            }
+            v22 = (v21 - (char *)QListData::begin((QListData *)(v39 + 24))) >> 2;
+            if ( v22 != -1 )
+              sub_40A590((void *)v22);
+          }
+        }
+        goto LABEL_34;
+      }
+    }
+    v33 = 0;
+LABEL_34:
+    if ( v5 )
+    {
+      if ( !_InterlockedExchangeAdd(v5 + 1, 0xFFFFFFFF) )
+      {
+        (**(void (__thiscall ***)(volatile signed __int32 *))v5)(v5);
+        if ( !_InterlockedExchangeAdd(v5 + 2, 0xFFFFFFFF) )
+          (*(void (__thiscall **)(volatile signed __int32 *))(*v5 + 4))(v5);
+      }
+    }
+    ++v31;
+    v23 = v33 == 1;
+    v33 ^= 1u;
+    v3 = v39;
+    if ( v23 )
+      break;
+  }
+  v4 = (void (__cdecl *)(struct QListData::Data *))QListData::dispose;
+LABEL_40:
+  v24 = v30;
+  LOBYTE(v40) = 6;
+  if ( *v30 )
+  {
+    if ( *v30 != -1 && !_InterlockedExchangeAdd(v30, 0xFFFFFFFF) )
+    {
+      v24 = v30;
+      goto LABEL_44;
+    }
+  }
+  else
+  {
+LABEL_44:
+    sub_409C70(&v24[*((_DWORD *)v24 + 2) + 4], &v24[*((_DWORD *)v24 + 3) + 4]);
+    v4((struct QListData::Data *)v24);
+  }
+LABEL_45:
+  v25 = a3;
+  v40 = 7;
+  if ( *a3 )
+  {
+    if ( *a3 != -1 && !_InterlockedDecrement(a3) )
+    {
+      v25 = a3;
+      goto LABEL_49;
+    }
+  }
+  else
+  {
+LABEL_49:
+    sub_409C70(&v25[*((_DWORD *)v25 + 2) + 4], &v25[*((_DWORD *)v25 + 3) + 4]);
+    v4((struct QListData::Data *)v25);
+  }
+}
+
+
+====================================================================================================
+// sub_40CC10 @ 0x40CC10
+int __thiscall sub_40CC10(_DWORD *this, const struct QString *a2)
+{
+  int result; // eax
+  _DWORD *v3; // [esp-4h] [ebp-Ch] BYREF
+
+  if ( *(this + 3) )
+  {
+    v3 = this;
+    QString::QString((QString *)&v3, a2);
+    return sub_4064B0(v3);
+  }
+  return result;
+}
+
+
+====================================================================================================
+// sub_40C120 @ 0x40C120
+void __thiscall sub_40C120(_DWORD *this, char a2)
+{
+  int v2; // edi
+  QMessageLogger *v3; // eax
+  int v4; // eax
+  int v5; // eax
+  int v6; // eax
+  bool v7; // bl
+  void **v8; // eax
+  void **v9; // eax
+  const struct QString *v10; // eax
+  int v11; // esi
+  void **v12; // eax
+  QString *v13; // eax
+  int v14; // eax
+  volatile signed __int32 *v15; // esi
+  int v16; // eax
+  bool v17; // bl
+  void **v18; // eax
+  void **v19; // eax
+  volatile signed __int32 *v20; // edi
+  int v21; // esi
+  int v22; // ecx
+  int v23; // ecx
+  int v24; // ecx
+  int v25; // ecx
+  int v26; // ecx
+  _DWORD *v27; // esi
+  int v28; // ecx
+  volatile signed __int32 *v29; // esi
+  QThread *v30; // ecx
+  volatile signed __int32 *v31; // edi
+  QString *v32; // esi
+  QString *v33; // ebx
+  int v34; // eax
+  bool v35; // bl
+  void **v36; // eax
+  void **v37; // eax
+  QString *v38; // eax
+  int v39; // eax
+  int v40; // eax
+  bool v41; // bl
+  void **v42; // eax
+  void **v43; // eax
+  int **v44; // ecx
+  int v45; // esi
+  HHDocPlayer *v46; // ecx
+  volatile signed __int32 *v47; // esi
+  bool v48; // zf
+  volatile signed __int32 *v49; // esi
+  char v50[4]; // [esp+10h] [ebp-48h] BYREF
+  volatile signed __int32 *v51; // [esp+14h] [ebp-44h] BYREF
+  int **v52; // [esp+18h] [ebp-40h]
+  int **v53; // [esp+1Ch] [ebp-3Ch]
+  int v54; // [esp+20h] [ebp-38h]
+  int v55; // [esp+24h] [ebp-34h] BYREF
+  volatile signed __int32 *v56; // [esp+28h] [ebp-30h]
+  int v57; // [esp+2Ch] [ebp-2Ch] BYREF
+  _DWORD *v58; // [esp+30h] [ebp-28h] BYREF
+  int v59; // [esp+34h] [ebp-24h] BYREF
+  char v60[4]; // [esp+38h] [ebp-20h] BYREF
+  char v61[4]; // [esp+3Ch] [ebp-1Ch] BYREF
+  volatile signed __int32 *v62; // [esp+40h] [ebp-18h] BYREF
+  _BYTE v63[7]; // [esp+44h] [ebp-14h] BYREF
+  bool v64; // [esp+4Bh] [ebp-Dh] BYREF
+  int v65; // [esp+54h] [ebp-4h]
+
+  v2 = (int)this;
+  v58 = this;
+  v65 = 0;
+  v3 = QMessageLogger::QMessageLogger((QMessageLogger *)v50, nullptr, 0, nullptr);
+  v4 = QMessageLogger::debug(v3);
+  LOBYTE(v65) = 1;
+  v5 = QDebug::operator<<(v4);
+  QDebug::operator<<(v5);
+  QDebug::~QDebug((QDebug *)&v57);
+  QString::QString((QString *)v63);
+  QString::QString((QString *)v61);
+  LOBYTE(v65) = 3;
+  v59 = QString::fromAscii_helper("SlideShowBegin", 14);
+  LOBYTE(v65) = 4;
+  v6 = QString::indexOf(&a2, &v59, 0, 1);
+  LOBYTE(v65) = 3;
+  v7 = v6 != -1;
+  QString::~QString((QString *)&v59);
+  if ( v7 )
+  {
+    *(_DWORD *)(v2 + 84) = 0;
+    *(_BYTE *)(v2 + 40) = 1;
+    *(_OWORD *)(v2 + 44) = *(_OWORD *)QRect::QRect((QRect *)&v51);
+    *(_OWORD *)(v2 + 60) = *(_OWORD *)QRect::QRect((QRect *)&v51);
+    sub_408D90(v2);
+    v57 = QString::fromAscii_helper("::", 2);
+    LOBYTE(v65) = 5;
+    QString::split(&a2, &v62, &v57, 0, 1);
+    QString::~QString((QString *)&v57);
+    v8 = QListData::at((QListData *)&v62, 0);
+    QString::operator=(v61, v8);
+    v9 = QListData::at((QListData *)&v62, 1);
+    QString::operator=(v63, v9);
+    v10 = (const struct QString *)QListData::at((QListData *)&v62, 2);
+    QString::QString((QString *)&v59, v10);
+    LOBYTE(v65) = 8;
+    sub_406C60(&v55);
+    v11 = v55;
+    LOBYTE(v65) = 9;
+    QString::operator=(v55, v63);
+    QString::operator=(v11 + 4, &v59);
+    v12 = QListData::at((QListData *)&v62, 3);
+    QString::operator=(v11 + 8, v12);
+    sub_40DB00((QListData *)(v58 + 6), (int)&v55);
+    v57 = QString::fromAscii_helper("-", 1);
+    LOBYTE(v65) = 10;
+    QString::split(&v59, v60, &v57, 0, 1);
+    LOBYTE(v65) = 12;
+    QString::~QString((QString *)&v57);
+    if ( (int)QListData::size((QListData *)v60) > 1 )
+    {
+      v13 = (QString *)QListData::at((QListData *)v60, 1);
+      v14 = QString::toInt(v13);
+      sub_40B450(v63, v14);
+    }
+    sub_401EF0();
+    v15 = v56;
+    if ( v56 )
+    {
+      if ( !_InterlockedExchangeAdd(v56 + 1, 0xFFFFFFFF) )
+      {
+        (**(void (__thiscall ***)(volatile signed __int32 *))v15)(v15);
+        if ( !_InterlockedDecrement(v15 + 2) )
+          (*(void (__thiscall **)(volatile signed __int32 *))(*v15 + 4))(v15);
+      }
+    }
+    QString::~QString((QString *)&v59);
+    goto LABEL_70;
+  }
+  v57 = QString::fromAscii_helper("SlideShowEnd", 12);
+  LOBYTE(v65) = 13;
+  v16 = QString::indexOf(&a2, &v57, 0, 1);
+  LOBYTE(v65) = 3;
+  v17 = v16 != -1;
+  QString::~QString((QString *)&v57);
+  if ( !v17 )
+  {
+    v57 = QString::fromAscii_helper("SlideSwitch", 11);
+    LOBYTE(v65) = 21;
+    v34 = QString::indexOf(&a2, &v57, 0, 1);
+    LOBYTE(v65) = 3;
+    v35 = v34 != -1;
+    QString::~QString((QString *)&v57);
+    if ( v35 )
+    {
+      v57 = QString::fromAscii_helper("::", 2);
+      LOBYTE(v65) = 22;
+      QString::split(&a2, &v62, &v57, 0, 1);
+      LOBYTE(v65) = 24;
+      QString::~QString((QString *)&v57);
+      v36 = QListData::at((QListData *)&v62, 0);
+      QString::operator=(v61, v36);
+      v37 = QListData::at((QListData *)&v62, 1);
+      QString::operator=(v63, v37);
+      v38 = (QString *)QListData::at((QListData *)&v62, 2);
+      v39 = QString::toInt(v38);
+      sub_40B450(v63, v39);
+    }
+    else
+    {
+      v57 = QString::fromAscii_helper("LnPageSlideChange", 17);
+      LOBYTE(v65) = 25;
+      v40 = QString::indexOf(&a2, &v57, 0, 1);
+      LOBYTE(v65) = 3;
+      v41 = v40 != -1;
+      QString::~QString((QString *)&v57);
+      if ( !v41 )
+        goto LABEL_71;
+      v57 = QString::fromAscii_helper("::", 2);
+      LOBYTE(v65) = 26;
+      QString::split(&a2, &v58, &v57, 0, 1);
+      LOBYTE(v65) = 28;
+      QString::~QString((QString *)&v57);
+      v42 = QListData::at((QListData *)&v58, 0);
+      QString::operator=(v61, v42);
+      v43 = QListData::at((QListData *)&v58, 1);
+      QString::operator=(v63, v43);
+      sub_406D60(&v51, v2 + 20);
+      if ( v54 )
+      {
+        v44 = v52;
+        do
+        {
+          if ( v44 == v53 )
+            break;
+          sub_40D750(*v44);
+          LOBYTE(v65) = 30;
+          if ( v54 )
+          {
+            v45 = v55;
+            if ( (unsigned __int8)operator==(v63, v55) )
+            {
+              sub_4013E0(*(_DWORD *)(v45 + 28));
+              v59 = *(_DWORD *)(v45 + 28) - 1;
+              v57 = QString::fromAscii_helper("CopyWgt", 7);
+              v46 = *(HHDocPlayer **)(v45 + 4);
+              LOBYTE(v65) = 31;
+              HHDocPlayer::switchSlide(v46, (const struct QString *)&v57, &v59);
+              QString::~QString((QString *)&v57);
+            }
+            else
+            {
+              v54 = 0;
+            }
+          }
+          v47 = v56;
+          if ( v56 )
+          {
+            if ( !_InterlockedExchangeAdd(v56 + 1, 0xFFFFFFFF) )
+            {
+              (**(void (__thiscall ***)(volatile signed __int32 *))v47)(v47);
+              if ( !_InterlockedExchangeAdd(v47 + 2, 0xFFFFFFFF) )
+                (*(void (__thiscall **)(volatile signed __int32 *))(*v47 + 4))(v47);
+            }
+          }
+          v44 = v52 + 1;
+          v48 = v54 == 1;
+          v54 ^= 1u;
+          ++v52;
+        }
+        while ( !v48 );
+      }
+      v49 = v51;
+      LOBYTE(v65) = 32;
+      if ( *v51 )
+      {
+        if ( *v51 == -1 || _InterlockedDecrement(v51) )
+          goto LABEL_70;
+        v49 = v51;
+      }
+      sub_409C70(&v49[*((_DWORD *)v49 + 2) + 4], &v49[*((_DWORD *)v49 + 3) + 4]);
+      QListData::dispose((struct QListData::Data *)v49);
+    }
+LABEL_70:
+    sub_401EF0();
+    goto LABEL_71;
+  }
+  v57 = QString::fromAscii_helper("::", 2);
+  LOBYTE(v65) = 14;
+  QString::split(&a2, &v62, &v57, 0, 1);
+  LOBYTE(v65) = 16;
+  QString::~QString((QString *)&v57);
+  v18 = QListData::at((QListData *)&v62, 0);
+  QString::operator=(v61, v18);
+  v19 = QListData::at((QListData *)&v62, 1);
+  QString::operator=(v63, v19);
+  sub_406D60(&v51, v2 + 20);
+  if ( v54 )
+  {
+    do
+    {
+      if ( v52 == v53 )
+        break;
+      v20 = (volatile signed __int32 *)(*v52)[1];
+      v21 = **v52;
+      if ( v20 )
+        _InterlockedIncrement(v20 + 1);
+      v56 = v20;
+      v55 = v21;
+      LOBYTE(v65) = 18;
+      if ( v54 )
+      {
+        if ( (unsigned __int8)operator==(v21, v63) )
+        {
+          QString::operator=(v21, byte_4139A0);
+          v22 = *(_DWORD *)(v21 + 24);
+          if ( v22 )
+          {
+            (*(void (__thiscall **)(int, _DWORD))(*(_DWORD *)v22 + 44))(v22, 0);
+            v23 = *(_DWORD *)(v21 + 24);
+            if ( v23 )
+              (*(void (__thiscall **)(int, int))(*(_DWORD *)v23 + 12))(v23, 1);
+            *(_DWORD *)(v21 + 24) = 0;
+          }
+          v24 = *(_DWORD *)(v21 + 36);
+          if ( v24 )
+          {
+            (*(void (__thiscall **)(int, _DWORD))(*(_DWORD *)v24 + 44))(v24, 0);
+            QWidget::close(*(QWidget **)(v21 + 36));
+            v25 = *(_DWORD *)(v21 + 36);
+            if ( v25 )
+              (*(void (__thiscall **)(int, int))(*(_DWORD *)v25 + 12))(v25, 1);
+            *(_DWORD *)(v21 + 36) = 0;
+          }
+          v64 = 0;
+          HHDocPlayer::switchTeachMode(*(HHDocPlayer **)(v21 + 4), &v64);
+          v26 = *(_DWORD *)(v21 + 4);
+          if ( v26 )
+            (*(void (__thiscall **)(int, int))(*(_DWORD *)v26 + 12))(v26, 1);
+          *(_DWORD *)(v21 + 4) = 0;
+          v27 = v58;
+          v28 = v58[19];
+          if ( v28 )
+          {
+            (*(void (__thiscall **)(int, int))(*(_DWORD *)v28 + 12))(v28, 1);
+            v27[19] = 0;
+          }
+          sub_40A3C0(&v55);
+        }
+        else
+        {
+          v54 = 0;
+        }
+      }
+      if ( v20 )
+      {
+        if ( !_InterlockedExchangeAdd(v20 + 1, 0xFFFFFFFF) )
+        {
+          (**(void (__thiscall ***)(volatile signed __int32 *))v20)(v20);
+          if ( !_InterlockedExchangeAdd(v20 + 2, 0xFFFFFFFF) )
+            (*(void (__thiscall **)(volatile signed __int32 *))(*v20 + 4))(v20);
+        }
+      }
+      ++v52;
+      v54 ^= 1u;
+    }
+    while ( v54 );
+    v2 = (int)v58;
+  }
+  v29 = v51;
+  LOBYTE(v65) = 19;
+  if ( !*v51 )
+    goto LABEL_40;
+  if ( *v51 != -1 && !_InterlockedExchangeAdd(v51, 0xFFFFFFFF) )
+  {
+    v29 = v51;
+LABEL_40:
+    sub_409C70(&v29[*((_DWORD *)v29 + 2) + 4], &v29[*((_DWORD *)v29 + 3) + 4]);
+    QListData::dispose((struct QListData::Data *)v29);
+  }
+  v30 = *(QThread **)(v2 + 80);
+  LOBYTE(v65) = 16;
+  if ( v30 )
+    QThread::quit(v30);
+  *(_BYTE *)(v2 + 40) = 1;
+  *(_DWORD *)(v2 + 84) = 0;
+  *(_OWORD *)(v2 + 44) = *(_OWORD *)QRect::QRect((QRect *)&v51);
+  *(_OWORD *)(v2 + 60) = *(_OWORD *)QRect::QRect((QRect *)&v51);
+  v31 = v62;
+  LOBYTE(v65) = 20;
+  if ( *v62 )
+  {
+    if ( *v62 == -1 || _InterlockedDecrement(v62) )
+      goto LABEL_71;
+    v31 = v62;
+  }
+  v32 = (QString *)&v31[*((_DWORD *)v31 + 3) + 4];
+  v33 = (QString *)&v31[*((_DWORD *)v31 + 2) + 4];
+  while ( v32 != v33 )
+  {
+    v32 = (QString *)((char *)v32 - 4);
+    QString::~QString(v32);
+  }
+  QListData::dispose((struct QListData::Data *)v31);
+LABEL_71:
+  QString::~QString((QString *)v61);
+  QString::~QString((QString *)v63);
+  QString::~QString((QString *)&a2);
+}
+
+
+====================================================================================================
+// sub_40BDD0 @ 0x40BDD0
+void __thiscall sub_40BDD0(int this, char a2)
+{
+  QListData *v2; // esi
+  char v3; // bl
+  volatile signed __int32 *v4; // edi
+  int v5; // ebx
+  HHDocPlayer *v6; // ecx
+  int v7; // ecx
+  void **v8; // esi
+  void **v9; // edx
+  char *v10; // esi
+  volatile signed __int32 *v11; // esi
+  int v12; // esi
+  void *v13; // [esp-4h] [ebp-44h]
+  volatile signed __int32 *v14; // [esp+10h] [ebp-30h] BYREF
+  int **v15; // [esp+14h] [ebp-2Ch]
+  int **v16; // [esp+18h] [ebp-28h]
+  int v17; // [esp+1Ch] [ebp-24h]
+  int v18; // [esp+20h] [ebp-20h]
+  volatile signed __int32 *v19; // [esp+24h] [ebp-1Ch]
+  int v20; // [esp+28h] [ebp-18h]
+  QListData *v21; // [esp+2Ch] [ebp-14h]
+  bool v22; // [esp+32h] [ebp-Eh] BYREF
+  char v23; // [esp+33h] [ebp-Dh]
+  int v24; // [esp+3Ch] [ebp-4h]
+
+  v20 = this;
+  v2 = (QListData *)(this + 20);
+  v24 = 0;
+  v21 = (QListData *)(this + 20);
+  v3 = 0;
+  v23 = 0;
+  sub_406D60(&v14, this + 20);
+  if ( v17 )
+  {
+    do
+    {
+      if ( v15 == v16 )
+        break;
+      v4 = (volatile signed __int32 *)(*v15)[1];
+      v5 = **v15;
+      if ( v4 )
+        _InterlockedIncrement(v4 + 1);
+      v19 = v4;
+      v18 = v5;
+      LOBYTE(v24) = 2;
+      if ( v17 )
+      {
+        if ( QString::indexOf(v5, &a2, 0, 1) == -1 )
+        {
+          v17 = 0;
+        }
+        else
+        {
+          v22 = 0;
+          v6 = *(HHDocPlayer **)(v5 + 4);
+          v23 = 1;
+          HHDocPlayer::switchTeachMode(v6, &v22);
+          v7 = *(_DWORD *)(v5 + 4);
+          if ( v7 )
+            (*(void (__thiscall **)(int, int))(*(_DWORD *)v7 + 12))(v7, 1);
+          if ( (int)QListData::size(v2) > 0 )
+          {
+            v8 = QListData::at(v2, -1);
+            v9 = QListData::end(v21);
+            v10 = (char *)(v8 + 1);
+            if ( v10 == (char *)v9 )
+              goto LABEL_14;
+            while ( **(_DWORD **)v10 != v5 )
+            {
+              v10 += 4;
+              if ( v10 == (char *)v9 )
+                goto LABEL_14;
+            }
+            v12 = (v10 - (char *)QListData::begin(v21)) >> 2;
+            if ( v12 == -1 )
+            {
+LABEL_14:
+              v2 = v21;
+            }
+            else
+            {
+              v13 = (void *)v12;
+              v2 = v21;
+              sub_40A590(v13);
+            }
+          }
+        }
+      }
+      if ( v4 )
+      {
+        if ( !_InterlockedExchangeAdd(v4 + 1, 0xFFFFFFFF) )
+        {
+          (**(void (__thiscall ***)(volatile signed __int32 *))v4)(v4);
+          if ( !_InterlockedExchangeAdd(v4 + 2, 0xFFFFFFFF) )
+            (*(void (__thiscall **)(volatile signed __int32 *))(*v4 + 4))(v4);
+        }
+      }
+      ++v15;
+      v17 ^= 1u;
+    }
+    while ( v17 );
+    v3 = v23;
+  }
+  v11 = v14;
+  LOBYTE(v24) = 3;
+  if ( !*v14 )
+    goto LABEL_25;
+  if ( *v14 != -1 && !_InterlockedDecrement(v14) )
+  {
+    v11 = v14;
+LABEL_25:
+    sub_409C70(&v11[*((_DWORD *)v11 + 2) + 4], &v11[*((_DWORD *)v11 + 3) + 4]);
+    QListData::dispose((struct QListData::Data *)v11);
+  }
+  LOBYTE(v24) = 0;
+  if ( !v3 )
+    sub_402150(&a2);
+  QString::~QString((QString *)&a2);
+}
+
+
+====================================================================================================
+// sub_40BCC0 @ 0x40BCC0
+void __thiscall sub_40BCC0(char *this, char a2)
+{
+  QListData *v2; // edi
+  int i; // ebx
+  int *v4; // eax
+  volatile signed __int32 *v5; // esi
+  int v6; // eax
+  int v7; // ecx
+  int v8; // edi
+  int v9; // [esp-8h] [ebp-38h] BYREF
+  int v10; // [esp-4h] [ebp-34h]
+  int v11; // [esp+10h] [ebp-20h]
+  volatile signed __int32 *v12; // [esp+14h] [ebp-1Ch]
+  QListData *v13; // [esp+1Ch] [ebp-14h]
+  int v14; // [esp+20h] [ebp-10h]
+  int v15; // [esp+2Ch] [ebp-4h]
+
+  v2 = (QListData *)(this + 20);
+  v15 = 0;
+  v13 = (QListData *)(this + 20);
+  for ( i = 0; i < QListData::size(v2); ++i )
+  {
+    v4 = (int *)*QListData::at(v2, i);
+    v5 = (volatile signed __int32 *)v4[1];
+    v6 = *v4;
+    v14 = v6;
+    if ( v5 )
+      _InterlockedIncrement(v5 + 1);
+    v12 = v5;
+    v11 = v6;
+    LOBYTE(v15) = 1;
+    if ( (unsigned __int8)operator==(v6, &a2) )
+    {
+      v10 = v7;
+      v9 = 4;
+      v10 = QString::fromAscii_helper("left");
+      v8 = v14;
+      QString::QString((QString *)&v9, (const struct QString *)(v14 + 16));
+      HHDocPlayer::slotDoubleModelChange(*(_DWORD *)(v8 + 4));
+      v2 = v13;
+    }
+    LOBYTE(v15) = 0;
+    if ( v5 )
+    {
+      if ( !_InterlockedExchangeAdd(v5 + 1, 0xFFFFFFFF) )
+      {
+        (**(void (__thiscall ***)(volatile signed __int32 *))v5)(v5);
+        if ( !_InterlockedExchangeAdd(v5 + 2, 0xFFFFFFFF) )
+          (*(void (__thiscall **)(volatile signed __int32 *))(*v5 + 4))(v5);
+      }
+    }
+  }
+  QString::~QString((QString *)&a2);
+}
+
+
+====================================================================================================
+// sub_40D7C0 @ 0x40D7C0
+QThread *__thiscall sub_40D7C0(QThread *this, struct QObject *a2)
+{
+  QThread::QThread(this, a2);
+  *(_DWORD *)this = &WpsMonitor::`vftable';
+  *((_BYTE *)this + 8) = 1;
+  return this;
+}
+
+
+====================================================================================================
+// sub_40D860 @ 0x40D860
+QThread *__thiscall sub_40D860(QThread *Block, char a2)
+{
+  *(_DWORD *)Block = &WpsMonitor::`vftable';
+  QThread::~QThread(Block);
+  if ( (a2 & 1) != 0 )
+    sub_40F939(Block);
+  return Block;
+}
+
+
+====================================================================================================
+// sub_40E230 @ 0x40E230
+void __thiscall sub_40E230(_BYTE *this)
+{
+  int v2; // ecx
+  int v3; // ecx
+  volatile signed __int32 *v4; // esi
+  volatile signed __int32 *v5; // esi
+  bool v6; // zf
+  int v7; // [esp-4h] [ebp-2Ch]
+  int v8; // [esp-4h] [ebp-2Ch]
+  volatile signed __int32 *v9; // [esp+14h] [ebp-14h] BYREF
+  volatile signed __int32 *v10; // [esp+18h] [ebp-10h] BYREF
+  int v11; // [esp+24h] [ebp-4h]
+
+  if ( *(this + 8) )
+  {
+    while ( 1 )
+    {
+      sub_40DEC0(&v9);
+      v11 = 0;
+      if ( (int)QListData::size((QListData *)&v9) > 0 )
+      {
+        v7 = v2;
+        sub_406DE0(&v9);
+        sub_40F420(1, v7);
+      }
+      sub_40DBA0(&v10);
+      LOBYTE(v11) = 1;
+      if ( (int)QListData::size((QListData *)&v10) > 0 )
+      {
+        v8 = v3;
+        sub_406DE0(&v10);
+        sub_40F420(1, v8);
+      }
+      QThread::sleep(1u);
+      v4 = v10;
+      LOBYTE(v11) = 2;
+      if ( !*v10 )
+        goto LABEL_10;
+      if ( *v10 != -1 && !_InterlockedExchangeAdd(v10, 0xFFFFFFFF) )
+        break;
+LABEL_11:
+      v5 = v9;
+      v11 = 3;
+      if ( *v9 )
+      {
+        if ( *v9 == -1 || _InterlockedExchangeAdd(v9, 0xFFFFFFFF) )
+          goto LABEL_16;
+        v5 = v9;
+      }
+      sub_409C70(&v5[*((_DWORD *)v5 + 2) + 4], &v5[*((_DWORD *)v5 + 3) + 4]);
+      QListData::dispose((struct QListData::Data *)v5);
+LABEL_16:
+      v6 = *(this + 8) == 0;
+      v11 = -1;
+      if ( v6 )
+        return;
+    }
+    v4 = v10;
+LABEL_10:
+    sub_409C70(&v4[*((_DWORD *)v4 + 2) + 4], &v4[*((_DWORD *)v4 + 3) + 4]);
+    QListData::dispose((struct QListData::Data *)v4);
+    goto LABEL_11;
+  }
+}
+
+
+====================================================================================================
+// sub_406DE0 @ 0x406DE0
+QListData *__thiscall sub_406DE0(QListData *this, QListData *a2)
+{
+  int v3; // eax
+  void **v4; // eax
+  void **v6; // [esp-8h] [ebp-2Ch]
+  void **v7; // [esp-4h] [ebp-28h]
+  _DWORD v8[9]; // [esp+0h] [ebp-24h] BYREF
+
+  v8[5] = v8;
+  v8[4] = this;
+  v3 = *(_DWORD *)a2;
+  *(_DWORD *)this = *(_DWORD *)a2;
+  if ( *(_DWORD *)v3 )
+  {
+    if ( *(_DWORD *)v3 != -1 )
+      _InterlockedIncrement((volatile signed __int32 *)v3);
+  }
+  else
+  {
+    QListData::detach(this, *(_DWORD *)(v3 + 4));
+    v8[8] = 0;
+    v7 = QListData::begin(a2);
+    v6 = QListData::end(this);
+    v4 = QListData::begin(this);
+    sub_409B40(v4, v6, v7);
+  }
+  return this;
+}
+
+
+====================================================================================================
+// sub_40F420 @ 0x40F420
+void __thiscall sub_40F420(struct QObject *this, char a2, volatile signed __int32 *a3)
+{
+  volatile signed __int32 *v3; // esi
+  void *v4[3]; // [esp+8h] [ebp-1Ch] BYREF
+  int v5; // [esp+20h] [ebp-4h]
+
+  v5 = 0;
+  v4[1] = &a2;
+  v4[2] = &a3;
+  v4[0] = nullptr;
+  QMetaObject::activate(this, (const struct QMetaObject *)&dword_4200C4, 0, v4);
+  v3 = a3;
+  v5 = 1;
+  if ( !*a3 )
+    goto LABEL_5;
+  if ( *a3 != -1 && !_InterlockedExchangeAdd(a3, 0xFFFFFFFF) )
+  {
+    v3 = a3;
+LABEL_5:
+    sub_409C70(&v3[*((_DWORD *)v3 + 2) + 4], &v3[*((_DWORD *)v3 + 3) + 4]);
+    QListData::dispose((struct QListData::Data *)v3);
+  }
+}
+
+
+====================================================================================================
+// sub_40D5F0 @ 0x40D5F0
+void __thiscall sub_40D5F0(_DWORD *this, int a2, volatile signed __int32 *a3)
+{
+  const struct QString *v4; // eax
+  int v5; // ecx
+  bool v6; // zf
+  int v7; // [esp-4h] [ebp-24h] BYREF
+  _BYTE v8[4]; // [esp+10h] [ebp-10h] BYREF
+  int v9; // [esp+1Ch] [ebp-4h]
+
+  v9 = 0;
+  if ( (unsigned __int8)QString::operator!=(a2 + 32, "office")
+    && (unsigned __int8)QString::operator==(a2 + 16, "ID_ITEM_COMBINE")
+    && *(_DWORD *)(a2 + 36) )
+  {
+    SetParent(*(HWND *)(a2 + 8), nullptr);
+    QWidget::hide(*(QWidget **)(a2 + 36));
+    v4 = (const struct QString *)sub_403250(v8, a2, "::refresh");
+    v6 = *(this + 3) == 0;
+    LOBYTE(v9) = 1;
+    if ( !v6 )
+    {
+      v7 = v5;
+      QString::QString((QString *)&v7, v4);
+      sub_4064B0(v7);
+    }
+    QString::~QString((QString *)v8);
+  }
+  if ( a3 && !_InterlockedExchangeAdd(a3 + 1, 0xFFFFFFFF) )
+  {
+    (**(void (__thiscall ***)(volatile signed __int32 *))a3)(a3);
+    if ( !_InterlockedDecrement(a3 + 2) )
+      (*(void (__thiscall **)(volatile signed __int32 *))(*a3 + 4))(a3);
+  }
+}
+
+
+====================================================================================================
+// sub_40D6E0 @ 0x40D6E0
+_DWORD *__cdecl sub_40D6E0(_DWORD *a1)
+{
+  _DWORD *v1; // eax
+  _DWORD *v2; // esi
+  _QWORD *v3; // edi
+
+  v1 = operator new(0x18u);
+  v2 = v1;
+  v3 = v1 + 3;
+  v1[1] = 1;
+  v1[2] = 1;
+  *v1 = &std::_Ref_count_obj<HwdStruct>::`vftable';
+  if ( v1 != (_DWORD *)-12 )
+  {
+    *v3 = 0;
+    v1[5] = 0;
+    QString::QString((QString *)(v1 + 3));
+    QString::QString((QString *)((char *)v3 + 4));
+  }
+  *a1 = v3;
+  a1[1] = v2;
+  return a1;
+}
+
+
+====================================================================================================
+// sub_40D890 @ 0x40D890
+DWORD __stdcall sub_40D890(char a1)
+{
+  HANDLE Toolhelp32Snapshot; // esi
+  DWORD th32ProcessID; // esi
+  _BYTE v4[4]; // [esp+Ch] [ebp-240h] BYREF
+  PROCESSENTRY32W pe; // [esp+10h] [ebp-23Ch] BYREF
+  int v6; // [esp+248h] [ebp-4h]
+
+  v6 = 0;
+  Toolhelp32Snapshot = CreateToolhelp32Snapshot(2u, 0);
+  if ( Toolhelp32Snapshot == (HANDLE)-1 )
+    goto LABEL_6;
+  pe.dwSize = 556;
+  memset(&pe.cntUsage, 0, 0x228u);
+  if ( !Process32FirstW(Toolhelp32Snapshot, &pe) )
+  {
+LABEL_5:
+    CloseHandle(Toolhelp32Snapshot);
+LABEL_6:
+    th32ProcessID = 0;
+    goto LABEL_7;
+  }
+  while ( 1 )
+  {
+    QString::fromWCharArray(v4, pe.szExeFile, -1);
+    if ( (unsigned __int8)operator==(v4, &a1) )
+      break;
+    QString::~QString((QString *)v4);
+    if ( !Process32NextW(Toolhelp32Snapshot, &pe) )
+      goto LABEL_5;
+  }
+  CloseHandle(Toolhelp32Snapshot);
+  th32ProcessID = pe.th32ProcessID;
+  QString::~QString((QString *)v4);
+LABEL_7:
+  QString::~QString((QString *)&a1);
+  return th32ProcessID;
+}
+
+
+====================================================================================================
+// sub_40DB00 @ 0x40DB00
+void *__thiscall sub_40DB00(QListData *this, int a2)
+{
+  void **v2; // eax
+  void **v3; // esi
+  void *result; // eax
+  _DWORD v5[6]; // [esp+0h] [ebp-24h] BYREF
+  int v6; // [esp+20h] [ebp-4h]
+
+  v5[5] = v5;
+  v5[4] = this;
+  if ( **(_DWORD **)this < 2u )
+  {
+    v2 = QListData::append(this);
+    v6 = 2;
+  }
+  else
+  {
+    v2 = (void **)sub_408C10(0x7FFFFFFF, 1);
+    v6 = 0;
+  }
+  v3 = v2;
+  operator new(8u);
+  result = (void *)sub_40D750(a2);
+  *v3 = result;
+  return result;
+}
+
+
+====================================================================================================
+// sub_406330 @ 0x406330
+QObject *__thiscall sub_406330(QObject *this, struct QObject *Block)
+{
+  QMessageLogger *v3; // eax
+  int v4; // eax
+  int v6; // [esp-8h] [ebp-3Ch]
+  _BYTE v7[24]; // [esp+8h] [ebp-2Ch] BYREF
+  QObject *v8; // [esp+20h] [ebp-14h]
+  _BYTE v9[4]; // [esp+24h] [ebp-10h] BYREF
+  int v10; // [esp+30h] [ebp-4h]
+
+  v8 = this;
+  QObject::QObject(this, Block);
+  v10 = 0;
+  *(_DWORD *)this = &SClient::`vftable';
+  *((_DWORD *)this + 3) = 0;
+  v3 = QMessageLogger::QMessageLogger((QMessageLogger *)v7, nullptr, 0, nullptr);
+  v4 = QMessageLogger::debug(v3);
+  LOBYTE(v10) = 1;
+  v6 = *(_DWORD *)QDebug::operator<<(v4);
+  ++*(_DWORD *)(v6 + 12);
+  operator<<(&Block, v6, "parent this id");
+  QDebug::~QDebug((QDebug *)&Block);
+  LOBYTE(v10) = 0;
+  QDebug::~QDebug((QDebug *)v9);
+  Block = (struct QObject *)operator new(0x10u);
+  LOBYTE(v10) = 2;
+  *((_DWORD *)this + 3) = sub_402C40(this);
+  return this;
+}
+
+
+====================================================================================================
+// sub_4061E0 @ 0x4061E0
+QApplication *__thiscall sub_4061E0(QApplication *this, int *a2, char **a3, void *Block)
+{
+  QString *v5; // esi
+  int v6; // eax
+
+  QApplication::QApplication(this, a2, a3, (unsigned __int8)Block);
+  *(_DWORD *)this = &QtSingleApplication::`vftable';
+  v5 = QString::QString((QString *)&a3);
+  *((_DWORD *)this + 3) = 0;
+  Block = operator new(0x30u);
+  v6 = sub_404F40((int)this, v5);
+  *((_DWORD *)this + 2) = v6;
+  QObject::connect(this, &Block, v6, "2messageReceived(const QString&)", "2messageReceived(const QString&)", 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&Block);
+  QString::~QString((QString *)&a3);
+  return this;
+}
+
+
+====================================================================================================
+// sub_406310 @ 0x406310
+char __thiscall sub_406310(int *this)
+{
+  return sub_4057D0(*(this + 2));
+}
+
+
+====================================================================================================
+// sub_406320 @ 0x406320
+int __stdcall sub_406320(int a1, int a2)
+{
+  return sub_405EE0(a1, a2);
+}
+
+
+====================================================================================================
+// sub_404F40 @ 0x404F40
+struct QObject *__thiscall sub_404F40(_DWORD *this, struct QObject *a2, const struct QString *Block)
+{
+  const struct QString *v4; // esi
+  _DWORD *v5; // ebx
+  int v6; // eax
+  int v7; // eax
+  int v8; // eax
+  int v9; // ecx
+  int v10; // eax
+  const struct QRegExp *v11; // eax
+  const char *v12; // eax
+  int v13; // esi
+  int v14; // edi
+  int v15; // esi
+  int v16; // eax
+  int v17; // eax
+  QString *v18; // esi
+  DWORD CurrentProcessId; // eax
+  int v20; // ecx
+  const struct QString *v21; // eax
+  const struct QString *v22; // esi
+  struct QObject *v23; // edi
+  const struct QString *v24; // eax
+  QDir *v25; // eax
+  int v26; // esi
+  const struct QString *v27; // ecx
+  int v28; // eax
+  int v29; // eax
+  int v31; // [esp-10h] [ebp-64h] BYREF
+  int v32; // [esp-Ch] [ebp-60h]
+  int v33; // [esp-8h] [ebp-5Ch] BYREF
+  const struct QString *v34[5]; // [esp-4h] [ebp-58h] BYREF
+  _BYTE v35[20]; // [esp+10h] [ebp-44h] BYREF
+  struct QObject *v36; // [esp+24h] [ebp-30h]
+  int v37; // [esp+28h] [ebp-2Ch] BYREF
+  _BYTE v38[4]; // [esp+2Ch] [ebp-28h] BYREF
+  _BYTE v39[4]; // [esp+30h] [ebp-24h] BYREF
+  _BYTE v40[4]; // [esp+34h] [ebp-20h] BYREF
+  QString *v41; // [esp+38h] [ebp-1Ch] BYREF
+  int v42; // [esp+3Ch] [ebp-18h] BYREF
+  _BYTE v43[4]; // [esp+40h] [ebp-14h] BYREF
+  int v44; // [esp+44h] [ebp-10h] BYREF
+  int v45; // [esp+50h] [ebp-4h]
+
+  v36 = (struct QObject *)this;
+  QObject::QObject((QObject *)this, a2);
+  v34[0] = Block;
+  v4 = (const struct QString *)(this + 2);
+  v45 = 0;
+  *this = &QtLocalPeer::`vftable';
+  QString::QString((QString *)(this + 2), v34[0]);
+  v41 = (QString *)(this + 3);
+  QString::QString((QString *)(this + 3));
+  v5 = this + 5;
+  LOBYTE(v45) = 2;
+  Block = (const struct QString *)v5;
+  QFile::QFile((QFile *)v5);
+  *v5 = &QtLP_Private::QtLockedFile::`vftable';
+  v5[4] = QArrayData::sharedNull();
+  QString::QString((QString *)(v5 + 5));
+  v5[2] = 0;
+  v5[3] = 0;
+  v5[6] = 0;
+  QString::QString((QString *)&a2, v4);
+  v6 = *(_DWORD *)v4;
+  LOBYTE(v45) = 4;
+  if ( !*(_DWORD *)(v6 + 4) )
+  {
+    v7 = QCoreApplication::applicationFilePath(&Block);
+    QString::operator=(v4, v7);
+    QString::~QString((QString *)&Block);
+    v8 = QString::toLower(v4, &Block);
+    QString::operator=(v4, v8);
+    QString::~QString((QString *)&Block);
+    LOBYTE(Block) = 47;
+    v33 = -1;
+    v32 = -1;
+    v31 = v9;
+    v34[0] = nullptr;
+    ((void (__thiscall *)(int *, const struct QString *))QChar::QChar)(&v31, Block);
+    v10 = QString::section(v4, &v42);
+    QString::operator=(&a2, v10);
+    QString::~QString((QString *)&v42);
+  }
+  Block = (const struct QString *)QString::fromAscii_helper("[^a-zA-Z]", 9);
+  LOBYTE(v45) = 5;
+  v11 = (const struct QRegExp *)QRegExp::QRegExp(&v42, &Block, 1, 0);
+  LOBYTE(v45) = 6;
+  QString::remove((QString *)&a2, v11);
+  QRegExp::~QRegExp((QRegExp *)&v42);
+  LOBYTE(v45) = 4;
+  QString::~QString((QString *)&Block);
+  QString::truncate((QString *)&a2, 6);
+  QString::toUtf8(v4, &v44);
+  LOBYTE(v45) = 7;
+  v34[0] = *(const struct QString **)(v44 + 4);
+  v12 = QByteArray::constData((QByteArray *)&v44);
+  v13 = qChecksum(v12, (unsigned int)v34[0]);
+  QString::QString(&Block, 12, "qtsingleapp-");
+  LOBYTE(v45) = 8;
+  v14 = QString::number(&v37, v13, 16);
+  LOBYTE(v45) = 9;
+  v15 = sub_402CB0(v38, &Block, &a2);
+  LOBYTE(v42) = 45;
+  LOBYTE(v45) = 10;
+  ((void (__thiscall *)(const struct QString **, int))QChar::QChar)(v34, v42);
+  v16 = sub_405450(v39, v15, v33);
+  LOBYTE(v45) = 11;
+  v17 = sub_402CB0(v40, v16, v14);
+  v18 = v41;
+  QString::operator=(v41, v17);
+  QString::~QString((QString *)v40);
+  QString::~QString((QString *)v39);
+  QString::~QString((QString *)v38);
+  QString::~QString((QString *)&v37);
+  LOBYTE(v45) = 7;
+  QString::~QString((QString *)&Block);
+  if ( dword_420620 )
+    goto LABEL_5;
+  Block = (const struct QString *)QString::fromAscii_helper("kernel32", 8);
+  LOBYTE(v45) = 12;
+  QLibrary::QLibrary((QLibrary *)v35, (const struct QString *)&Block, nullptr);
+  LOBYTE(v45) = 14;
+  QString::~QString((QString *)&Block);
+  dword_420620 = (int (__stdcall *)(_DWORD, _DWORD))QLibrary::resolve((QLibrary *)v35, "ProcessIdToSessionId");
+  LOBYTE(v45) = 7;
+  QLibrary::~QLibrary((QLibrary *)v35);
+  if ( dword_420620 )
+  {
+LABEL_5:
+    Block = nullptr;
+    v34[0] = (const struct QString *)&Block;
+    CurrentProcessId = GetCurrentProcessId();
+    dword_420620(CurrentProcessId, v34[0]);
+    v34[0] = (const struct QString *)QString::number(v39, Block, 16);
+    v33 = v20;
+    LOBYTE(v37) = 45;
+    LOBYTE(v45) = 15;
+    ((void (__thiscall *)(int *, int))QChar::QChar)(&v33, v37);
+    v21 = (const struct QString *)sub_4054C0(v38, v32, v33);
+    LOBYTE(v45) = 16;
+    QString::append(v18, v21);
+    QString::~QString((QString *)v38);
+    LOBYTE(v45) = 7;
+    QString::~QString((QString *)v39);
+  }
+  v22 = (const struct QString *)operator new(8u);
+  Block = v22;
+  v23 = v36;
+  LOBYTE(v45) = 17;
+  QLocalServer::QLocalServer(v22, v36);
+  v34[0] = (const struct QString *)"-lockfile";
+  *(_DWORD *)v22 = &QLocalServer::`vftable';
+  v33 = 9;
+  LOBYTE(v45) = 7;
+  *((_DWORD *)v23 + 4) = v22;
+  QString::QString(&Block, v33, v34[0]);
+  LOBYTE(v45) = 18;
+  v24 = (const struct QString *)QDir::tempPath(&v42);
+  LOBYTE(v45) = 19;
+  v25 = QDir::QDir((QDir *)&v41, v24);
+  LOBYTE(v45) = 20;
+  v26 = QDir::absolutePath(v25, v40);
+  v34[0] = v27;
+  LOBYTE(v37) = 47;
+  LOBYTE(v45) = 21;
+  ((void (__thiscall *)(const struct QString **, int))QChar::QChar)(v34, v37);
+  v28 = sub_405450(v39, v26, v33);
+  LOBYTE(v45) = 22;
+  v29 = sub_402CB0(v38, v28, (char *)v23 + 12);
+  LOBYTE(v45) = 23;
+  sub_402CB0(v43, v29, &Block);
+  QString::~QString((QString *)v38);
+  QString::~QString((QString *)v39);
+  QString::~QString((QString *)v40);
+  QDir::~QDir((QDir *)&v41);
+  QString::~QString((QString *)&v42);
+  LOBYTE(v45) = 30;
+  QString::~QString((QString *)&Block);
+  QFile::setFileName((QFile *)v5, (const struct QString *)v43);
+  (*(void (__thiscall **)(_DWORD *, int))(*v5 + 48))(v5, 3);
+  QString::~QString((QString *)v43);
+  QByteArray::~QByteArray((QByteArray *)&v44);
+  QString::~QString((QString *)&a2);
+  return v23;
+}
+
+
+====================================================================================================
+// sub_4058D0 @ 0x4058D0
+char __thiscall sub_4058D0(int this, int a2, int a3)
+{
+  QMessageLogger *v4; // eax
+  int v6; // eax
+  int v7; // eax
+  char v8; // bl
+  int i; // edi
+  void *v10; // eax
+  DWORD v11; // eax
+  char v12; // bl
+  QMessageLogger *v13; // eax
+  void *v14; // eax
+  DWORD v15; // eax
+  int j; // edi
+  int v17; // eax
+  DWORD v18; // edx
+  DWORD v19; // eax
+  _BYTE v20[20]; // [esp+4h] [ebp-14h] BYREF
+
+  if ( !QIODevice::isOpen((QIODevice *)this) )
+  {
+    v4 = QMessageLogger::QMessageLogger((QMessageLogger *)v20, nullptr, 0, nullptr);
+    QMessageLogger::warning(v4, "QtLockedFile::lock(): file is not opened");
+    return 0;
+  }
+  if ( !a2 )
+    return sub_406080(this);
+  v6 = *(_DWORD *)(this + 24);
+  if ( a2 == v6 )
+    return 1;
+  if ( v6 )
+    sub_406080(this);
+  if ( !*(_DWORD *)(this + 8) )
+  {
+    v7 = sub_405650(-1, 1);
+    *(_DWORD *)(this + 8) = v7;
+    if ( !v7 )
+      return 0;
+  }
+  v8 = a3;
+  if ( !(unsigned __int8)sub_406190(*(HANDLE *)(this + 8), a3) )
+    return 0;
+  if ( a2 == 1 )
+  {
+    for ( i = 0; i < 64; ++i )
+    {
+      v10 = (void *)sub_405650(i, 0);
+      *(_DWORD *)(this + 12) = v10;
+      if ( !v10 )
+        break;
+      v11 = WaitForSingleObject(v10, 0);
+      if ( !v11 || v11 == 128 )
+        break;
+      if ( v11 != 258 )
+        qErrnoWarning("QtLockedFile::lock(): WaitForSingleObject failed");
+      CloseHandle(*(HANDLE *)(this + 12));
+    }
+    v12 = 1;
+    if ( i < 64 )
+    {
+      if ( *(_DWORD *)(this + 12) )
+        goto LABEL_31;
+      v14 = (void *)sub_405650(i, 1);
+      *(_DWORD *)(this + 12) = v14;
+      if ( v14 )
+      {
+        v15 = WaitForSingleObject(v14, 0);
+        if ( !v15 || v15 == 128 )
+        {
+LABEL_31:
+          ReleaseMutex(*(HANDLE *)(this + 8));
+          if ( !v12 )
+            return 0;
+          goto LABEL_44;
+        }
+        if ( v15 != 258 )
+          qErrnoWarning("QtLockedFile::lock(): WaitForSingleObject failed");
+      }
+    }
+    else
+    {
+      v13 = QMessageLogger::QMessageLogger((QMessageLogger *)v20, nullptr, 0, nullptr);
+      QMessageLogger::warning(v13, "QtLockedFile::lock(): too many readers");
+      *(_DWORD *)(this + 12) = 0;
+    }
+    v12 = 0;
+    if ( *(_DWORD *)(this + 12) )
+    {
+      CloseHandle(*(HANDLE *)(this + 12));
+      *(_DWORD *)(this + 12) = 0;
+    }
+    goto LABEL_31;
+  }
+  for ( j = 0; j < 64; ++j )
+  {
+    a3 = sub_405650(j, 0);
+    if ( a3 )
+      sub_4055D0(&a3);
+  }
+  v17 = *(_DWORD *)(this + 16);
+  v18 = *(_DWORD *)(v17 + 4);
+  if ( v18 )
+  {
+    v19 = WaitForMultipleObjects(v18, (const HANDLE *)(v17 + *(_DWORD *)(v17 + 12)), 1, -(v8 != 0));
+    if ( v19 )
+    {
+      if ( v19 != 128 )
+      {
+        if ( v19 != 258 )
+          qErrnoWarning("QtLockedFile::lock(): WaitForMultipleObjects failed");
+        *(_DWORD *)(this + 24) = 2;
+        sub_406080(this);
+        return 0;
+      }
+    }
+  }
+LABEL_44:
+  *(_DWORD *)(this + 24) = a2;
+  return 1;
+}
+
+
+====================================================================================================
+// sub_405EE0 @ 0x405EE0
+char __thiscall sub_405EE0(char *this, int a2, int a3)
+{
+  char result; // al
+  char *v5; // ecx
+  int v6; // esi
+  int v7; // ebx
+  char v8; // bl
+  const char *v9; // eax
+  int v10; // esi
+  unsigned int v11; // ecx
+  const struct QByteArray *v12; // eax
+  bool v13; // zf
+  _BYTE v14[24]; // [esp+10h] [ebp-38h] BYREF
+  _BYTE v15[12]; // [esp+28h] [ebp-20h] BYREF
+  char *v16; // [esp+34h] [ebp-14h]
+  int v17; // [esp+38h] [ebp-10h] BYREF
+  int v18; // [esp+44h] [ebp-4h]
+
+  result = sub_4057D0((int)this);
+  if ( result )
+  {
+    QLocalSocket::QLocalSocket((QLocalSocket *)v15, nullptr);
+    v5 = this + 12;
+    v6 = 0;
+    v18 = 0;
+    v16 = this + 12;
+    v7 = a3 / 2;
+    while ( 1 )
+    {
+      QLocalSocket::connectToServer(v15, v5, 3);
+      if ( QLocalSocket::waitForConnected((QLocalSocket *)v15, v7) )
+        break;
+      if ( v6 )
+      {
+        v8 = 0;
+        goto LABEL_17;
+      }
+      Sleep(0xFAu);
+      v5 = v16;
+      v6 = 1;
+    }
+    QString::toUtf8(a2, &v17);
+    LOBYTE(v18) = 1;
+    QDataStream::QDataStream((QDataStream *)v14, (struct QIODevice *)v15);
+    LOBYTE(v18) = 2;
+    v9 = QByteArray::constData((QByteArray *)&v17);
+    QDataStream::writeBytes((QDataStream *)v14, v9);
+    v10 = a3;
+    v8 = QLocalSocket::waitForBytesWritten((QLocalSocket *)v15, a3);
+    if ( v8 )
+    {
+      v8 &= QLocalSocket::waitForReadyRead((QLocalSocket *)v15, v10);
+      if ( v8 )
+      {
+        if ( off_420000 )
+          v11 = strlen(off_420000);
+        else
+          v11 = 0;
+        v12 = (const struct QByteArray *)QIODevice::read(v15, &a3, v11, 0);
+        LOBYTE(v18) = 3;
+        if ( off_420000 )
+          v13 = qstrcmp(v12, off_420000) == 0;
+        else
+          v13 = *(_DWORD *)(*(_DWORD *)v12 + 4) == 0;
+        v8 &= v13;
+        QByteArray::~QByteArray((QByteArray *)&a3);
+      }
+    }
+    QDataStream::~QDataStream((QDataStream *)v14);
+    QByteArray::~QByteArray((QByteArray *)&v17);
+LABEL_17:
+    QLocalSocket::~QLocalSocket((QLocalSocket *)v15);
+    return v8;
+  }
+  return result;
+}
+
+
+====================================================================================================
+// sub_406E90 @ 0x406E90
+int __thiscall sub_406E90(int this, struct QObject *a2)
+{
+  QMessageLogger *v3; // eax
+  int v4; // eax
+  int v5; // eax
+  HHDeviceIdentify *Instance; // eax
+  int v8; // [esp-8h] [ebp-40h]
+  int v9; // [esp-4h] [ebp-3Ch]
+  _BYTE v10[4]; // [esp+Ch] [ebp-2Ch] BYREF
+  _BYTE v11[20]; // [esp+10h] [ebp-28h] BYREF
+  int v12; // [esp+24h] [ebp-14h]
+  _BYTE v13[4]; // [esp+28h] [ebp-10h] BYREF
+  int v14; // [esp+34h] [ebp-4h]
+
+  v12 = this;
+  QObject::QObject((QObject *)this, a2);
+  v14 = 0;
+  *(_DWORD *)(this + 8) = &IHHNativeCallback::`vftable';
+  *(_DWORD *)this = &UIManager::`vftable';
+  *(_DWORD *)(this + 8) = &UIManager::`vftable';
+  *(_DWORD *)(this + 12) = 0;
+  *(_DWORD *)(this + 16) = 0;
+  *(_DWORD *)(this + 20) = QListData::shared_null;
+  *(_DWORD *)(this + 24) = QListData::shared_null;
+  *(_DWORD *)(this + 28) = QMapDataBase::shared_null;
+  *(_BYTE *)(this + 32) = 1;
+  *(_DWORD *)(this + 36) = QListData::shared_null;
+  LOBYTE(v14) = 5;
+  *(_BYTE *)(this + 40) = 1;
+  QRect::QRect((QRect *)(this + 44));
+  QRect::QRect((QRect *)(this + 60));
+  *(_DWORD *)(this + 76) = 0;
+  *(_DWORD *)(this + 80) = 0;
+  *(_DWORD *)(this + 84) = 0;
+  v3 = QMessageLogger::QMessageLogger((QMessageLogger *)v10, nullptr, 0, nullptr);
+  v4 = QMessageLogger::debug(v3);
+  LOBYTE(v14) = 6;
+  v5 = QDebug::operator<<(v4);
+  v8 = *(_DWORD *)QDebug::operator<<(v5);
+  ++*(_DWORD *)(v8 + 12);
+  operator<<(&a2, v8, v9);
+  QDebug::~QDebug((QDebug *)&a2);
+  LOBYTE(v14) = 5;
+  QDebug::~QDebug((QDebug *)v13);
+  if ( HHDeviceIdentify::getInstance()
+    && (Instance = (HHDeviceIdentify *)HHDeviceIdentify::getInstance(), HHDeviceIdentify::isTouchScreen(Instance)) )
+  {
+    QVariant::QVariant((QVariant *)v11, "INTERACTIVE_DEVICE");
+    LOBYTE(v14) = 7;
+  }
+  else
+  {
+    QVariant::QVariant((QVariant *)v11, "PC");
+    LOBYTE(v14) = 8;
+  }
+  QObject::setProperty(QCoreApplication::self, "platform", (const struct QVariant *)v11);
+  QVariant::~QVariant((QVariant *)v11);
+  return this;
+}
+
+
+====================================================================================================
+// sub_403C80 @ 0x403C80
+int __cdecl sub_403C80()
+{
+  int v0; // eax
+  int v1; // eax
+  QVariant *v2; // eax
+  int v3; // edi
+  _BYTE v5[16]; // [esp+Ch] [ebp-40h] BYREF
+  _BYTE v6[16]; // [esp+1Ch] [ebp-30h] BYREF
+  _BYTE v7[8]; // [esp+2Ch] [ebp-20h] BYREF
+  _BYTE v8[4]; // [esp+34h] [ebp-18h] BYREF
+  _BYTE v9[4]; // [esp+38h] [ebp-14h] BYREF
+  int v10; // [esp+3Ch] [ebp-10h] BYREF
+  int v11; // [esp+48h] [ebp-4h]
+
+  v0 = QCoreApplication::applicationDirPath(v8);
+  v11 = 0;
+  v1 = sub_403250(v9, v0, "/version.ini");
+  LOBYTE(v11) = 1;
+  QSettings::QSettings(v7, v1, 1, 0);
+  QString::~QString((QString *)v9);
+  LOBYTE(v11) = 4;
+  QString::~QString((QString *)v8);
+  QSettings::setIniCodec((QSettings *)v7, "UTF-8");
+  v10 = QString::fromAscii_helper("Log", 3);
+  LOBYTE(v11) = 5;
+  QSettings::beginGroup((QSettings *)v7, (const struct QString *)&v10);
+  LOBYTE(v11) = 4;
+  QString::~QString((QString *)&v10);
+  QVariant::QVariant((QVariant *)v6, 0);
+  LOBYTE(v11) = 6;
+  v10 = QString::fromAscii_helper("NeedLog", 7);
+  LOBYTE(v11) = 7;
+  v2 = (QVariant *)QSettings::value(v7, v5, &v10, v6);
+  LOBYTE(v11) = 8;
+  v3 = QVariant::toInt(v2, nullptr);
+  QVariant::~QVariant((QVariant *)v5);
+  QString::~QString((QString *)&v10);
+  LOBYTE(v11) = 4;
+  QVariant::~QVariant((QVariant *)v6);
+  QSettings::endGroup((QSettings *)v7);
+  QSettings::~QSettings((QSettings *)v7);
+  return v3;
+}
+
+
+====================================================================================================
+// sub_403E70 @ 0x403E70
+void __cdecl sub_403E70(int a1, int a2, int a3)
+{
+  int v3; // eax
+  int v4; // esi
+  int v5; // esi
+  int v6; // ecx
+  int v7; // eax
+  int v8; // eax
+  const char *v9; // edx
+  unsigned int v10; // eax
+  int v11; // esi
+  int v12; // ecx
+  int v13; // eax
+  int v14; // esi
+  int v15; // ecx
+  int v16; // esi
+  int v17; // ecx
+  int v18; // esi
+  int v19; // ecx
+  int v20; // eax
+  _DWORD v21[5]; // [esp-4h] [ebp-70h] BYREF
+  _BYTE v22[8]; // [esp+10h] [ebp-5Ch] BYREF
+  _BYTE v23[8]; // [esp+18h] [ebp-54h] BYREF
+  int v24; // [esp+20h] [ebp-4Ch] BYREF
+  _BYTE v25[4]; // [esp+24h] [ebp-48h] BYREF
+  int v26; // [esp+28h] [ebp-44h] BYREF
+  _BYTE v27[4]; // [esp+2Ch] [ebp-40h] BYREF
+  _BYTE v28[4]; // [esp+30h] [ebp-3Ch] BYREF
+  _BYTE v29[4]; // [esp+34h] [ebp-38h] BYREF
+  _BYTE v30[4]; // [esp+38h] [ebp-34h] BYREF
+  _BYTE v31[4]; // [esp+3Ch] [ebp-30h] BYREF
+  int v32; // [esp+40h] [ebp-2Ch] BYREF
+  int v33; // [esp+44h] [ebp-28h] BYREF
+  int v34; // [esp+48h] [ebp-24h] BYREF
+  _BYTE v35[4]; // [esp+4Ch] [ebp-20h] BYREF
+  int v36; // [esp+50h] [ebp-1Ch] BYREF
+  _BYTE v37[4]; // [esp+54h] [ebp-18h] BYREF
+  _BYTE v38[4]; // [esp+58h] [ebp-14h] BYREF
+  _BYTE v39[4]; // [esp+5Ch] [ebp-10h] BYREF
+  int v40; // [esp+68h] [ebp-4h]
+
+  if ( dword_42061C > *(_DWORD *)(*((_DWORD *)NtCurrentTeb()->ThreadLocalStoragePointer + TlsIndex) + 4) )
+  {
+    _Init_thread_header(&dword_42061C);
+    if ( dword_42061C == -1 )
+    {
+      QMutex::QMutex(&unk_420618, 0);
+      atexit(sub_4127D0);
+      v40 = -1;
+      _Init_thread_footer(&dword_42061C);
+    }
+  }
+  QMutex::lock((QMutex *)&unk_420618);
+  v36 = QString::fromAscii_helper("C:/ProgramData/HiClass/HiteWPSHelper/Log", 40);
+  v40 = 1;
+  QDir::QDir((QDir *)v37, (const struct QString *)&v36);
+  LOBYTE(v40) = 2;
+  if ( !QDir::exists((QDir *)v37) )
+    QDir::mkpath((QDir *)v37, (const struct QString *)&v36);
+  QString::QString((QString *)v38);
+  LOBYTE(v40) = 3;
+  v33 = QString::fromAscii_helper("MM_dd_hh", 8);
+  LOBYTE(v40) = 4;
+  v3 = QDateTime::currentDateTime(&v26);
+  LOBYTE(v40) = 5;
+  v4 = QDateTime::toString(v3, v27, &v33);
+  LOBYTE(v40) = 6;
+  v34 = QString::fromAscii_helper("log_%1.txt", 10);
+  LOBYTE(v32) = 32;
+  LOBYTE(v40) = 7;
+  ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, v32);
+  QString::arg(&v34, v35, v4, 0);
+  QString::~QString((QString *)&v34);
+  QString::~QString((QString *)v27);
+  QDateTime::~QDateTime((QDateTime *)&v26);
+  LOBYTE(v40) = 12;
+  QString::~QString((QString *)&v33);
+  if ( QDir::exists((QDir *)v37) )
+  {
+    v21[0] = 5;
+    v32 = QString::fromAscii_helper("%1/%2");
+    LOBYTE(v26) = 32;
+    LOBYTE(v40) = 13;
+    ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, v26);
+    v5 = QString::arg(&v32, &v24, &v36, 0);
+    v21[0] = v6;
+    LOBYTE(v26) = 32;
+    LOBYTE(v40) = 14;
+    ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, v26);
+    v7 = QString::arg(v5, v25, v35, 0);
+    QString::operator=(v38, v7);
+    QString::~QString((QString *)v25);
+    QString::~QString((QString *)&v24);
+    QString::~QString((QString *)&v32);
+  }
+  else
+  {
+    QString::operator=(v38, v35);
+  }
+  QString::QString((QString *)v39);
+  LOBYTE(v40) = 15;
+  switch ( a1 )
+  {
+    case 0:
+      v8 = QString::fromAscii_helper("Debug:", 6);
+      goto LABEL_15;
+    case 1:
+      v8 = QString::fromAscii_helper("Warning:", 8);
+      goto LABEL_15;
+    case 2:
+      v8 = QString::fromAscii_helper("Critical:", 9);
+      goto LABEL_15;
+    case 3:
+      v8 = QString::fromAscii_helper("Fatal:", 6);
+      goto LABEL_15;
+    case 4:
+      v8 = QString::fromAscii_helper("Info:", 5);
+LABEL_15:
+      a1 = v8;
+      QString::operator=(v39, &a1);
+      QString::~QString((QString *)&a1);
+      break;
+    default:
+      break;
+  }
+  v9 = *(const char **)(a2 + 8);
+  if ( v9 )
+    v10 = strlen(*(const char **)(a2 + 8));
+  else
+    v10 = -1;
+  v32 = QString::fromAscii_helper(v9, v10);
+  LOBYTE(v40) = 16;
+  a1 = QString::fromAscii_helper("(%1 %2)", 7);
+  LOBYTE(v24) = 32;
+  LOBYTE(v40) = 17;
+  ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, v24);
+  v11 = QString::arg(&a1, v25, &v32, 0);
+  v21[0] = v12;
+  LOBYTE(v24) = 32;
+  LOBYTE(v40) = 18;
+  ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, v24);
+  QString::arg(v11, v28, *(_DWORD *)(a2 + 4), 0, 10);
+  QString::~QString((QString *)v25);
+  QString::~QString((QString *)&a1);
+  LOBYTE(v40) = 22;
+  QString::~QString((QString *)&v32);
+  a2 = QString::fromAscii_helper("hh:mm:ss zzz", 12);
+  LOBYTE(v40) = 23;
+  v13 = QDateTime::currentDateTime(&v24);
+  LOBYTE(v40) = 24;
+  QDateTime::toString(v13, v29, &a2);
+  QDateTime::~QDateTime((QDateTime *)&v24);
+  LOBYTE(v40) = 27;
+  QString::~QString((QString *)&a2);
+  v21[0] = 2;
+  a1 = QString::fromAscii_helper("%1");
+  LOBYTE(a2) = 32;
+  LOBYTE(v40) = 28;
+  ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, a2);
+  QString::arg(&a1, v30, v29, 0);
+  LOBYTE(v40) = 30;
+  QString::~QString((QString *)&a1);
+  v21[0] = 11;
+  a2 = QString::fromAscii_helper("%1 %2 %3 %4");
+  LOBYTE(a1) = 32;
+  LOBYTE(v40) = 31;
+  ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, a1);
+  v14 = QString::arg(&a2, &v26, v30, 0);
+  v21[0] = v15;
+  LOBYTE(a1) = 32;
+  LOBYTE(v40) = 32;
+  ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, a1);
+  v16 = QString::arg(v14, v25, v39, 0);
+  v21[0] = v17;
+  LOBYTE(a1) = 32;
+  LOBYTE(v40) = 33;
+  ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, a1);
+  v18 = QString::arg(v16, &v24, a3, 0);
+  v21[0] = v19;
+  LOBYTE(a1) = 32;
+  LOBYTE(v40) = 34;
+  ((void (__thiscall *)(_DWORD *, int))QChar::QChar)(v21, a1);
+  QString::arg(v18, v31, v28, 0);
+  QString::~QString((QString *)&v24);
+  QString::~QString((QString *)v25);
+  QString::~QString((QString *)&v26);
+  LOBYTE(v40) = 39;
+  QString::~QString((QString *)&a2);
+  QFile::QFile((QFile *)v23, (const struct QString *)v38);
+  LOBYTE(v40) = 40;
+  QFile::open(v23, 6);
+  QTextStream::QTextStream((QTextStream *)v22, (struct QIODevice *)v23);
+  LOBYTE(v40) = 41;
+  v20 = QTextStream::operator<<(v22, v31, "\r\n");
+  QTextStream::operator<<(v20);
+  QFileDevice::flush((QFileDevice *)v23);
+  QFileDevice::close((QFileDevice *)v23);
+  QMutex::unlock((QMutex *)&unk_420618);
+  QTextStream::~QTextStream((QTextStream *)v22);
+  QFile::~QFile((QFile *)v23);
+  QString::~QString((QString *)v31);
+  QString::~QString((QString *)v30);
+  QString::~QString((QString *)v29);
+  QString::~QString((QString *)v28);
+  QString::~QString((QString *)v39);
+  QString::~QString((QString *)v35);
+  QString::~QString((QString *)v38);
+  QDir::~QDir((QDir *)v37);
+  QString::~QString((QString *)&v36);
+}
+
+
+====================================================================================================
+// sub_409610 @ 0x409610
+void __cdecl sub_409610()
+{
+  const struct QString *v0; // eax
+  _BYTE v1[16]; // [esp+4h] [ebp-30h] BYREF
+  _BYTE v2[16]; // [esp+14h] [ebp-20h] BYREF
+  _BYTE v3[4]; // [esp+24h] [ebp-10h] BYREF
+  int v4; // [esp+30h] [ebp-4h]
+
+  v0 = (const struct QString *)QCoreApplication::applicationDirPath(v3);
+  v4 = 0;
+  QVariant::QVariant((QVariant *)v2, v0);
+  LOBYTE(v4) = 1;
+  QObject::setProperty(QCoreApplication::self, "DllPath", (const struct QVariant *)v2);
+  QVariant::~QVariant((QVariant *)v2);
+  v4 = -1;
+  QString::~QString((QString *)v3);
+  QVariant::QVariant((QVariant *)v1, 1);
+  v4 = 2;
+  QObject::setProperty(QCoreApplication::self, "isRunLibType", (const struct QVariant *)v1);
+  QVariant::~QVariant((QVariant *)v1);
+}
+
+
+====================================================================================================
+// sub_4074A0 @ 0x4074A0
+QString *__cdecl sub_4074A0(QString *a1, int a2, const struct QString *a3)
+{
+  QString::fromUtf8(a1, a2, -1);
+  QString::append(a1, a3);
+  return a1;
+}
+
+
+====================================================================================================
+// sub_40D890 @ 0x40D890
+DWORD __stdcall sub_40D890(char a1)
+{
+  HANDLE Toolhelp32Snapshot; // esi
+  DWORD th32ProcessID; // esi
+  _BYTE v4[4]; // [esp+Ch] [ebp-240h] BYREF
+  PROCESSENTRY32W pe; // [esp+10h] [ebp-23Ch] BYREF
+  int v6; // [esp+248h] [ebp-4h]
+
+  v6 = 0;
+  Toolhelp32Snapshot = CreateToolhelp32Snapshot(2u, 0);
+  if ( Toolhelp32Snapshot == (HANDLE)-1 )
+    goto LABEL_6;
+  pe.dwSize = 556;
+  memset(&pe.cntUsage, 0, 0x228u);
+  if ( !Process32FirstW(Toolhelp32Snapshot, &pe) )
+  {
+LABEL_5:
+    CloseHandle(Toolhelp32Snapshot);
+LABEL_6:
+    th32ProcessID = 0;
+    goto LABEL_7;
+  }
+  while ( 1 )
+  {
+    QString::fromWCharArray(v4, pe.szExeFile, -1);
+    if ( (unsigned __int8)operator==(v4, &a1) )
+      break;
+    QString::~QString((QString *)v4);
+    if ( !Process32NextW(Toolhelp32Snapshot, &pe) )
+      goto LABEL_5;
+  }
+  CloseHandle(Toolhelp32Snapshot);
+  th32ProcessID = pe.th32ProcessID;
+  QString::~QString((QString *)v4);
+LABEL_7:
+  QString::~QString((QString *)&a1);
+  return th32ProcessID;
+}
+
+
+====================================================================================================
+// sub_40D6E0 @ 0x40D6E0
+_DWORD *__cdecl sub_40D6E0(_DWORD *a1)
+{
+  _DWORD *v1; // eax
+  _DWORD *v2; // esi
+  _QWORD *v3; // edi
+
+  v1 = operator new(0x18u);
+  v2 = v1;
+  v3 = v1 + 3;
+  v1[1] = 1;
+  v1[2] = 1;
+  *v1 = &std::_Ref_count_obj<HwdStruct>::`vftable';
+  if ( v1 != (_DWORD *)-12 )
+  {
+    *v3 = 0;
+    v1[5] = 0;
+    QString::QString((QString *)(v1 + 3));
+    QString::QString((QString *)((char *)v3 + 4));
+  }
+  *a1 = v3;
+  a1[1] = v2;
+  return a1;
+}
+
+
+====================================================================================================
+// sub_40DB00 @ 0x40DB00
+void *__thiscall sub_40DB00(QListData *this, int a2)
+{
+  void **v2; // eax
+  void **v3; // esi
+  void *result; // eax
+  _DWORD v5[6]; // [esp+0h] [ebp-24h] BYREF
+  int v6; // [esp+20h] [ebp-4h]
+
+  v5[5] = v5;
+  v5[4] = this;
+  if ( **(_DWORD **)this < 2u )
+  {
+    v2 = QListData::append(this);
+    v6 = 2;
+  }
+  else
+  {
+    v2 = (void **)sub_408C10(0x7FFFFFFF, 1);
+    v6 = 0;
+  }
+  v3 = v2;
+  operator new(8u);
+  result = (void *)sub_40D750(a2);
+  *v3 = result;
+  return result;
+}
+
+
+====================================================================================================
+// sub_406610 @ 0x406610
+void __thiscall sub_406610(struct QObject *this)
+{
+  QTcpSocket *v2; // esi
+  QMessageLogger *v3; // eax
+  int v4; // eax
+  void **p_Block; // ecx
+  QMessageLogger *v6; // eax
+  int v7; // eax
+  _BYTE v8[20]; // [esp+10h] [ebp-40h] BYREF
+  _BYTE v9[24]; // [esp+24h] [ebp-2Ch] BYREF
+  char v10; // [esp+3Ch] [ebp-14h] BYREF
+  void *Block; // [esp+40h] [ebp-10h] BYREF
+  int v12; // [esp+4Ch] [ebp-4h]
+
+  v2 = (QTcpSocket *)operator new(8u);
+  QTcpSocket::QTcpSocket(v2, this);
+  *(_DWORD *)v2 = &QTcpSocket::`vftable';
+  *((_DWORD *)this + 2) = v2;
+  Block = (void *)QString::fromAscii_helper("127.0.0.1", 9);
+  v12 = 1;
+  (*(void (__thiscall **)(_DWORD, void **, int, int, int))(**((_DWORD **)this + 2) + 116))(
+    *((_DWORD *)this + 2),
+    &Block,
+    30000,
+    3,
+    2);
+  v12 = -1;
+  QString::~QString((QString *)&Block);
+  QObject::connect(&Block, *((_DWORD *)this + 2), "2readyRead()", this, "1slot_readMsgFromServer()", 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&Block);
+  QObject::connect(
+    &Block,
+    *((_DWORD *)this + 2),
+    "2error(QAbstractSocket::SocketError)",
+    this,
+    "1slotError(QAbstractSocket::SocketError)",
+    0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&Block);
+  QObject::connect(&Block, *((_DWORD *)this + 2), "2connected()", this, "1slotConnected()", 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&Block);
+  QObject::connect(&Block, *((_DWORD *)this + 2), "2disconnected()", this, "1slotDisconnected()", 0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&Block);
+  QObject::connect(
+    &Block,
+    *((_DWORD *)this + 2),
+    "2stateChanged(QAbstractSocket::SocketState)",
+    this,
+    "1slotStateChanged(QAbstractSocket::SocketState)",
+    0);
+  QMetaObject::Connection::~Connection((QMetaObject::Connection *)&Block);
+  if ( (*(unsigned __int8 (__thiscall **)(_DWORD, int))(**((_DWORD **)this + 2) + 144))(*((_DWORD *)this + 2), 1000) )
+  {
+    v3 = QMessageLogger::QMessageLogger((QMessageLogger *)v9, nullptr, 0, nullptr);
+    v4 = QMessageLogger::debug(v3);
+    v12 = 2;
+    QDebug::operator<<(v4);
+    p_Block = &Block;
+  }
+  else
+  {
+    v6 = QMessageLogger::QMessageLogger((QMessageLogger *)v8, nullptr, 0, nullptr);
+    v7 = QMessageLogger::debug(v6);
+    v12 = 3;
+    QDebug::operator<<(v7);
+    p_Block = (void **)&v10;
+  }
+  QDebug::~QDebug((QDebug *)p_Block);
+}
+
+
+====================================================================================================
+// sub_4057D0 @ 0x4057D0
+char __thiscall sub_4057D0(int this)
+{
+  int v3; // eax
+  QByteArray *v4; // eax
+  QMessageLogger *v5; // eax
+  const char *v6; // [esp-14h] [ebp-48h]
+  _BYTE v7[20]; // [esp+8h] [ebp-2Ch] BYREF
+  _BYTE v8[4]; // [esp+1Ch] [ebp-18h] BYREF
+  _BYTE v9[4]; // [esp+20h] [ebp-14h] BYREF
+  _BYTE v10[4]; // [esp+24h] [ebp-10h] BYREF
+  int v11; // [esp+30h] [ebp-4h]
+
+  if ( !*(_DWORD *)(this + 44) )
+  {
+    if ( !(unsigned __int8)sub_4058D0(2, 0) )
+      return 1;
+    if ( !QLocalServer::listen(*(QLocalServer **)(this + 16), (const struct QString *)(this + 12)) )
+    {
+      v3 = QLocalServer::errorString(*(_DWORD *)(this + 16), v9);
+      v11 = 0;
+      v4 = (QByteArray *)QString::toLocal8Bit(v3, v10);
+      LOBYTE(v11) = 1;
+      QByteArray::constData(v4);
+      v5 = QMessageLogger::QMessageLogger((QMessageLogger *)v7, nullptr, 0, nullptr);
+      QMessageLogger::warning(v5, v6);
+      QByteArray::~QByteArray((QByteArray *)v10);
+      v11 = -1;
+      QString::~QString((QString *)v9);
+    }
+    QObject::connect(this, v8, *(_DWORD *)(this + 16), "2newConnection()", "1receiveConnection()", 0);
+    QMetaObject::Connection::~Connection((QMetaObject::Connection *)v8);
+  }
+  return 0;
+}
+
+
+====================================================================================================
+// sub_408D90 @ 0x408D90
+void __thiscall sub_408D90(int this)
+{
+  QMessageLogger *v2; // eax
+  int v3; // eax
+  void (__thiscall *v4)(QDebug *__hidden); // edi
+  QMessageLogger *v5; // eax
+  int v6; // esi
+  int v7; // eax
+  int v8; // esi
+  void **v9; // eax
+  _DWORD *v10; // edi
+  QRect *v11; // ecx
+  int v12; // esi
+  void **v13; // eax
+  _DWORD *v14; // esi
+  void **i; // esi
+  QMessageLogger *v16; // eax
+  int v17; // eax
+  int v18; // eax
+  int v19; // eax
+  int v20; // eax
+  int v21; // eax
+  __int128 v22; // xmm0
+  QListData *v23; // edi
+  int v24; // esi
+  int *v25; // eax
+  volatile signed __int32 *v26; // edi
+  int v27; // esi
+  QMessageLogger *v28; // eax
+  int v29; // eax
+  int v30; // eax
+  QDebug *v31; // ecx
+  QMessageLogger *v32; // eax
+  int v33; // eax
+  int v34; // eax
+  HHDocPlayer *v35; // ecx
+  HWND v36; // edx
+  int v37; // eax
+  QMessageLogger *v38; // eax
+  int v39; // eax
+  int v40; // eax
+  int v41; // eax
+  int v42; // eax
+  int v43; // eax
+  int v44; // eax
+  int v45; // eax
+  QRect *v46; // ecx
+  __int128 v47; // xmm0
+  int v48; // eax
+  int v49; // eax
+  QMessageLogger *v50; // eax
+  int v51; // eax
+  int v52; // eax
+  QDebug *v53; // ecx
+  QMessageLogger *v54; // eax
+  int v55; // eax
+  int v56; // eax
+  QMessageLogger *v57; // eax
+  int v58; // esi
+  int v59; // eax
+  LPARAM v60; // edi
+  void **v61; // esi
+  void **v62; // ebx
+  int v63; // [esp-8h] [ebp-D4h]
+  char v64; // [esp-4h] [ebp-D0h]
+  int v65; // [esp+0h] [ebp-CCh]
+  char v66; // [esp+10h] [ebp-BCh] BYREF
+  _BYTE v67[16]; // [esp+20h] [ebp-ACh] BYREF
+  _BYTE v68[4]; // [esp+30h] [ebp-9Ch] BYREF
+  char v69; // [esp+34h] [ebp-98h] BYREF
+  _BYTE v70[20]; // [esp+48h] [ebp-84h] BYREF
+  _DWORD v71[2]; // [esp+5Ch] [ebp-70h] BYREF
+  char v72; // [esp+64h] [ebp-68h] BYREF
+  _BYTE v73[4]; // [esp+68h] [ebp-64h] BYREF
+  _BYTE v74[4]; // [esp+6Ch] [ebp-60h] BYREF
+  char v75; // [esp+70h] [ebp-5Ch] BYREF
+  _BYTE v76[4]; // [esp+74h] [ebp-58h] BYREF
+  char v77; // [esp+78h] [ebp-54h] BYREF
+  __int128 v78; // [esp+7Ch] [ebp-50h] BYREF
+  __int128 v79; // [esp+8Ch] [ebp-40h] BYREF
+  _BYTE v80[4]; // [esp+9Ch] [ebp-30h] BYREF
+  int v81; // [esp+A0h] [ebp-2Ch] BYREF
+  LPARAM dwData; // [esp+A4h] [ebp-28h] BYREF
+  char v83; // [esp+ABh] [ebp-21h]
+  struct tagRECT Rect; // [esp+ACh] [ebp-20h] BYREF
+  int v85; // [esp+C8h] [ebp-4h]
+
+  v2 = QMessageLogger::QMessageLogger((QMessageLogger *)v68, nullptr, 0, nullptr);
+  v3 = QMessageLogger::info(v2);
+  v85 = 0;
+  QDebug::operator<<(v3);
+  v4 = QDebug::~QDebug;
+  QDebug::~QDebug((QDebug *)&v81);
+  dwData = QListData::shared_null;
+  v85 = 1;
+  EnumDisplayMonitors(nullptr, nullptr, fnEnum, (LPARAM)&dwData);
+  v5 = QMessageLogger::QMessageLogger((QMessageLogger *)v68, nullptr, 0, nullptr);
+  v6 = QMessageLogger::info(v5);
+  LOBYTE(v85) = 2;
+  QListData::size((QListData *)&dwData);
+  v7 = QDebug::operator<<(v6);
+  QDebug::operator<<(v7);
+  LOBYTE(v85) = 1;
+  QDebug::~QDebug((QDebug *)&v81);
+  QRect::QRect((QRect *)&v79);
+  QRect::QRect((QRect *)&v78);
+  v83 = 1;
+  if ( (int)QListData::size((QListData *)&dwData) <= 1 )
+  {
+    if ( QListData::size((QListData *)&dwData) != 1 )
+    {
+      v57 = QMessageLogger::QMessageLogger((QMessageLogger *)v70, nullptr, 0, nullptr);
+      v58 = QMessageLogger::critical(v57);
+      LOBYTE(v85) = 3;
+      QListData::size((QListData *)&dwData);
+      v59 = QDebug::operator<<(v58);
+      QDebug::operator<<(v59);
+      QDebug::~QDebug((QDebug *)v80);
+      goto LABEL_53;
+    }
+    if ( *(_DWORD *)(this + 84) == 16 )
+      goto LABEL_53;
+    v13 = QListData::at((QListData *)&dwData, 0);
+    v14 = *v13;
+    QRect::setLeft((QRect *)&v79, *((_DWORD *)*v13 + 2));
+    QRect::setTop((QRect *)&v79, v14[4]);
+    QRect::setWidth((QRect *)&v79, v14[3] - v14[2]);
+    QRect::setHeight((QRect *)&v79, v14[5] - v14[4]);
+    v78 = *(_OWORD *)QRect::QRect((QRect *)v67);
+  }
+  else
+  {
+    v8 = (int)*QListData::at((QListData *)&dwData, 0);
+    v9 = QListData::at((QListData *)&dwData, 1);
+    v65 = *(_DWORD *)(v8 + 8);
+    v10 = *v9;
+    if ( *(_BYTE *)(v8 + 4) )
+    {
+      QRect::setLeft((QRect *)&v79, v65);
+      QRect::setTop((QRect *)&v79, *(_DWORD *)(v8 + 16));
+      QRect::setWidth((QRect *)&v79, *(_DWORD *)(v8 + 12) - *(_DWORD *)(v8 + 8));
+      QRect::setHeight((QRect *)&v79, *(_DWORD *)(v8 + 20) - *(_DWORD *)(v8 + 16));
+      QRect::setLeft((QRect *)&v78, v10[2]);
+      QRect::setTop((QRect *)&v78, v10[4]);
+      QRect::setWidth((QRect *)&v78, v10[3] - v10[2]);
+      v11 = (QRect *)&v78;
+    }
+    else
+    {
+      QRect::setLeft((QRect *)&v78, v65);
+      QRect::setTop((QRect *)&v78, *(_DWORD *)(v8 + 16));
+      QRect::setWidth((QRect *)&v78, *(_DWORD *)(v8 + 12) - *(_DWORD *)(v8 + 8));
+      QRect::setHeight((QRect *)&v78, *(_DWORD *)(v8 + 20) - *(_DWORD *)(v8 + 16));
+      QRect::setLeft((QRect *)&v79, v10[2]);
+      QRect::setTop((QRect *)&v79, v10[4]);
+      QRect::setWidth((QRect *)&v79, v10[3] - v10[2]);
+      v11 = (QRect *)&v79;
+    }
+    QRect::setHeight(v11, v10[5] - v10[4]);
+    v12 = QRect::left((QRect *)&v78);
+    v4 = QDebug::~QDebug;
+    v83 = QRect::left((QRect *)&v79) < v12;
+  }
+  if ( QRect::isValid((QRect *)&v79) )
+  {
+    v22 = v79;
+    v23 = (QListData *)(this + 20);
+    v24 = 0;
+    *(_BYTE *)(this + 40) = v83;
+    *(_OWORD *)(this + 44) = v22;
+    v81 = 0;
+    *(__int128 *)(this + 60) = v78;
+    if ( (int)QListData::size((QListData *)(this + 20)) <= 0 )
+      goto LABEL_53;
+    while ( 1 )
+    {
+      v25 = (int *)*QListData::at(v23, v24);
+      v26 = (volatile signed __int32 *)v25[1];
+      v27 = *v25;
+      if ( v26 )
+        _InterlockedIncrement(v26 + 1);
+      v71[1] = v26;
+      v71[0] = v27;
+      LOBYTE(v85) = 5;
+      v83 = v27 == 0;
+      if ( v27 )
+      {
+        v32 = QMessageLogger::QMessageLogger((QMessageLogger *)v70, nullptr, 0, nullptr);
+        v33 = QMessageLogger::info(v32);
+        LOBYTE(v85) = 7;
+        v63 = *(_DWORD *)QDebug::operator<<(v33);
+        ++*(_DWORD *)(v63 + 12);
+        v34 = operator<<(v76, v63);
+        LOBYTE(v85) = 8;
+        QDebug::operator<<(v34);
+        QDebug::~QDebug((QDebug *)v76);
+        v31 = (QDebug *)&v75;
+      }
+      else
+      {
+        v28 = QMessageLogger::QMessageLogger((QMessageLogger *)v70, nullptr, 0, nullptr);
+        v29 = QMessageLogger::info(v28);
+        LOBYTE(v85) = 6;
+        v30 = QDebug::operator<<(v29);
+        QDebug::operator<<(v30);
+        v31 = (QDebug *)&v77;
+      }
+      LOBYTE(v85) = 5;
+      QDebug::~QDebug(v31);
+      v83 ^= 1u;
+      if ( !v83 )
+        goto LABEL_45;
+      v35 = *(HHDocPlayer **)(v27 + 4);
+      if ( !v35 )
+        goto LABEL_45;
+      v36 = *(HWND *)(v27 + 8);
+      if ( !v36 )
+        goto LABEL_45;
+      v37 = *(_DWORD *)(this + 84);
+      if ( v37 == 1 )
+      {
+        GetWindowRect(v36, &Rect);
+        v38 = QMessageLogger::QMessageLogger((QMessageLogger *)v70, nullptr, 0, nullptr);
+        v39 = QMessageLogger::info(v38);
+        LOBYTE(v85) = 9;
+        v40 = QDebug::operator<<(v39);
+        v41 = QDebug::operator<<(v40);
+        v42 = QDebug::operator<<(v41);
+        v43 = QDebug::operator<<(v42);
+        QDebug::operator<<(v43);
+        LOBYTE(v85) = 5;
+        QDebug::~QDebug((QDebug *)v74);
+        v44 = QRect::left((QRect *)(this + 44));
+        if ( v44 == Rect.left && (v45 = QRect::top((QRect *)(this + 44)), v45 == Rect.top) )
+        {
+          v46 = (QRect *)&v66;
+        }
+        else
+        {
+          if ( !QRect::isValid((QRect *)(this + 60)) )
+          {
+            sub_4072F0(v71);
+            goto LABEL_53;
+          }
+          v46 = (QRect *)&v69;
+          *(_OWORD *)(this + 44) = *(_OWORD *)(this + 60);
+        }
+        v47 = *(_OWORD *)QRect::QRect(v46);
+        v64 = *(_BYTE *)(this + 40);
+        *(_OWORD *)(this + 60) = v47;
+        HHDocPlayer::updateScreens(
+          *(HHDocPlayer **)(v27 + 4),
+          (const struct QRect *)(this + 44),
+          (const struct QRect *)(this + 60),
+          v64);
+      }
+      else
+      {
+        if ( v37 == 16 )
+        {
+          HHDocPlayer::updateScreens(
+            v35,
+            (const struct QRect *)(this + 44),
+            (const struct QRect *)(this + 60),
+            *(_BYTE *)(this + 40));
+          if ( (unsigned __int8)QString::operator==(v27 + 20, "ID_ITEM_COPY") )
+          {
+            sub_40B190(v27);
+            goto LABEL_45;
+          }
+          if ( (unsigned __int8)QString::operator==(v27 + 20, "ID_ITEM_LNPAGE") )
+          {
+            sub_40B5B0(v27);
+            goto LABEL_45;
+          }
+          if ( (unsigned __int8)QString::operator==(v27 + 20, "ID_ITEM_COMBINE") )
+          {
+            sub_40ABB0(v27);
+            goto LABEL_45;
+          }
+          if ( (unsigned __int8)QString::operator==(v27 + 20, "ID_ITEM_BOARD") )
+          {
+            v48 = QObject::property(QCoreApplication::self, v67, "LightBoardPos");
+            LOBYTE(v85) = 10;
+            v49 = QVariant::toString(v48, v73);
+            LOBYTE(v85) = 11;
+            sub_40A7B0(v27, v49);
+            QString::~QString((QString *)v73);
+            QVariant::~QVariant((QVariant *)v67);
+            goto LABEL_45;
+          }
+          v50 = QMessageLogger::QMessageLogger((QMessageLogger *)v70, nullptr, 0, nullptr);
+          v51 = QMessageLogger::critical(v50);
+          LOBYTE(v85) = 12;
+          v52 = QDebug::operator<<(v51);
+          QDebug::operator<<(v52);
+          v53 = (QDebug *)&v72;
+        }
+        else
+        {
+          v54 = QMessageLogger::QMessageLogger((QMessageLogger *)v70, nullptr, 0, nullptr);
+          v55 = QMessageLogger::critical(v54);
+          LOBYTE(v85) = 13;
+          v56 = QDebug::operator<<(v55);
+          QDebug::operator<<(v56);
+          v53 = (QDebug *)v80;
+        }
+        QDebug::~QDebug(v53);
+      }
+LABEL_45:
+      if ( v26 )
+      {
+        if ( !_InterlockedExchangeAdd(v26 + 1, 0xFFFFFFFF) )
+        {
+          (**(void (__thiscall ***)(volatile signed __int32 *))v26)(v26);
+          if ( !_InterlockedExchangeAdd(v26 + 2, 0xFFFFFFFF) )
+            (*(void (__thiscall **)(volatile signed __int32 *))(*v26 + 4))(v26);
+        }
+      }
+      v23 = (QListData *)(this + 20);
+      v24 = ++v81;
+      if ( v24 >= QListData::size((QListData *)(this + 20)) )
+        goto LABEL_53;
+    }
+  }
+  if ( *(_DWORD *)dwData >= 2u )
+    sub_4088C0(*(_DWORD *)(dwData + 4));
+  for ( i = QListData::begin((QListData *)&dwData); ; ++i )
+  {
+    if ( *(_DWORD *)dwData >= 2u )
+      sub_4088C0(*(_DWORD *)(dwData + 4));
+    if ( i == QListData::end((QListData *)&dwData) )
+      break;
+    v16 = QMessageLogger::QMessageLogger((QMessageLogger *)v68, nullptr, 0, nullptr);
+    v17 = QMessageLogger::critical(v16);
+    LOBYTE(v85) = 4;
+    v18 = QDebug::operator<<(v17);
+    v19 = QDebug::operator<<(v18);
+    v20 = QDebug::operator<<(v19);
+    v21 = QDebug::operator<<(v20);
+    QDebug::operator<<(v21);
+    LOBYTE(v85) = 1;
+    v4((QDebug *)&v81);
+  }
+LABEL_53:
+  v60 = dwData;
+  v85 = 14;
+  if ( *(_DWORD *)dwData )
+  {
+    if ( *(_DWORD *)dwData == -1 || _InterlockedDecrement((volatile signed __int32 *)dwData) )
+      return;
+    v60 = dwData;
+  }
+  v61 = (void **)(v60 + 4 * (*(_DWORD *)(v60 + 12) + 4));
+  v62 = (void **)(v60 + 4 * (*(_DWORD *)(v60 + 8) + 4));
+  while ( v61 != v62 )
+    sub_40F939(*--v61);
+  QListData::dispose((struct QListData::Data *)v60);
+}
+
+
+====================================================================================================
+// sub_40A7B0 @ 0x40A7B0
+int __thiscall sub_40A7B0(char *this, int a2, const struct QString *a3)
+{
+  QMessageLogger *v4; // eax
+  int v5; // eax
+  int v6; // eax
+  int v7; // eax
+  QListData *v8; // ebx
+  int v9; // edi
+  int result; // eax
+  int *v11; // eax
+  volatile signed __int32 *v12; // esi
+  int v13; // ebx
+  int *v14; // ecx
+  volatile signed __int32 *v15; // edi
+  char v16; // al
+  char *v17; // edi
+  QRect *v18; // edi
+  int v19; // eax
+  int v20; // eax
+  int v21; // eax
+  const struct QRect *v22; // eax
+  QRect *v23; // ebx
+  int v24; // eax
+  QRect *v25; // edi
+  int v26; // eax
+  int v27; // edi
+  int v28; // eax
+  const struct QRect *v29; // eax
+  HHDocPlayer *v30; // ecx
+  int v31; // [esp-Ch] [ebp-9Ch]
+  int v32; // [esp-Ch] [ebp-9Ch]
+  int v33; // [esp-Ch] [ebp-9Ch]
+  int v34; // [esp-Ch] [ebp-9Ch]
+  int v35; // [esp-8h] [ebp-98h] BYREF
+  volatile signed __int32 *v36; // [esp-4h] [ebp-94h]
+  UINT v37; // [esp+0h] [ebp-90h]
+  const struct QRect *v38; // [esp+4h] [ebp-8Ch]
+  int v39; // [esp+8h] [ebp-88h]
+  int v40; // [esp+Ch] [ebp-84h]
+  char v41[4]; // [esp+10h] [ebp-80h] BYREF
+  char v42[16]; // [esp+14h] [ebp-7Ch] BYREF
+  char v43[16]; // [esp+24h] [ebp-6Ch] BYREF
+  char v44[16]; // [esp+34h] [ebp-5Ch] BYREF
+  char v45[16]; // [esp+44h] [ebp-4Ch] BYREF
+  _BYTE v46[16]; // [esp+54h] [ebp-3Ch] BYREF
+  int v47; // [esp+64h] [ebp-2Ch]
+  volatile signed __int32 *v48; // [esp+68h] [ebp-28h]
+  int v49; // [esp+6Ch] [ebp-24h] BYREF
+  int v50; // [esp+70h] [ebp-20h] BYREF
+  int v51; // [esp+74h] [ebp-1Ch] BYREF
+  int *v52; // [esp+78h] [ebp-18h]
+  int v53; // [esp+7Ch] [ebp-14h]
+  char *v54; // [esp+80h] [ebp-10h]
+  int v55; // [esp+8Ch] [ebp-4h]
+
+  v54 = this;
+  v4 = QMessageLogger::QMessageLogger((QMessageLogger *)v41, nullptr, 0, nullptr);
+  v5 = QMessageLogger::info(v4);
+  v35 = a2;
+  v55 = 0;
+  v6 = QDebug::operator<<(v5);
+  v7 = QDebug::operator<<(v6);
+  QDebug::operator<<(v7);
+  v55 = -1;
+  QDebug::~QDebug((QDebug *)&v49);
+  sub_40D2B0(this, (int)a3);
+  v8 = (QListData *)(this + 20);
+  v9 = 0;
+  v49 = 0;
+  result = QListData::size(v8);
+  if ( result > 0 )
+  {
+    do
+    {
+      v11 = (int *)*QListData::at(v8, v9);
+      v12 = (volatile signed __int32 *)v11[1];
+      v13 = *v11;
+      v53 = *v11;
+      if ( v12 )
+        _InterlockedIncrement(v12 + 1);
+      v48 = v12;
+      v47 = v13;
+      v55 = 1;
+      if ( (unsigned __int8)operator==(v13, a2) )
+      {
+        v14 = &v35;
+        v52 = &v35;
+        v35 = 0;
+        v36 = nullptr;
+        if ( v12 )
+          _InterlockedIncrement(v12 + 1);
+        v15 = v36;
+        if ( v36 && !_InterlockedExchangeAdd(v36 + 1, 0xFFFFFFFF) )
+        {
+          (**(void (__thiscall ***)(volatile signed __int32 *, int))v15)(v15, v35);
+          if ( !_InterlockedExchangeAdd(v15 + 2, 0xFFFFFFFF) )
+            (*(void (__thiscall **)(volatile signed __int32 *))(*v15 + 4))(v15);
+          v14 = v52;
+        }
+        v14[1] = (int)v12;
+        *v14 = v13;
+        sub_40D5F0(v35, v36);
+        QString::operator=(v13 + 20, "ID_ITEM_BOARD");
+        QVariant::QVariant((QVariant *)v46, a3);
+        LOBYTE(v55) = 2;
+        QObject::setProperty(QCoreApplication::self, "LightBoardPos", (const struct QVariant *)v46);
+        LOBYTE(v55) = 1;
+        QVariant::~QVariant((QVariant *)v46);
+        v16 = QString::operator==(a3, "left");
+        v17 = v54;
+        v37 = 64;
+        if ( v16 )
+        {
+          v18 = (QRect *)(v54 + 60);
+          v36 = (volatile signed __int32 *)QRect::height((QRect *)(v54 + 60));
+          v35 = QRect::width(v18);
+          v31 = QRect::top(v18);
+          v19 = QRect::left(v18);
+          SetWindowPos(*(HWND *)(v13 + 8), nullptr, v19, v31, v35, (int)v36, v37);
+          v37 = 128;
+          v36 = (volatile signed __int32 *)QRect::height(v18);
+          v35 = QRect::width(v18);
+          v32 = QRect::top(v18);
+          v20 = QRect::left(v18);
+          SetWindowPos(*(HWND *)(v13 + 12), nullptr, v20, v32, v35, (int)v36, v37);
+          HHDocPlayer::updateUIGeometry(*(HHDocPlayer **)(v13 + 4));
+          v37 = (UINT)QRect::QRect((QRect *)v45, 0, 0, 0, 0);
+          v37 = QRect::height(v18);
+          v37 = QRect::width(v18);
+          v37 = QRect::top(v18);
+          v21 = QRect::left(v18);
+          v22 = QRect::QRect((QRect *)v44, v21, v38, v39, v40);
+          HHDocPlayer::setCanvasGmy(*(HHDocPlayer **)(v13 + 4), v22, v38);
+          v37 = (UINT)v18;
+        }
+        else
+        {
+          v23 = (QRect *)(v54 + 44);
+          v36 = (volatile signed __int32 *)QRect::height((QRect *)(v54 + 44));
+          v35 = QRect::width((QRect *)(v17 + 44));
+          v33 = QRect::top((QRect *)(v17 + 44));
+          v24 = QRect::left((QRect *)(v17 + 44));
+          SetWindowPos(*(HWND *)(v53 + 8), nullptr, v24, v33, v35, (int)v36, v37);
+          v25 = (QRect *)(v17 + 60);
+          v37 = 128;
+          v36 = (volatile signed __int32 *)QRect::height(v25);
+          v35 = QRect::width(v25);
+          v34 = QRect::top(v25);
+          v26 = QRect::left(v25);
+          v27 = v53;
+          SetWindowPos(*(HWND *)(v53 + 12), nullptr, v26, v34, v35, (int)v36, v37);
+          HHDocPlayer::updateUIGeometry(*(HHDocPlayer **)(v27 + 4));
+          v37 = (UINT)QRect::QRect((QRect *)v43, 0, 0, 0, 0);
+          v37 = QRect::height(v23);
+          v37 = QRect::width(v23);
+          v37 = QRect::top(v23);
+          v28 = QRect::left(v23);
+          v29 = QRect::QRect((QRect *)v42, v28, v38, v39, v40);
+          HHDocPlayer::setCanvasGmy(*(HHDocPlayer **)(v27 + 4), v29, v38);
+          v37 = (UINT)v23;
+          v13 = v27;
+        }
+        HHDocPlayer::switchChangeCanvasGmy(*(HHDocPlayer **)(v13 + 4), (const struct QRect *)v37);
+        v51 = QString::fromAscii_helper("ID_ITEM_BOARD", 13);
+        LOBYTE(v55) = 3;
+        sub_401660(&v51, -1);
+        LOBYTE(v55) = 1;
+        QString::~QString((QString *)&v51);
+        HHDocPlayer::showCanvas(*(HHDocPlayer **)(v13 + 4), (const struct QString *)v13, 1);
+        v50 = QString::fromAscii_helper("CopyWgt", 7);
+        v30 = *(HHDocPlayer **)(v13 + 4);
+        LOBYTE(v55) = 4;
+        HHDocPlayer::showCanvas(v30, (const struct QString *)&v50, 0);
+        LOBYTE(v55) = 1;
+        QString::~QString((QString *)&v50);
+        QTimer::singleShot(1000, *(const struct QObject **)(v13 + 4), "1slotShowSwitchBtn()");
+        v9 = v49;
+      }
+      v55 = -1;
+      if ( v12 && !_InterlockedExchangeAdd(v12 + 1, 0xFFFFFFFF) )
+      {
+        (**(void (__thiscall ***)(volatile signed __int32 *))v12)(v12);
+        if ( !_InterlockedExchangeAdd(v12 + 2, 0xFFFFFFFF) )
+          (*(void (__thiscall **)(volatile signed __int32 *))(*v12 + 4))(v12);
+      }
+      ++v9;
+      v8 = (QListData *)(v54 + 20);
+      v49 = v9;
+      result = QListData::size((QListData *)(v54 + 20));
+    }
+    while ( v9 < result );
+  }
+  return result;
+}
+
+
+====================================================================================================
+// sub_40ABB0 @ 0x40ABB0
+int __thiscall sub_40ABB0(int this, int a2)
+{
+  int v2; // edi
+  QListData *v3; // esi
+  int v4; // ebx
+  int result; // eax
+  void **v6; // eax
+  volatile signed __int32 *v7; // ebx
+  int v8; // esi
+  bool v9; // zf
+  QRect *v10; // ebx
+  int v11; // eax
+  int v12; // eax
+  QRect *v13; // ebx
+  int v14; // edi
+  int v15; // eax
+  int v16; // eax
+  int v17; // eax
+  QRect *v18; // eax
+  int v19; // eax
+  int v20; // edi
+  int *v21; // ebx
+  int v22; // eax
+  int v23; // eax
+  int v24; // eax
+  QRect *v25; // edi
+  int v26; // eax
+  int v27; // edi
+  UINT *v28; // ecx
+  int v29; // eax
+  QRect *v30; // eax
+  int v31; // eax
+  HWND v32; // eax
+  const struct QString *v33; // eax
+  UINT v34; // ecx
+  int v35; // eax
+  HHDocPlayer *v36; // ecx
+  int v37; // eax
+  const struct QRect *v38; // eax
+  int v39; // edi
+  int v40; // eax
+  const struct QRect *v41; // eax
+  int v42; // [esp-10h] [ebp-DCh]
+  int v43; // [esp-10h] [ebp-DCh]
+  int v44; // [esp-10h] [ebp-DCh]
+  int v45; // [esp-Ch] [ebp-D8h]
+  int v46; // [esp-Ch] [ebp-D8h]
+  int v47; // [esp-Ch] [ebp-D8h]
+  int v48; // [esp-Ch] [ebp-D8h]
+  int v49; // [esp-Ch] [ebp-D8h]
+  int v50; // [esp-Ch] [ebp-D8h]
+  int v51; // [esp-8h] [ebp-D4h]
+  int v52; // [esp-8h] [ebp-D4h]
+  int v53; // [esp-8h] [ebp-D4h]
+  int v54; // [esp-8h] [ebp-D4h]
+  int v55; // [esp-8h] [ebp-D4h]
+  UINT v56; // [esp-4h] [ebp-D0h] BYREF
+  const struct QRect *v57; // [esp+0h] [ebp-CCh]
+  int v58; // [esp+4h] [ebp-C8h]
+  int v59; // [esp+8h] [ebp-C4h]
+  char v60[16]; // [esp+10h] [ebp-BCh] BYREF
+  char v61[16]; // [esp+20h] [ebp-ACh] BYREF
+  char v62[16]; // [esp+30h] [ebp-9Ch] BYREF
+  char v63[16]; // [esp+40h] [ebp-8Ch] BYREF
+  char v64[16]; // [esp+50h] [ebp-7Ch] BYREF
+  char v65[16]; // [esp+60h] [ebp-6Ch] BYREF
+  _BYTE v66[16]; // [esp+70h] [ebp-5Ch] BYREF
+  int v67; // [esp+80h] [ebp-4Ch]
+  volatile signed __int32 *v68; // [esp+84h] [ebp-48h]
+  void *v69; // [esp+88h] [ebp-44h]
+  void *Block; // [esp+8Ch] [ebp-40h]
+  volatile signed __int32 *v71; // [esp+90h] [ebp-3Ch]
+  char v72[4]; // [esp+94h] [ebp-38h] BYREF
+  char v73[4]; // [esp+98h] [ebp-34h] BYREF
+  int v74; // [esp+9Ch] [ebp-30h]
+  int v75; // [esp+A0h] [ebp-2Ch] BYREF
+  int v76; // [esp+A4h] [ebp-28h] BYREF
+  int v77; // [esp+A8h] [ebp-24h] BYREF
+  int v78; // [esp+ACh] [ebp-20h] BYREF
+  int v79; // [esp+B0h] [ebp-1Ch] BYREF
+  int v80; // [esp+B4h] [ebp-18h]
+  QRect *v81; // [esp+B8h] [ebp-14h]
+  QRect *v82; // [esp+BCh] [ebp-10h]
+  int v83; // [esp+C8h] [ebp-4h]
+
+  v2 = this;
+  v80 = this;
+  v3 = (QListData *)(this + 20);
+  v4 = 0;
+  v74 = 0;
+  result = QListData::size((QListData *)(this + 20));
+  if ( result > 0 )
+  {
+    do
+    {
+      v6 = QListData::at(v3, v4);
+      v7 = *((volatile signed __int32 **)*v6 + 1);
+      v8 = *(_DWORD *)*v6;
+      v71 = v7;
+      if ( v7 )
+        _InterlockedIncrement(v7 + 1);
+      v68 = v7;
+      v67 = v8;
+      v83 = 0;
+      if ( (unsigned __int8)operator==(v8, a2) )
+      {
+        QString::operator=(v8 + 16, "ID_ITEM_COMBINE");
+        QString::operator=(v8 + 20, "ID_ITEM_COMBINE");
+        if ( (unsigned __int8)QString::operator==(v8 + 32, "office") )
+        {
+          v9 = *(_BYTE *)(v2 + 40) == 0;
+          v56 = 64;
+          if ( v9 )
+          {
+            v82 = (QRect *)(v2 + 44);
+            v13 = (QRect *)(v2 + 60);
+            v52 = QRect::height((QRect *)(v2 + 44));
+            v14 = QRect::width((QRect *)(v2 + 60));
+            v46 = QRect::width(v82) + v14;
+            v43 = QRect::top(v13);
+            v15 = QRect::left(v13);
+            SetWindowPos(*(HWND *)(v8 + 8), nullptr, v15, v43, v46, v52, v56);
+            v10 = v82;
+          }
+          else
+          {
+            v10 = (QRect *)(v2 + 44);
+            v82 = (QRect *)(v2 + 44);
+            v51 = QRect::height((QRect *)(v2 + 44));
+            v11 = QRect::width((QRect *)(v2 + 60));
+            v45 = QRect::width((QRect *)(v2 + 44)) + v11;
+            v42 = QRect::top((QRect *)(v2 + 44));
+            v12 = QRect::left((QRect *)(v2 + 44));
+            SetWindowPos(*(HWND *)(v8 + 8), nullptr, v12, v42, v45, v51, v56);
+          }
+          v2 = v80;
+        }
+        else
+        {
+          if ( *(_BYTE *)(v2 + 40) )
+          {
+            v10 = (QRect *)(v2 + 44);
+            v56 = 64;
+            v82 = (QRect *)(v2 + 44);
+            v53 = QRect::height((QRect *)(v2 + 44));
+            v47 = QRect::width((QRect *)(v2 + 44));
+            v16 = QRect::width((QRect *)(v2 + 44));
+            SetWindowPos(*(HWND *)(v8 + 8), nullptr, v16 / 2, 0, v47, v53, v56);
+            if ( !*(_DWORD *)(v8 + 36) )
+            {
+              Block = operator new(0x18u);
+              v56 = 0;
+              LOBYTE(v83) = 1;
+              QRect::height(v82);
+              QRect::width((QRect *)(v2 + 60));
+              QRect::width(v82);
+              QRect::top(v82);
+              v17 = QRect::left(v82);
+              v18 = QRect::QRect((QRect *)v65, v17, v56, v57, v58);
+              v19 = sub_403080(v18, v56);
+              v2 = v80;
+              v56 = 0;
+              v48 = v80;
+              *(_DWORD *)(v8 + 36) = v19;
+              LOBYTE(v83) = 0;
+              QObject::connect(v73, v19, "2signalKeyPressed(Qt::Key)", v48, "1sltKeyPressed(Qt::Key)", v56);
+              QMetaObject::Connection::~Connection((QMetaObject::Connection *)v73);
+              v10 = v82;
+            }
+          }
+          else
+          {
+            v82 = (QRect *)(v2 + 44);
+            v20 = QRect::height((QRect *)(v2 + 44));
+            v78 = v20;
+            v81 = (QRect *)(v80 + 60);
+            v77 = QRect::height((QRect *)(v80 + 60));
+            v21 = &v77;
+            if ( v77 >= v20 )
+              v21 = &v78;
+            v22 = QRect::width(v81);
+            v56 = 64;
+            v54 = *v21;
+            v79 = v22 / 2;
+            v23 = QRect::width(v81);
+            v10 = v82;
+            v24 = v23 + QRect::width(v82);
+            v25 = v81;
+            v49 = v24 / 2;
+            v26 = QRect::left(v81);
+            SetWindowPos(*(HWND *)(v8 + 8), nullptr, v79 + v26, 0, v49, v54, v56);
+            if ( !*(_DWORD *)(v8 + 36) )
+            {
+              v69 = operator new(0x18u);
+              LOBYTE(v83) = 2;
+              v27 = QRect::height(v25);
+              v79 = v27;
+              v78 = QRect::height(v82);
+              v28 = (UINT *)&v79;
+              if ( v78 >= v27 )
+                v28 = (UINT *)&v78;
+              v57 = nullptr;
+              v56 = *v28;
+              QRect::width(v81);
+              QRect::width(v82);
+              QRect::top(v81);
+              v29 = QRect::left(v81);
+              v30 = QRect::QRect((QRect *)v64, v29, v56, v57, v58);
+              v31 = sub_403080(v30, v56);
+              v10 = v82;
+              LOBYTE(v83) = 0;
+              *(_DWORD *)(v8 + 36) = v31;
+            }
+            v2 = v80;
+          }
+          v32 = (HWND)QWidget::winId(*(QWidget **)(v8 + 36));
+          SetParent(*(HWND *)(v8 + 8), v32);
+          v33 = (const struct QString *)sub_403250(v72, v8, "::refresh");
+          v9 = *(_DWORD *)(v2 + 12) == 0;
+          LOBYTE(v83) = 3;
+          if ( !v9 )
+          {
+            v56 = v34;
+            QString::QString((QString *)&v56, v33);
+            sub_4064B0(v56);
+          }
+          LOBYTE(v83) = 0;
+          QString::~QString((QString *)v72);
+          QWidget::show(*(QWidget **)(v8 + 36));
+        }
+        v56 = 128;
+        v81 = (QRect *)(v2 + 60);
+        v55 = QRect::height((QRect *)(v2 + 60));
+        v50 = QRect::width((QRect *)(v2 + 60));
+        v44 = QRect::top((QRect *)(v2 + 60));
+        v35 = QRect::left((QRect *)(v2 + 60));
+        SetWindowPos(*(HWND *)(v8 + 12), nullptr, v35, v44, v50, v55, v56);
+        HHDocPlayer::updateUIGeometry(*(HHDocPlayer **)(v8 + 4));
+        HHDocPlayer::showCanvas(*(HHDocPlayer **)(v8 + 4), (const struct QString *)v8, 1);
+        v76 = QString::fromAscii_helper("CopyWgt", 7);
+        v36 = *(HHDocPlayer **)(v8 + 4);
+        LOBYTE(v83) = 4;
+        HHDocPlayer::showCanvas(v36, (const struct QString *)&v76, 0);
+        LOBYTE(v83) = 0;
+        QString::~QString((QString *)&v76);
+        if ( *(_BYTE *)(v2 + 40) )
+        {
+          v56 = (UINT)QRect::QRect((QRect *)v63, 0, 0, 0, 0);
+          v56 = QRect::height(v10);
+          v56 = QRect::width(v10);
+          v37 = QRect::width(v10);
+          v38 = QRect::QRect((QRect *)v62, v37 / 2, v57, v58, v59);
+          HHDocPlayer::setCanvasGmy(*(HHDocPlayer **)(v8 + 4), v38, v57);
+        }
+        else
+        {
+          v78 = QRect::height(v10);
+          v79 = QRect::height(v81);
+          v77 = QRect::width(v81) / 2;
+          v56 = (UINT)QRect::QRect((QRect *)v61, 0, 0, 0, 0);
+          v39 = QRect::width(v81);
+          v56 = (v39 + QRect::width(v82)) / 2;
+          v40 = QRect::left(v81);
+          v41 = QRect::QRect((QRect *)v60, v77 + v40, v57, v58, v59);
+          HHDocPlayer::setCanvasGmy(*(HHDocPlayer **)(v8 + 4), v41, v57);
+          v2 = v80;
+        }
+        v75 = QString::fromAscii_helper("ID_ITEM_COMBINE", 15);
+        LOBYTE(v83) = 5;
+        sub_401660(&v75, -1);
+        LOBYTE(v83) = 0;
+        QString::~QString((QString *)&v75);
+        QVariant::QVariant((QVariant *)v66, byte_4139A0);
+        LOBYTE(v83) = 6;
+        QObject::setProperty(QCoreApplication::self, "LightBoardPos", (const struct QVariant *)v66);
+        QVariant::~QVariant((QVariant *)v66);
+        v7 = v71;
+      }
+      v83 = -1;
+      if ( v7 && !_InterlockedExchangeAdd(v7 + 1, 0xFFFFFFFF) )
+      {
+        (**(void (__thiscall ***)(volatile signed __int32 *))v7)(v7);
+        if ( !_InterlockedExchangeAdd(v7 + 2, 0xFFFFFFFF) )
+          (*(void (__thiscall **)(volatile signed __int32 *))(*v7 + 4))(v7);
+      }
+      v3 = (QListData *)(v2 + 20);
+      v4 = ++v74;
+      result = QListData::size((QListData *)(v2 + 20));
+    }
+    while ( v4 < result );
+  }
+  return result;
+}
+
+
+====================================================================================================
+// sub_40B190 @ 0x40B190
+int __thiscall sub_40B190(int this, int a2)
+{
+  QListData *v2; // edi
+  int v3; // ebx
+  int result; // eax
+  int v5; // eax
+  volatile signed __int32 *v6; // esi
+  const struct QString *v7; // eax
+  const struct QString *v8; // edi
+  QRect *v9; // ebx
+  int v10; // eax
+  QRect *v11; // edi
+  int v12; // eax
+  const struct QString *v13; // ebx
+  HHDocPlayer *v14; // ecx
+  int v15; // [esp-18h] [ebp-70h]
+  int v16; // [esp-14h] [ebp-6Ch]
+  int v17; // [esp-10h] [ebp-68h]
+  int v18; // [esp-10h] [ebp-68h]
+  int v19; // [esp-8h] [ebp-60h]
+  const struct QRect *v20; // [esp-8h] [ebp-60h]
+  UINT v21; // [esp-4h] [ebp-5Ch]
+  _BYTE v22[16]; // [esp+10h] [ebp-48h] BYREF
+  const struct QString *v23; // [esp+20h] [ebp-38h]
+  volatile signed __int32 *v24; // [esp+24h] [ebp-34h]
+  QListData *v25; // [esp+2Ch] [ebp-2Ch]
+  int v26; // [esp+30h] [ebp-28h]
+  int v27; // [esp+34h] [ebp-24h] BYREF
+  int PrimaryScreenSlideIndex; // [esp+38h] [ebp-20h] BYREF
+  int v29; // [esp+3Ch] [ebp-1Ch] BYREF
+  int v30; // [esp+40h] [ebp-18h] BYREF
+  int v31; // [esp+44h] [ebp-14h]
+  const struct QString *v32; // [esp+48h] [ebp-10h]
+  int v33; // [esp+54h] [ebp-4h]
+
+  v31 = this;
+  v2 = (QListData *)(this + 20);
+  v3 = 0;
+  v26 = 0;
+  v25 = (QListData *)(this + 20);
+  result = QListData::size((QListData *)(this + 20));
+  if ( result > 0 )
+  {
+    do
+    {
+      v5 = (int)*QListData::at(v2, v3);
+      v6 = *(volatile signed __int32 **)(v5 + 4);
+      v7 = *(const struct QString **)v5;
+      v32 = v7;
+      if ( v6 )
+        _InterlockedIncrement(v6 + 1);
+      v24 = v6;
+      v23 = v7;
+      v33 = 0;
+      if ( (unsigned __int8)operator==(v7, a2) )
+      {
+        if ( v6 )
+          _InterlockedIncrement(v6 + 1);
+        v8 = v32;
+        v9 = (QRect *)v31;
+        sub_40D5F0(v32, v6);
+        QString::operator=((char *)v8 + 16, "ID_ITEM_COPY");
+        QString::operator=((char *)v8 + 20, "ID_ITEM_COPY");
+        v9 = (QRect *)((char *)v9 + 44);
+        v17 = QRect::height(v9);
+        v16 = QRect::width(v9);
+        v15 = QRect::top(v9);
+        v10 = QRect::left(v9);
+        SetWindowPos(*((HWND *)v8 + 2), nullptr, v10, v15, v16, v17, 0x40u);
+        v11 = (QRect *)(v31 + 60);
+        v18 = QRect::height((QRect *)(v31 + 60));
+        QRect::width(v11);
+        QRect::top(v11);
+        v12 = QRect::left(v11);
+        SetWindowPos(*((HWND *)v32 + 3), nullptr, v12, v18, 64, v19, v21);
+        HHDocPlayer::updateUIGeometry(*((HHDocPlayer **)v32 + 1));
+        HHDocPlayer::showCanvas(*((HHDocPlayer **)v32 + 1), v32, 1);
+        v30 = QString::fromAscii_helper("CopyWgt", 7);
+        LOBYTE(v33) = 1;
+        HHDocPlayer::showCanvas(*((HHDocPlayer **)v32 + 1), (const struct QString *)&v30, 1);
+        LOBYTE(v33) = 0;
+        QString::~QString((QString *)&v30);
+        v20 = v9;
+        v13 = v32;
+        HHDocPlayer::setCanvasGmy(*((HHDocPlayer **)v32 + 1), v20, v11);
+        PrimaryScreenSlideIndex = HHDocPlayer::getPrimaryScreenSlideIndex(*((HHDocPlayer **)v13 + 1));
+        v29 = QString::fromAscii_helper("ID_ITEM_COPY", 12);
+        LOBYTE(v33) = 2;
+        sub_401660(&v29, PrimaryScreenSlideIndex);
+        LOBYTE(v33) = 0;
+        QString::~QString((QString *)&v29);
+        v27 = QString::fromAscii_helper("CopyWgt", 7);
+        v14 = *((HHDocPlayer **)v13 + 1);
+        LOBYTE(v33) = 3;
+        HHDocPlayer::switchSlide(v14, (const struct QString *)&v27, &PrimaryScreenSlideIndex);
+        LOBYTE(v33) = 0;
+        QString::~QString((QString *)&v27);
+        QVariant::QVariant((QVariant *)v22, byte_4139A0);
+        LOBYTE(v33) = 4;
+        QObject::setProperty(QCoreApplication::self, "LightBoardPos", (const struct QVariant *)v22);
+        QVariant::~QVariant((QVariant *)v22);
+        v3 = v26;
+        v2 = v25;
+      }
+      v33 = -1;
+      if ( v6 && !_InterlockedExchangeAdd(v6 + 1, 0xFFFFFFFF) )
+      {
+        (**(void (__thiscall ***)(volatile signed __int32 *))v6)(v6);
+        if ( !_InterlockedExchangeAdd(v6 + 2, 0xFFFFFFFF) )
+          (*(void (__thiscall **)(volatile signed __int32 *))(*v6 + 4))(v6);
+      }
+      v26 = ++v3;
+      result = QListData::size(v2);
+    }
+    while ( v3 < result );
+  }
+  return result;
+}
+
+
+====================================================================================================
+// sub_40B5B0 @ 0x40B5B0
+int __thiscall sub_40B5B0(int this, int a2)
+{
+  QListData *v2; // edi
+  int v3; // ebx
+  int result; // eax
+  int v5; // eax
+  volatile signed __int32 *v6; // esi
+  const struct QString *v7; // eax
+  const struct QString *v8; // edi
+  QRect *v9; // ebx
+  int v10; // eax
+  QRect *v11; // edi
+  int v12; // eax
+  const struct QString *v13; // ebx
+  HHDocPlayer *v14; // ecx
+  int PrimaryScreenSlideIndex; // eax
+  int v16; // eax
+  HHDocPlayer *v17; // ecx
+  int v18; // [esp-18h] [ebp-70h]
+  int v19; // [esp-14h] [ebp-6Ch]
+  int v20; // [esp-10h] [ebp-68h]
+  int v21; // [esp-10h] [ebp-68h]
+  int v22; // [esp-8h] [ebp-60h]
+  const struct QRect *v23; // [esp-8h] [ebp-60h]
+  UINT v24; // [esp-4h] [ebp-5Ch]
+  _BYTE v25[16]; // [esp+10h] [ebp-48h] BYREF
+  const struct QString *v26; // [esp+20h] [ebp-38h]
+  volatile signed __int32 *v27; // [esp+24h] [ebp-34h]
+  QListData *v28; // [esp+2Ch] [ebp-2Ch]
+  int v29; // [esp+30h] [ebp-28h] BYREF
+  int v30; // [esp+34h] [ebp-24h]
+  int v31; // [esp+38h] [ebp-20h] BYREF
+  int v32; // [esp+3Ch] [ebp-1Ch] BYREF
+  int v33; // [esp+40h] [ebp-18h] BYREF
+  int v34; // [esp+44h] [ebp-14h]
+  const struct QString *v35; // [esp+48h] [ebp-10h]
+  int v36; // [esp+54h] [ebp-4h]
+
+  v34 = this;
+  v2 = (QListData *)(this + 20);
+  v3 = 0;
+  v30 = 0;
+  v28 = (QListData *)(this + 20);
+  result = QListData::size((QListData *)(this + 20));
+  if ( result > 0 )
+  {
+    do
+    {
+      v5 = (int)*QListData::at(v2, v3);
+      v6 = *(volatile signed __int32 **)(v5 + 4);
+      v7 = *(const struct QString **)v5;
+      v35 = v7;
+      if ( v6 )
+        _InterlockedIncrement(v6 + 1);
+      v27 = v6;
+      v26 = v7;
+      v36 = 0;
+      if ( (unsigned __int8)operator==(v7, a2) )
+      {
+        if ( v6 )
+          _InterlockedIncrement(v6 + 1);
+        v8 = v35;
+        v9 = (QRect *)v34;
+        sub_40D5F0(v35, v6);
+        QString::operator=((char *)v8 + 16, "ID_ITEM_LNPAGE");
+        QString::operator=((char *)v8 + 20, "ID_ITEM_LNPAGE");
+        v9 = (QRect *)((char *)v9 + 44);
+        v20 = QRect::height(v9);
+        v19 = QRect::width(v9);
+        v18 = QRect::top(v9);
+        v10 = QRect::left(v9);
+        SetWindowPos(*((HWND *)v8 + 2), nullptr, v10, v18, v19, v20, 0x40u);
+        v11 = (QRect *)(v34 + 60);
+        v21 = QRect::height((QRect *)(v34 + 60));
+        QRect::width(v11);
+        QRect::top(v11);
+        v12 = QRect::left(v11);
+        SetWindowPos(*((HWND *)v35 + 3), nullptr, v12, v21, 64, v22, v24);
+        HHDocPlayer::updateUIGeometry(*((HHDocPlayer **)v35 + 1));
+        HHDocPlayer::showCanvas(*((HHDocPlayer **)v35 + 1), v35, 1);
+        v33 = QString::fromAscii_helper("CopyWgt", 7);
+        LOBYTE(v36) = 1;
+        HHDocPlayer::showCanvas(*((HHDocPlayer **)v35 + 1), (const struct QString *)&v33, 1);
+        LOBYTE(v36) = 0;
+        QString::~QString((QString *)&v33);
+        v23 = v9;
+        v13 = v35;
+        HHDocPlayer::setCanvasGmy(*((HHDocPlayer **)v35 + 1), v23, v11);
+        v32 = QString::fromAscii_helper("ID_ITEM_LNPAGE", 14);
+        v14 = *((HHDocPlayer **)v13 + 1);
+        LOBYTE(v36) = 2;
+        PrimaryScreenSlideIndex = HHDocPlayer::getPrimaryScreenSlideIndex(v14);
+        sub_401660(&v32, PrimaryScreenSlideIndex);
+        LOBYTE(v36) = 0;
+        QString::~QString((QString *)&v32);
+        v16 = HHDocPlayer::getPrimaryScreenSlideIndex(*((HHDocPlayer **)v13 + 1)) - 1;
+        if ( v16 < 0 )
+          v16 = 0;
+        v29 = v16;
+        v31 = QString::fromAscii_helper("CopyWgt", 7);
+        v17 = *((HHDocPlayer **)v13 + 1);
+        LOBYTE(v36) = 3;
+        HHDocPlayer::switchSlide(v17, (const struct QString *)&v31, &v29);
+        LOBYTE(v36) = 0;
+        QString::~QString((QString *)&v31);
+        QVariant::QVariant((QVariant *)v25, byte_4139A0);
+        LOBYTE(v36) = 4;
+        QObject::setProperty(QCoreApplication::self, "LightBoardPos", (const struct QVariant *)v25);
+        QVariant::~QVariant((QVariant *)v25);
+        v3 = v30;
+        v2 = v28;
+      }
+      v36 = -1;
+      if ( v6 && !_InterlockedExchangeAdd(v6 + 1, 0xFFFFFFFF) )
+      {
+        (**(void (__thiscall ***)(volatile signed __int32 *))v6)(v6);
+        if ( !_InterlockedExchangeAdd(v6 + 2, 0xFFFFFFFF) )
+          (*(void (__thiscall **)(volatile signed __int32 *))(*v6 + 4))(v6);
+      }
+      v30 = ++v3;
+      result = QListData::size(v2);
+    }
+    while ( v3 < result );
+  }
+  return result;
+}
+
+
+====================================================================================================
+Xrefs to _WinMain@16 / main candidates
+FUNC _get_narrow_winmain_command_line @ 0x4108B2
+  xref from 0x40FFE9 ?__scrt_common_main_seh@@YAHXZ
+// _get_narrow_winmain_command_line @ 0x4108B2
+// attributes: thunk
+char *__cdecl get_narrow_winmain_command_line()
+{
+  return _get_narrow_winmain_command_line();
+}
+
+FUNC _winmain@16 @ 0x410900
+  xref from 0x40FFF5 ?__scrt_common_main_seh@@YAHXZ
+// _WinMain@16 @ 0x410900
+int __stdcall WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine, int nShowCmd)
+{
+  const WCHAR *CommandLineW; // eax
+  LPWSTR *v5; // ebx
+  int v7; // eax
+  int v8; // ecx
+  char *v9; // ebp
+  int v10; // eax
+  const WCHAR *v11; // ebx
+  int v12; // esi
+  CHAR *v13; // edi
+  int v14; // eax
+  bool v15; // cc
+  int v16; // esi
+  int v17; // edi
+  int pNumArgs; // [esp+4h] [ebp-18h] BYREF
+  int v19; // [esp+8h] [ebp-14h]
+  int v20; // [esp+10h] [ebp-Ch]
+  char *v21; // [esp+14h] [ebp-8h]
+  LPWSTR *v22; // [esp+18h] [ebp-4h]
+
+  CommandLineW = GetCommandLineW();
+  v5 = CommandLineToArgvW(CommandLineW, &pNumArgs);
+  v22 = v5;
+  if ( !v5 )
+    return -1;
+  v7 = unknown_libname_2((unsigned __int64)(unsigned int)(pNumArgs + 1) >> 30 != 0 ? -1 : 4 * (pNumArgs + 1));
+  v8 = pNumArgs;
+  v19 = 0;
+  v9 = (char *)v7;
+  v21 = (char *)v7;
+  if ( pNumArgs > 0 )
+  {
+    v10 = (int)v5 - v7;
+    v20 = (char *)v5 - v9;
+    do
+    {
+      v11 = *(const WCHAR **)&v9[v10];
+      v12 = WideCharToMultiByte(0, 0, v11, -1, nullptr, 0, nullptr, nullptr);
+      v13 = (CHAR *)unknown_libname_2(v12);
+      WideCharToMultiByte(0, 0, v11, -1, v13, v12, nullptr, nullptr);
+      v9 += 4;
+      v14 = v19 + 1;
+      *((_DWORD *)v9 - 1) = v13;
+      v8 = pNumArgs;
+      v15 = v14 < pNumArgs;
+      v19 = v14;
+      v10 = v20;
+    }
+    while ( v15 );
+    v9 = v21;
+    v5 = v22;
+  }
+  *(_DWORD *)&v9[4 * v8] = 0;
+  LocalFree(v5);
+  v16 = 0;
+  v17 = sub_404C90(pNumArgs, v9);
+  while ( v16 < pNumArgs )
+  {
+    if ( !*(_DWORD *)&v9[4 * v16] )
+      break;
+    j_j_free(*(void **)&v9[4 * v16++]);
+  }
+  j_j_free(v9);
+  return v17;
+}
+
