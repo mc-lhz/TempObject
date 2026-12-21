@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>TempFileTransfer 真实浏览器交互修复</title>
+<style>
+  :root {
+    --bg: #0b1020; --card: #131a30; --line: #24304f;
+    --cyan: #22d3ee; --blue: #60a5fa; --purple: #a78bfa;
+    --green: #34d399; --amber: #fbbf24; --red: #f87171;
+    --txt: #e5e9f5; --dim: #8b95b5;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--txt);
+    font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+    width:1500px; padding:48px 56px 56px; }
+  /* ===== Hero ===== */
+  .hero { border:1px solid var(--line); border-radius:20px; padding:34px 40px;
+    background:linear-gradient(135deg,#16203e 0%,#0d1526 55%,#101a3a 100%);
+    position:relative; overflow:hidden; }
+  .hero::after { content:""; position:absolute; right:-90px; top:-90px; width:320px; height:320px;
+    background:radial-gradient(circle,rgba(167,139,250,.16),transparent 70%); }
+  .tag { display:inline-block; font-size:13px; letter-spacing:2px; color:var(--purple);
+    border:1px solid rgba(167,139,250,.4); padding:4px 14px; border-radius:999px; margin-bottom:14px; }
+  h1 { font-size:36px; line-height:1.25; background:linear-gradient(90deg,#fff,#c4b5fd,#22d3ee);
+    -webkit-background-clip:text; background-clip:text; color:transparent; font-weight:800; }
+  .sub { margin-top:10px; color:var(--dim); font-size:15px; }
+  .badges { margin-top:18px; display:flex; gap:12px; flex-wrap:wrap; }
+  .bd { font-size:13px; padding:6px 14px; border-radius:8px; border:1px solid var(--line); color:var(--txt); }
+  .bd b { color:var(--cyan); }
+  .bd.commit { font-family:ui-monospace,Consolas,monospace; color:var(--purple); }
+  .bd.green b { color:var(--green); } .bd.amber b { color:var(--amber); }
+  /* ===== Section 标题 ===== */
+  .sec { margin-top:36px; }
+  .sec-title { display:flex; align-items:center; gap:12px; font-size:20px; font-weight:700; }
+  .sec-title .num { width:30px; height:30px; border-radius:8px; display:flex; align-items:center;
+    justify-content:center; font-size:15px; font-weight:800; color:#0b1020; }
+  .n1 { background:var(--red); } .n2 { background:var(--amber); } .n3 { background:var(--cyan); }
+  .sec-title .bar { flex:1; height:1px; background:linear-gradient(90deg,var(--line),transparent); }
+  /* ===== 三个问题 ===== */
+  .pits { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:16px; }
+  .pit { border:1px solid var(--line); border-radius:16px; padding:20px 22px; background:var(--card); }
+  .pit .ic { font-size:26px; margin-bottom:10px; }
+  .pit .h { font-size:16px; font-weight:700; color:var(--red); margin-bottom:8px; }
+  .pit p { font-size:13.5px; color:var(--dim); line-height:1.65; }
+  .pit p b { color:var(--txt); }
+  .pit .scene { margin-top:10px; font-size:12.5px; color:var(--amber); border-top:1px dashed var(--line);
+    padding-top:10px; line-height:1.6; }
+  /* ===== 规模 ===== */
+  .scale { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:16px; }
+  .sc { border:1px solid var(--line); border-radius:16px; background:var(--card); padding:20px 24px; text-align:center; }
+  .sc .v { font-size:34px; font-weight:800; }
+  .sc .v.add { color:var(--green); } .sc .v.del { color:var(--red); } .sc .v.n { color:var(--cyan); }
+  .sc .l { font-size:13px; color:var(--dim); margin-top:6px; }
+  /* ===== 暂缺标注 ===== */
+  .warn { margin-top:16px; border:1px dashed rgba(251,191,36,.55); border-radius:16px;
+    background:rgba(251,191,36,.07); padding:20px 26px; }
+  .warn .t { font-size:15px; font-weight:700; color:var(--amber); margin-bottom:8px; }
+  .warn p { font-size:13.5px; color:var(--dim); line-height:1.7; }
+  .warn p b { color:var(--txt); }
+  /* ===== 底部推断 ===== */
+  .infer { margin-top:16px; display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .iv { border:1px solid var(--line); border-radius:16px; background:var(--card); padding:20px 24px; }
+  .iv .vh { font-size:15px; font-weight:700; color:var(--cyan); margin-bottom:10px; }
+  .iv p { font-size:13px; color:var(--dim); line-height:1.7; }
+  .iv p b { color:var(--txt); }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<div class="hero">
+  <span class="tag">GITEE · 交互修复</span>
+  <h1>真实浏览器下交互问题集中修复</h1>
+  <div class="sub">mc_lhz / TempFileTransfer · 修复真实浏览器下无法点击空格子落子、提示按钮直接走棋、中文记谱错误</div>
+  <div class="badges">
+    <span class="bd commit">0aa9a3c</span>
+    <span class="bd">2 files</span>
+    <span class="bd green">+2277</span>
+    <span class="bd amber">−45</span>
+  </div>
+</div>
+
+<!-- ============ 1. 三个问题 ============ -->
+<div class="sec">
+  <div class="sec-title"><span class="num n1">1</span>本次提交修复的三个问题<span class="bar"></span></div>
+  <div class="pits">
+    <div class="pit">
+      <div class="ic">🖱️</div>
+      <div class="h">无法点击空格子落子</div>
+      <p>真实浏览器中，棋盘上的<b>空格子无法通过点击完成落子</b> —— 点击事件未按预期命中棋盘交叉/格子区域，导致对局无法正常进行。</p>
+      <div class="scene">修复意图：让点击事件正确绑定到空格子区域，与落子逻辑打通。</div>
+    </div>
+    <div class="pit">
+      <div class="ic">⚡</div>
+      <div class="h">提示按钮直接走棋</div>
+      <p>「提示」按钮点击后<b>直接替玩家走了一步</b>，而不是仅给出提示 —— 提示与落子两条路径发生了串扰。</p>
+      <div class="scene">修复意图：把「提示」与「落子」解耦，提示不改变棋盘状态。</div>
+    </div>
+    <div class="pit">
+      <div class="ic">📝</div>
+      <div class="h">中文记谱错误</div>
+      <p>对局记录（棋谱）中的<b>中文记谱符号输出错误</b> —— 记谱文本与落子实际位置不一致。</p>
+      <div class="scene">修复意图：记谱文本按真实落子坐标重新生成，符号/序号与棋谱规范对齐。</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 2. 变更规模 ============ -->
+<div class="sec">
+  <div class="sec-title"><span class="num n2">2</span>变更规模<span class="bar"></span></div>
+  <div class="scale">
+    <div class="sc"><div class="v n">2</div><div class="l">变更文件数</div></div>
+    <div class="sc"><div class="v add">+2277</div><div class="l">新增行数（主体重构）</div></div>
+    <div class="sc"><div class="v del">−45</div><div class="l">删除行数</div></div>
+  </div>
+</div>
+
+<!-- ============ 3. 暂缺标注 ============ -->
+<div class="sec">
+  <div class="sec-title"><span class="num n3">3</span>说明<span class="bar"></span></div>
+  <div class="warn">
+    <div class="t">⚠️ 代码 diff 暂缺（本图为变更概述）</div>
+    <p>Gitee 开放 API 的提交详情<b>未返回 patch 内容</b>（仅给出文件名、增删行数与提交信息），
+    因此本图只呈现<b>提交信息中明确声明的三个问题点</b>与<b>变更规模</b>，文件级修复细节未能展开 ——
+    以上「修复意图」为基于提交主题的<b>概述性解读</b>，非逐行代码分析。明细待 Gitee 网页降级档补齐后在后续记录中展开。</p>
+  </div>
+</div>
+
+<!-- ============ 4. 变更性质推断 ============ -->
+<div class="sec" style="margin-top:28px">
+  <div class="infer">
+    <div class="iv">
+      <div class="vh">为什么是大变更（+2277 行）</div>
+      <p>三个问题同属<b>「真实浏览器交互」</b>层面，且 +2277 行的规模远超单点补丁 —— 更接近一次
+      <b>前端交互层重构</b>：点击命中、提示路径、记谱输出三块逻辑被重新组织并补齐实现。
+      这类变更常见于从「逻辑可跑」走向「真人可玩」的收尾阶段。</p>
+    </div>
+    <div class="iv">
+      <div class="vh">下一步关注</div>
+      <p>① 拉取该提交的<b>网页版 diff</b>（Gitee commit 页面）补全逐文件分析；
+      ② 关注这三个修复点是否伴随<b>新增测试/回归用例</b>；
+      ③ 后续推送如仍无 patch，可在信息图中保持「变更概述 + 提交主题解读」的呈现方式。</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

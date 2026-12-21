@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#0a0e17;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#d9e0ea;padding:44px 46px}
+.top{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.badge{font-size:14px;font-weight:700;color:#38bdf8;letter-spacing:.5px}
+h1{font-size:27px;font-weight:800;color:#fff}
+.sub{font-size:14px;color:#8b98b0;margin:4px 0 26px}
+.sub b{color:#e8eaed}
+.sec{font-size:16px;font-weight:700;color:#38bdf8;margin:26px 0 12px;display:flex;align-items:center;gap:8px}
+.sec::before{content:'';width:4px;height:16px;background:#38bdf8;border-radius:2px;display:inline-block}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#0f1526;border:1px solid #1c2a44;border-radius:12px;padding:18px 20px}
+.card h3{font-size:15px;color:#93c5fd;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0}
+th{background:#17254a;color:#a5b4fc;font-weight:600;padding:8px 10px;text-align:left;border:1px solid #223354}
+td{padding:8px 10px;border:1px solid #1c2a44;vertical-align:top;color:#c7d0dc}
+code{color:#7dd3fc;font-family:Consolas,monospace;font-size:12px}
+.flow{display:flex;align-items:stretch;gap:10px;background:#0d1322;border:1px solid #1c2a44;border-radius:10px;padding:14px 16px;margin:8px 0}
+.fstep{flex:1;text-align:center;background:#0f1526;border:1px solid #223354;border-radius:8px;padding:10px 8px;font-size:12.5px;color:#c7d0dc}
+.fstep b{display:block;color:#93c5fd;font-size:13px;margin-bottom:4px}
+.arrow{color:#38bdf8;font-weight:700;align-self:center}
+.protocol{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pbox{background:#0d1322;border:1px solid #1c2a44;border-radius:8px;padding:10px 12px;font-size:12.5px}
+.pbox b{color:#93c5fd}
+.del{background:#2a1420;border:1px solid #4c1d31;border-radius:8px;padding:10px 14px;font-size:13px;color:#fda4af;margin:8px 0}
+.add{background:#12241d;border:1px solid #1d4a35;border-radius:8px;padding:10px 14px;font-size:13px;color:#86efac;margin:8px 0}
+.foot{margin-top:28px;font-size:12px;color:#55607a;border-top:1px solid #1c2a44;padding-top:12px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="top"><span class="badge">GitHub · RemoteVSCode</span></div>
+<h1>自研内嵌终端：解除对主程序 /term 前端依赖</h1>
+<div class="sub">提交 <b>6e7eb8f</b>「feat(terminal): 自研内嵌终端，解除对主程序 /term 前端依赖」· 2026-10-24T13:49:46Z · 6 个文件 <b style="color:#4ade80;">+219</b>/<b style="color:#f87171;">−55</b>（static/terminal.js +79/−31 为主）</div>
+
+<div class="sec">变更本质：从「复用主程序终端前端」到「自研直连 WS」</div>
+<div class="grid2">
+<div class="card">
+<h3>改造前（依赖 rcTerm）</h3>
+<div class="del">✂ 移除：<code>window.RC_TERM_CONFIG = {embedded:true, mode:'single', …}</code>（要求主程序先注入全局配置）</div>
+<div class="del">✂ 移除：<code>window.rcTerm.isReady() / setCwd / createSession / waitReady</code> 等对 <code>/term/static/term.js</code> 的依赖调用</div>
+<div class="del">✂ 移除：<code>ensureSession()</code> 加载 runtimes + 会话就绪流水（≈31 行删除）</div>
+</div>
+<div class="card">
+<h3>改造后（自研终端）</h3>
+<div class="add">＋ <code>buildTerminal()</code>：xterm.js Terminal + FitAddon（GitHub Dark 配色 <code>#0d1117/#c9d1d9/#58a6ff</code>）</div>
+<div class="add">＋ <code>connect()</code>：<code>wss/ws://host/terminal/api/ws?cmd=…&amp;cwd=…&amp;mode=single</code> 直连</div>
+<div class="add">＋ <code>teardown() / clearPing() / sendFrame() / sendResize()</code> 完整生命周期</div>
+</div>
+</div>
+
+<div class="sec">WebSocket 帧协议（terminal.js 内注释明示）</div>
+<div class="protocol">
+<div class="pbox"><b>客户端 → 服务端</b><br>· 文本帧 = 原始 IO（键入/输出直通）<br>· JSON 控制帧：<code>resize</code>（cols/rows）/ <code>ping</code>（15s 心跳）/ <code>close</code></div>
+<div class="pbox"><b>服务端 → 客户端</b><br>· 文本帧 = 原始 IO<br>· JSON：<code>hello / exit / error / pong</code></div>
+</div>
+<div class="flow">
+<div class="fstep"><b>1 构建</b>new Terminal + FitAddon<br>onData → ws.send；onResize → sendResize</div>
+<div class="arrow">→</div>
+<div class="fstep"><b>2 连接</b>mode=single<br>WS 断开即杀进程，每次连接新会话</div>
+<div class="arrow">→</div>
+<div class="fstep"><b>3 保活</b>PING_INTERVAL 15000 心跳<br>ws.onmessage 帧分派（文本/JSON）</div>
+<div class="arrow">→</div>
+<div class="fstep"><b>4 拆除</b>clearPing → ws.close → reset<br>closing 标记防重入</div>
+</div>
+
+<div class="note">附带：.gitignore 新增 __pycache__/ 与 *.pyc（+2）——Python 产物不入库；commit 语义 = 插件仓（浏览器内远程 VSCode）不再依赖主仓终端页面，可独立部署/调试终端功能，是「插件自治」方向的推进。</div>
+<div class="foot">信息图依据 diff_summary_20261025.json（RemoteVSCode 段）与 diffs/20261025_mc-lhz_RemoteVSCode.diff 生成 · 提交 6e7eb8f、6 文件 +219/−55 · 帧协议/心跳/配色均来自原始 diff 行，未编造</div>
+</body>
+</html>

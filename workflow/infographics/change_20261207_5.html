@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1500px; background: #f4f7f9; color: #0f172a; font-family: "Noto Sans SC","PingFang SC",sans-serif; padding: 46px 54px 48px; }
+  .kicker { font-size: 13px; letter-spacing: 3px; color: #0e7490; font-weight: 700; }
+  h1 { font-size: 39px; line-height: 1.27; margin: 12px 0 8px; font-weight: 800; }
+  h1 span { color: #0e7490; }
+  .sub { font-size: 15px; color: #64748b; line-height: 1.7; }
+  .top { display: flex; gap: 16px; margin: 26px 0 22px; }
+  .kpi { flex: 1; background: #fff; border: 1px solid #dbe3ea; border-bottom: 4px solid #0891b2; border-radius: 12px; padding: 16px 18px; }
+  .kpi b { display: block; font-size: 26px; color: #155e75; font-weight: 800; }
+  .kpi small { font-size: 12px; color: #64748b; }
+  .band { background: #fff; border: 1px solid #dbe3ea; border-radius: 14px; padding: 22px 24px; margin-bottom: 18px; }
+  .band h3 { font-size: 17px; color: #0f4c5c; margin-bottom: 12px; }
+  .cols { display: flex; gap: 18px; }
+  .card { flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px 20px; }
+  .card .h { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+  .card .h b { font-size: 14px; color: #0f172a; }
+  .card .h .s { font-size: 11.5px; color: #94a3b8; font-family: "JetBrains Mono",monospace; }
+  .card .stat { font-size: 12.5px; color: #0e7490; font-family: "JetBrains Mono",monospace; margin-bottom: 10px; }
+  .card li { list-style: none; font-size: 12.5px; line-height: 1.65; color: #475569; padding: 4px 0 4px 14px; position: relative; }
+  .card li::before { content: "▸"; position: absolute; left: 0; color: #0891b2; font-size: 10px; top: 7px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th { background: #ecfeff; color: #155e75; text-align: left; padding: 9px 10px; border: 1px solid #cffafe; font-weight: 600; }
+  td { padding: 8px 10px; border: 1px solid #e2e8f0; color: #475569; line-height: 1.55; vertical-align: top; }
+  td.p { font-family: "JetBrains Mono",monospace; font-size: 11.5px; color: #334155; }
+  .note { background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid #ea580c; border-radius: 10px; padding: 16px 18px; font-size: 13px; line-height: 1.75; color: #7c2d12; }
+  .note b { color: #9a3412; }
+  .arrowline { display: flex; align-items: center; gap: 12px; font-size: 12.5px; color: #64748b; margin: 12px 0 0; }
+  .pill { background: #ecfeff; border: 1px solid #a5f3fc; color: #155e75; border-radius: 999px; padding: 4px 12px; font-size: 11.5px; }
+</style>
+</head>
+<body>
+  <div class="kicker">Repo Change · 2026-12-07 · No.5</div>
+  <h1>两个分支推上去了，<br><span>主干</span>一个字没动</h1>
+  <p class="sub">mc-lhz/RemoteConnecter · 2026-12-01 08:39 / 08:54 UTC 两次分支推送 · 提交写作时间 2026-10-25 · main 仍停在 a4faf08（v1.7.3）</p>
+
+  <div class="top">
+    <div class="kpi"><b>2</b><small>个新分支出现在远端</small></div>
+    <div class="kpi"><b>2</b><small>个提交（10-25 写成，12-01 才推）</small></div>
+    <div class="kpi"><b>7</b><small>个文件 +247 / −7</small></div>
+    <div class="kpi"><b>0</b><small>次合并进 main</small></div>
+  </div>
+
+  <div class="band">
+    <h3>两个提交各自的活</h3>
+    <div class="cols">
+      <div class="card">
+        <div class="h"><b>更新页：一键检查更新 + 加速节点池</b><span class="s">360f9fe</span></div>
+        <div class="stat">6 文件 +243 / −4</div>
+        <ul>
+          <li><b>GET /update/api/check</b>：取最新 Release tag 与 VERSION 比对，返回 current / latest / updateAvailable / assetUrl；GitHub API 失败自动回退私有化 Workers 源</li>
+          <li>新增 <b>nodepool</b> 下载方式：节点测速 → 经加速节点拉 Release → 替换重启（公网直连被墙时的正路）</li>
+          <li><b>compareVersion</b> 纯函数：SemVer 近似比较，预发布 &lt; 正式（v1.8.0-beta.1 &lt; v1.8.0）</li>
+          <li>更新页出现「检查更新」卡片：发现新版本才亮出一键更新，二次确认</li>
+          <li>顺带补了 update_test.py 与 update_test_server.py 两个测试</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="h"><b>屏幕页：画质预设加「自动」档</b><span class="s">c74b430</span></div>
+        <div class="stat">1 文件 +4 / −3</div>
+        <ul>
+          <li>新增 <b>auto</b> 预设：fps10 / quality95 / scale1 作为上限，加 <b>auto=1</b> 自适应</li>
+          <li>网络好时等同高清档，拥塞时自动降档让带宽</li>
+          <li>buildStreamUrl 显式透传 auto（自动=1，其余预设 auto=0 固定参数）</li>
+          <li>已有 localStorage 预设偏好的用户，保持原选择不被覆盖</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <h3>被改动的文件（合并两提交）</h3>
+    <table>
+      <tr><th style="width:38%">文件</th><th style="width:22%">增删</th><th>做了什么</th></tr>
+      <tr><td class="p">functions/update/repoUpdate.py</td><td class="p">+40 / −</td><td>纯函数 compareVersion、downloadUpdater 支持 targetPath</td></tr>
+      <tr><td class="p">functions/update/static/update-api.js</td><td class="p">+68 / −</td><td>前端调用检查更新、按钮状态与二次确认</td></tr>
+      <tr><td class="p">functions/update/update_bp.py</td><td class="p">+57 / −</td><td>/update/api/check 路由与 nodepool 流程编排</td></tr>
+      <tr><td class="p">functions/update/templates/update.html</td><td class="p">+7 / −</td><td>「检查更新」卡片挂载点</td></tr>
+      <tr><td class="p">update_test.py · update_test_server.py</td><td class="p">+49 / +26 新增</td><td>12 个版本比较用例 + 本地模拟服务</td></tr>
+      <tr><td class="p">functions/screen/static/mjpeg-stream.js</td><td class="p">+4 / −3</td><td>auto 预设与 URL 参数透传</td></tr>
+    </table>
+  </div>
+
+  <div class="note">
+    <b>为什么单独记一条：</b>推送时间落在本期窗口，但 <b>main 的 head 仍是 11-29 的 a4faf08</b>，这两笔是 10-25 写好、直到 12-01 才推上远端的特性分支。所以它算「本周的仓库活动」，<b>不算本周的新版本</b>——正文里必须把这两件事分开写。<br>
+    下一步要么合并、要么废弃；分支长期悬空，下一次改同一块代码就会撞冲突。
+  </div>
+
+  <div class="arrowline"><span class="pill">10-25 09:38 / 09:48 提交</span> → <span class="pill">12-01 08:39 / 08:54 推送</span> → <span class="pill">main 未变（v1.7.3）</span></div>
+</body>
+</html>

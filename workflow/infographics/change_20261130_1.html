@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#08131a;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#e6f1f5;padding:40px 44px}
+.badge{display:inline-block;font-size:13px;font-weight:700;color:#03181c;background:#22d3ee;padding:4px 12px;border-radius:4px}
+h1{font-size:26px;font-weight:800;color:#fff;margin:10px 0 5px;line-height:1.4}
+.sub{font-size:13.5px;color:#7f95a3;margin-bottom:18px;line-height:1.85}
+.sub b{color:#cbd9e2}
+.oneline{background:#0d1e26;border-left:4px solid #22d3ee;border-radius:8px;padding:13px 16px;font-size:14px;color:#c9e6ee;margin-bottom:18px;line-height:1.78}
+.oneline b{color:#67e8f9}
+.sec{font-size:16px;font-weight:700;color:#22d3ee;margin:20px 0 10px;padding-left:10px;border-left:4px solid #22d3ee}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#0d1e26;border:1px solid #213540;border-radius:12px;padding:14px 16px}
+.card h3{font-size:14.5px;color:#67e8f9;margin-bottom:8px}
+.card p,.card li{font-size:12.4px;line-height:1.78;color:#bcd0da}
+.card li{margin-left:16px;margin-bottom:3px}
+.card .tagline{font-size:11.5px;color:#7f95a3;margin-top:8px;line-height:1.7}
+table{width:100%;border-collapse:collapse;font-size:12.4px}
+th{background:#112631;color:#67e8f9;padding:7px 9px;text-align:left;border:1px solid #2a4150;font-weight:700}
+td{padding:7px 9px;border:1px solid #2a4150;vertical-align:top;color:#bcd0da;line-height:1.7}
+.mono{font-family:'JetBrains Mono',Consolas,monospace;font-size:11.6px;color:#a5e9f7}
+.g{color:#7ee2b8;font-weight:700}
+.r{color:#fb7185;font-weight:700}
+.y{color:#fcd34d;font-weight:700}
+.tl{font-size:12.4px}
+.tl .row{display:grid;grid-template-columns:150px 1fr;border-top:1px solid #213540;padding:7px 0}
+.tl .row:last-child{border-bottom:1px solid #213540}
+.tl .t{color:#67e8f9;font-family:'JetBrains Mono',Consolas,monospace;font-size:11.6px}
+.tl .e{color:#bcd0da;line-height:1.7;padding-left:10px;border-left:2px solid #2a4150}
+.tl .e b{color:#e6f1f5}
+.note{background:#1a1206;border-left:4px solid #fcd34d;border-radius:8px;padding:11px 15px;font-size:12.6px;color:#f5e0b0;line-height:1.78;margin-top:12px}
+.note b{color:#fcd34d}
+.foot{margin-top:20px;font-size:11.4px;color:#6d8492;border-top:1px solid #2a4150;padding-top:10px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="badge">GitHub · mc-lhz/RemoteConnecter · v1.7.3</div>
+<h1>从「新窗口」到「内嵌页签」：一次功能转正，顺手把入口与文案解耦</h1>
+<div class="sub">提交 <b>a1ca978</b>（3 文件 +87/−27，系统面板/文件管理转正并内嵌独立 tab）+ <b>a4faf08</b>（版本号 v1.7.3-beta.2 → v1.7.3）→ 同日发布 <b>Release v1.7.3</b>（发布说明仅一句「下周再补充」）</div>
+<div class="oneline">这不是 UI 美化。它把两个长期挂 <b>(beta)</b> 的旁路窗口收进主界面，同时做了一件更关键的事：<b>不再用界面文案当逻辑键</b>。功能是否可用、点哪个入口、返回哪里，从「文字匹配」变成「数据属性驱动」。</div>
+
+<div class="sec">一、改造前后：入口从「另开一窗」变成「页内一跳」</div>
+<div class="two">
+  <div class="card">
+    <h3>改造前 · 三个 control-btn 靠文字识别</h3>
+    <li>点击时取 <span class="mono">this.querySelector('span').textContent</span>，按字符串比较：<span class="r">"实时屏幕"</span> / <span class="r">"系统面板 (beta)"</span> / <span class="r">"文件管理(beta)"</span></li>
+    <li>后两者走 <span class="mono">window.open('/monitor','_blank')</span>、<span class="mono">window.open('/files','_blank')</span> —— 另开浏览器窗口</li>
+    <li>换设备、切后台、手机端都会掉出主界面上下文；返回主界面也无处可回</li>
+    <li>入口文字带 beta 徽记，等于对外声明「这只是试验品」</li>
+    <div class="tagline">代价：文案一改，分支就静默失效——没有编译期检查，也没有测试会红。</div>
+  </div>
+  <div class="card">
+    <h3>改造后 · data-action + 内嵌 tab</h3>
+    <li>三个入口改为挂 <span class="mono">data-action="screen" / "monitor" / "filemanager"</span>，文案去 beta</li>
+    <li>monitor / filemanager 变成两个 <span class="mono">.tab-content</span>，内含 <span class="mono">.embedded-frame</span> 的 iframe</li>
+    <li>iframe 只写 <span class="mono">data-src</span>，<b>首次进入该 tab 才赋值给 src</b>（懒加载）</li>
+    <li>卡片标题带「返回」「打开全屏」：返回回远程页，全屏另开 <span class="mono">/monitor</span>、<span class="mono">/files</span></li>
+    <li>兼容旧文案缓存：<span class="mono">action === 'monitor' || '系统面板' || '系统面板 (beta)'</span> 三路兜底</li>
+  </div>
+</div>
+
+<div class="sec">二、三个新函数撑起全部交互</div>
+<table>
+<tr><th style="width:190px">函数</th><th style="width:330px">签名与职责</th><th>为什么这样写</th></tr>
+<tr><td class="mono">loadTabFrame(tabId)</td><td>在 <span class="mono">#tabId iframe[data-src]</span> 上，仅当 src 为空时把 data-src 写入 src</td><td>面板与文件管理各自是完整子应用，进主界面就加载等于白付两次解析与网络开销；延迟到首次进入，既省启动时间，也避免后台 iframe 抢资源。</td></tr>
+<tr><td class="mono">activateTab(targetTabId, navButton)</td><td>切 tab 的唯一入口；navButton 为空时<b>只切内容、不动底部导航</b></td><td>内嵌页点「返回」时，若把 remote 按钮设为激活，底部导航会跳走；传空即保持远程高亮——这正是「返回」不被写成「切页」的关键。</td></tr>
+<tr><td class="mono">data-back / data-fullscreen</td><td>遍历 <span class="mono">[data-back]</span> 与 <span class="mono">[data-fullscreen]</span> 批量绑定</td><td>把「从哪来回哪去」和「要全屏看哪个地址」写成属性，新增页面只加一行 HTML，不用再改 JS 分支。</td></tr>
+</table>
+
+<div class="sec">三、这次改动顺手拆掉的四个隐性负担</div>
+<div class="two">
+  <div class="card">
+    <h3>① 文案即逻辑键</h3>
+    <p>原实现用 <span class="mono">textContent</span> 判定动作。任何人把「文件管理(beta)」改成「文件管理（Beta）」或加空格，功能就静默失效且无报错。改 data-action 后，<b>展示层与行为层分离</b>，文案可自由改。</p>
+  </div>
+  <div class="card">
+    <h3>② 返回后底部导航高亮失真</h3>
+    <p>切页逻辑原本无脑 <span class="mono">remove active</span> 再 <span class="mono">add active</span>；内嵌页返回时会把高亮落到错误项。新增的 <b>navButton 可空</b>语义，让「返回」与「切换」成为两件事。</p>
+  </div>
+  <div class="card">
+    <h3>③ iframe 全量预载</h3>
+    <p>两个子应用若都在页面加载时请求，主界面首屏要等三个页面就绪。data-src + 首次进入赋值，把「打开就要快」落到了具体实现。</p>
+  </div>
+  <div class="card">
+    <h3>④ 缺全屏与返回的兜底路径</h3>
+    <p>嵌入 70vh 的卡里，窄屏或需要并排查看时体验受限。data-fullscreen 保留「另开全屏」这条旧路径，<b>不是回退，是并行</b>——转正不等于砍掉逃生门。</p>
+  </div>
+</div>
+
+<div class="sec">四、样式与版本：10 行 CSS 换一个能用的容器</div>
+<table>
+<tr><th style="width:250px">文件</th><th style="width:150px">增删</th><th>内容</th></tr>
+<tr><td class="mono">functions/main/static/index.js</td><td class="g">+72 / −21</td><td>抽出 loadTabFrame / activateTab；切页改调 activateTab；control-btn 改 data-action 判定；新增 data-back、data-fullscreen 两类绑定</td></tr>
+<tr><td class="mono">functions/main/static/main.css</td><td class="g">+10 / −0</td><td><span class="mono">.embedded-frame</span>：width 100%、height 70vh、min-height 520px、无边框、圆角 20px、阴影 <span class="mono">0 10px 30px rgba(0,0,0,.3)</span>、白底、overflow hidden</td></tr>
+<tr><td class="mono">functions/main/templates/index.html</td><td class="g">+32 / −0</td><td>三个入口补 data-action、去 beta；新增 <span class="mono">#monitor</span> 与 <span class="mono">#filemanager</span> 两个 tab-content 卡片（含返回与全屏按钮、data-src 的 iframe）</td></tr>
+<tr><td class="mono">utils.py</td><td class="g">+1 / −1</td><td>VERSION <span class="mono">'v1.7.3-beta.2' → 'v1.7.3'</span></td></tr>
+</table>
+<div class="tl" style="margin-top:14px">
+  <div class="row"><div class="t">11-21 03:54Z</div><div class="e"><b>309358f</b> fix(update)：远程更新下载忽略证书校验，兼容 Steam++ 等本机 TLS 中间人</div></div>
+  <div class="row"><div class="t">11-21 04:05Z</div><div class="e"><b>6f46ef0</b> chore：版本号 → v1.7.3-beta.2（上周跟踪的终端接管分支成果已进入主线）</div></div>
+  <div class="row"><div class="t">11-29 14:52Z</div><div class="e"><b>a1ca978</b> feat(main)：系统面板/文件管理转正并内嵌独立 tab（3 文件 +87/−27）</div></div>
+  <div class="row"><div class="t">11-29 15:29Z</div><div class="e"><b>a4faf08</b> chore：版本号 → v1.7.3，摘掉 beta</div></div>
+  <div class="row"><div class="t">11-29 15:31Z</div><div class="e">Release <b>v1.7.3</b> 发布，说明栏只有一行「<b>下周再补充</b>」</div></div>
+</div>
+
+<div class="note"><b>遗留两点</b>（如实记录，不作乐观推定）：① v1.7.3 的 Release 说明空着，等于把「这个版本到底修了什么」交给下一个自己——本次改动的价值目前只存在于 commit 里，不在发布页里；② 转正后 monitor/files 的「窄屏可用性」尚未验证（70vh + min 520px 在小屏横向会挤，需实机确认）。</div>
+
+<div class="foot">数据来源：commit a1ca978 / a4faf08 的 patch 全文、releases.atom（v1.7.3 · 2026-11-29T15:31:48Z）。文件与增删行按 patch 头部统计，未做二次推断。</div>
+</body>
+</html>

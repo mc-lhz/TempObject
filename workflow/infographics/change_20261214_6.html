@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1500px; background: #0a1620; color: #d9e8f0; font-family: "Noto Sans CJK SC","Noto Sans SC",sans-serif; padding: 44px 52px 46px; }
+  .kicker { font-size: 13px; letter-spacing: 3px; color: #22d3ee; }
+  h1 { font-size: 40px; line-height: 1.24; margin: 10px 0 8px; font-weight: 800; }
+  h1 span { color: #22d3ee; }
+  .sub { font-size: 15px; color: #90a8b8; line-height: 1.75; }
+  .kpis { display: flex; gap: 14px; margin: 24px 0 22px; }
+  .kpi { flex: 1; background: #0f2230; border: 1px solid #1b3a4d; border-left: 3px solid #22d3ee; border-radius: 10px; padding: 14px 18px; }
+  .kpi b { display: block; font-size: 27px; color: #67e8f9; font-weight: 800; }
+  .kpi small { font-size: 12px; color: #8aa3b4; }
+  .band { background: #0d1e2b; border: 1px solid #1b3a4d; border-radius: 12px; padding: 20px 22px; margin-bottom: 18px; }
+  .band h2 { font-size: 17px; color: #22d3ee; margin-bottom: 4px; }
+  .band h2 em { font-style: normal; font-size: 12.5px; color: #7f9aab; font-weight: 400; margin-left: 10px; }
+  .pipe { display: flex; gap: 6px; margin-top: 14px; align-items: stretch; }
+  .ps { flex: 1; background: #09161f; border: 1px solid #1b3a4d; border-radius: 8px; padding: 11px 12px; }
+  .ps .i { font-family: monospace; font-size: 11px; color: #22d3ee; }
+  .ps b { display: block; font-size: 13px; color: #e3f4fb; margin: 3px 0 5px; }
+  .ps span { font-size: 11.8px; color: #9fb6c5; line-height: 1.55; }
+  .ps.hot { border-color: #155e75; background: #0b2733; }
+  .ps.hot b { color: #67e8f9; }
+  .cols { display: flex; gap: 18px; }
+  .col { flex: 1; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.8px; }
+  th { background: #102c3b; color: #67e8f9; font-weight: 600; padding: 8px 10px; text-align: left; border: 1px solid #1b3a4d; }
+  td { padding: 7px 10px; border: 1px solid #16303f; color: #c3d7e2; vertical-align: top; line-height: 1.55; }
+  td.m { font-family: monospace; color: #67e8f9; font-size: 12.2px; }
+  tr:nth-child(even) td { background: #0b1a25; }
+  .warn { background: #241b09; border: 1px solid #4a3413; border-left: 3px solid #f59e0b; border-radius: 10px; padding: 13px 15px; margin-top: 12px; }
+  .warn b { color: #fbbf24; font-size: 13px; }
+  .warn p { font-size: 12.5px; color: #e2d3b4; line-height: 1.68; margin-top: 5px; }
+  .mini { display: flex; gap: 16px; margin-top: 4px; }
+  .mc { flex: 1; background: #0b1a25; border: 1px solid #1b3a4d; border-radius: 10px; padding: 15px 17px; }
+  .mc .tag { display: inline-block; font-size: 11px; letter-spacing: 1px; color: #67e8f9; border: 1px solid #1b5a70; border-radius: 999px; padding: 2px 9px; margin-bottom: 8px; }
+  .mc h3 { font-size: 14.5px; color: #e3f4fb; margin-bottom: 6px; }
+  .mc p { font-size: 12.5px; color: #a8bfcc; line-height: 1.68; }
+  .mc p em { font-style: normal; color: #fbbf24; }
+  .note { font-size: 12px; color: #7f9aab; line-height: 1.7; margin-top: 14px; border-top: 1px dashed #1e4256; padding-top: 12px; }
+</style>
+</head>
+<body>
+  <div class="kicker">GITEE · mc_lhz/TempFileTransfer · e78f856</div>
+  <h1>3,722 行，<span>把一张黑白照片推成彩色</span></h1>
+  <div class="sub">提交信息只有两个字「3」，Signed-off-by LHZ · 12-13 09:16Z　·　新增单文件工具 <b>chroma-studio.html</b>：语义区域理解 + 扩散式色度细化 + 引导上采样 + 清晰度重建</div>
+
+  <div class="kpis">
+    <div class="kpi"><b>3,722</b><small>行（149,214 字节，无构建链）</small></div>
+    <div class="kpi"><b>129</b><small>个函数，全部塞在一个 HTML 里</small></div>
+    <div class="kpi"><b>7</b><small>步流水线，每步都有可见进度</small></div>
+    <div class="kpi"><b>1 + 1</b><small>外部依赖：onnxruntime-web + 一个 ONNX 模型</small></div>
+  </div>
+
+  <div class="band">
+    <h2>一、七步流水线：从亮度通道到彩色场<em>页面把每一步都显式列出来，不是黑箱</em></h2>
+    <div class="pipe">
+      <div class="ps"><div class="i">01</div><b>语义解析</b><span>按亮度聚类出天空 / 皮肤 / 头发 / 植被等语义簇</span></div>
+      <div class="ps"><div class="i">02</div><b>色板</b><span>场景预设 + 文字色调 + 参考图取色，融合成色度先验</span></div>
+      <div class="ps"><div class="i">03</div><b>先验</b><span>语义色块点击可改类别，强度 0 – 1.4 逐级回拉</span></div>
+      <div class="ps hot"><div class="i">04</div><b>扩散采样</b><span>从粗到细去噪，默认 14 步（4 – 40 可调）</span></div>
+      <div class="ps"><div class="i">05</div><b>上采样</b><span>引导上采样把低分辨率色度抬回原图</span></div>
+      <div class="ps"><div class="i">06</div><b>细节重建</b><span>边缘保护降噪 + 多尺度 unsharp，清晰度 0 – 1.5</span></div>
+      <div class="ps"><div class="i">07</div><b>合成</b><span>亮度通道 + 色度场合成，可导出 PNG</span></div>
+    </div>
+    <p class="note" style="margin-top:12px;border:0;padding:0">作者自己划了边界：<b>扩散这一步是「轻量工程化近似」，不含预训练权重，语义判断是启发式的</b>。所以它在纪实、低调或语义模糊的照片上会「猜错颜色」，界面里直接建议把语义先验强度降到 0.4，或干脆手动点语义色块改类别。这句话写在帮助文本里，比任何宣传语都诚实。</p>
+  </div>
+
+  <div class="band">
+    <h2>二、控制项与两种运行模式<em>可选 AI，也可纯手工</em></h2>
+    <div class="cols">
+      <div class="col">
+        <table>
+          <tr><th style="width:46%">参数</th><th>范围 / 说明</th></tr>
+          <tr><td>语义簇数量</td><td class="m">3 – 10</td></tr>
+          <tr><td>语义先验强度</td><td class="m">0 – 1.4（步进 0.02）</td></tr>
+          <tr><td>扩散采样步数</td><td class="m">4 – 40（默认 14）</td></tr>
+          <tr><td>清晰度</td><td class="m">0 – 1.5</td></tr>
+          <tr><td>参考图强度</td><td class="m">0 – 1，可切换「局部像素对齐」</td></tr>
+        </table>
+      </div>
+      <div class="col">
+        <table>
+          <tr><th style="width:40%">模式</th><th>行为</th></tr>
+          <tr><td>纯本地启发式</td><td>关掉模型也能跑：语义聚类 + 色板先验 + 自研扩散近似</td></tr>
+          <tr><td>ONNX 模型</td><td>可上传本地 model.onnx，或从 hf-mirror 拉 ddcolor-tiny</td></tr>
+          <tr><td>手动画笔</td><td>直接在画布涂抹色度，适合局部纠偏</td></tr>
+          <tr><td>参考图迁移</td><td>语义簇取平均色；勾选局部对齐则按像素匹配</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="warn">
+      <b>「纯本地」是有条件的</b>
+      <p>页面本身零依赖，但运行时仍会访问两个外网地址：<span class="m">unpkg.com</span> 上的 onnxruntime-web@1.20.0，以及 <span class="m">hf-mirror.com</span> 上的 ddcolor-tiny-onnx 模型。断网时只有启发式引擎可用，模型路径会失败——这类「单文件 + CDN」工具在离网教室环境里要提前把这几个文件落地。</p>
+    </div>
+  </div>
+
+  <div class="band">
+    <h2>三、同批的两个小项<em>一个存档，一个空仓</em></h2>
+    <div class="mini">
+      <div class="mc">
+        <div class="tag">NEW · mc-lhz/XMYZ</div>
+        <h3>社团课结束后的 Minecraft 世界</h3>
+        <p>12-09 17:54Z 建仓，两次提交（<em>c652813</em> 首次提交 → <em>3075c07</em>「2026.12.9社团课成果」），36 个文件 +667/−136。内容是标准 Java 版世界目录：<em>level.dat</em>、region / entities / poi 下的 .mca、四个 playerdata 与 advancements。没有代码，只有存档——但提交说明把「哪节课、哪天」写得清楚，等于给社团活动留了一份可回溯的记录。</p>
+      </div>
+      <div class="mc">
+        <div class="tag">NEW · mc-lhz/LocalExam</div>
+        <h3>只建了仓库，一行没推</h3>
+        <p>12-12 15:15Z 创建，默认分支 main，<em>0 次提交</em>。仓库首页仍是空态（Quick setup 引导），既无 README 也无描述，因此无法判断用途——按纪律不猜。它在本次统计里算「新增」，但严格说只是占了个名字：等下一次有首个提交，才会进入真正的内容分析。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="note">口径说明：Gitee API 的 commit 详情与 compare 都只返回 <b>1 个文件 +3,721 行</b>（chroma-studio.html），而仓库网页的 stat 条报 <b>2 个文件 +3,818</b>。这是 Gitee 网页与 API 的老口径差（上一期也出现过），本文与配图一律以 API 为准；差额部分疑似未在 API files 中展开，暂不臆测。文件正文经 contents API 取出后统计：3,722 行、149,214 字节、129 处函数定义（function 声明与箭头函数合计），外部 URL 仅三条：SVG 命名空间、unpkg 上的 onnxruntime-web、hf-mirror 上的模型。</div>
+</body>
+</html>

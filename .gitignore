@@ -1,0 +1,13 @@
+# 凭据与运行态，永不入库
+config.json
+token_cache.json
+*.state.*
+cookiejar.txt
+token.txt
+__pycache__/
+*.pyc
+*.png
+diffs/
+run_status.json
+snapshot.json
+publish_history.json

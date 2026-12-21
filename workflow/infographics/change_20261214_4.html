@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1500px; background: #0d1117; color: #e6edf3; font-family: "Noto Sans CJK SC","Noto Sans SC",sans-serif; padding: 44px 52px 46px; }
+  .kicker { font-size: 13px; letter-spacing: 3px; color: #f59e0b; }
+  h1 { font-size: 40px; line-height: 1.24; margin: 10px 0 8px; font-weight: 800; }
+  h1 span { color: #fbbf24; }
+  .sub { font-size: 15px; color: #94a3b8; line-height: 1.75; }
+  .kpis { display: flex; gap: 14px; margin: 24px 0 22px; }
+  .kpi { flex: 1; background: #161b22; border: 1px solid #2a3441; border-left: 3px solid #f59e0b; border-radius: 10px; padding: 14px 18px; }
+  .kpi b { display: block; font-size: 27px; color: #fcd34d; font-weight: 800; }
+  .kpi small { font-size: 12px; color: #8b98a6; }
+  .band { background: #12171f; border: 1px solid #2a3441; border-radius: 12px; padding: 20px 22px; margin-bottom: 18px; }
+  .band h2 { font-size: 17px; color: #fbbf24; margin-bottom: 4px; }
+  .band h2 em { font-style: normal; font-size: 12.5px; color: #7d8a99; font-weight: 400; margin-left: 10px; }
+  .map { display: flex; align-items: stretch; margin-top: 14px; gap: 0; }
+  .side { flex: 1; }
+  .side h3 { font-size: 12.5px; letter-spacing: 1px; padding: 7px 12px; border-radius: 7px 7px 0 0; }
+  .side.old h3 { background: #2a1d0d; color: #d6a55c; border: 1px solid #4a3418; border-bottom: 0; }
+  .side.new h3 { background: #10251b; color: #6ee7b7; border: 1px solid #1f4a36; border-bottom: 0; }
+  .side .list { border: 1px solid #2a3441; border-radius: 0 0 7px 7px; padding: 4px 0; }
+  .side.old .list { border-color: #4a3418; }
+  .side.new .list { border-color: #1f4a36; }
+  .side .list div { display: flex; justify-content: space-between; gap: 10px; padding: 8px 12px; font-size: 12.5px; border-bottom: 1px dashed #232c38; }
+  .side .list div:last-child { border-bottom: 0; }
+  .side .list .f { font-family: monospace; color: #9fb0c3; font-size: 11.8px; }
+  .side .list .r { color: #8b98a6; font-size: 11.5px; text-align: right; }
+  .mid { width: 46px; display: flex; align-items: center; justify-content: center; color: #f59e0b; font-size: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 12px; }
+  .card { background: #0c1219; border: 1px solid #26303d; border-top: 2px solid #f59e0b; border-radius: 9px; padding: 13px 15px; }
+  .card .fn { font-family: monospace; font-size: 12.5px; color: #fcd34d; font-weight: 700; }
+  .card .rp { font-size: 11.5px; color: #7d8a99; margin: 3px 0 7px; }
+  .card p { font-size: 12.3px; color: #b6c2cf; line-height: 1.62; }
+  .card p em { font-style: normal; color: #93c5fd; }
+  .note { font-size: 12px; color: #7d8a99; line-height: 1.7; }
+  .danger { background: #2a1310; border: 1px solid #6b2c1f; border-left: 3px solid #ef4444; border-radius: 10px; padding: 14px 16px; }
+  .danger b { color: #fca5a5; font-size: 13.5px; }
+  .danger p { font-size: 12.6px; color: #e6c6c0; line-height: 1.7; margin-top: 6px; }
+  .danger code { font-family: monospace; font-size: 12px; color: #fecaca; background: #3a1a16; border-radius: 4px; padding: 1px 5px; }
+  .two { display: flex; gap: 18px; align-items: flex-start; }
+  .two > div { flex: 1; }
+  .docs { border: 1px solid #2a3441; border-radius: 9px; padding: 8px 12px; }
+  .docs div { display: flex; gap: 10px; font-size: 12.3px; padding: 6px 0; border-bottom: 1px dashed #232c38; color: #b6c2cf; }
+  .docs div:last-child { border-bottom: 0; }
+  .docs span { width: 30px; font-family: monospace; color: #f59e0b; flex: 0 0 30px; }
+</style>
+</head>
+<body>
+  <div class="kicker">REPO DEEP DIVE · mc-lhz/WpsHelper</div>
+  <h1>把白板笔，<span>从 VSTO 插件里拆出来</span></h1>
+  <div class="sub">建仓 12-13 05:37Z · 首次提交 <b>651b8d4</b>「Clean push: source code and documentation only」· 31 文件 +4,925/−0　·　分析对象：鸿合 HiteWPSHelper V8.3.3.20221130</div>
+
+  <div class="kpis">
+    <div class="kpi"><b>31</b><small>文件（无二进制、无安装包，全部源码与文档）</small></div>
+    <div class="kpi"><b>5</b><small>模块拼出独立白板笔 HiteWhiteBoard.exe</small></div>
+    <div class="kpi"><b>6 + 2</b><small>篇分析报告 / 两组 IDA·PowerShell 脚本</small></div>
+    <div class="kpi"><b>0</b><small>动态执行——全程静态只读，不装 WPS、不启动进程</small></div>
+  </div>
+
+  <div class="band">
+    <h2>一、拆解对象与目标<em>为什么要独立化</em></h2>
+    <p class="note">原软件是一支「屏幕白板笔」：在 WPS 演示放映时浮在上面画标注。它由一整套互相依赖的构件组成——Qt+.NET 混合的主程序、VSTO 插件、覆盖窗口 DLL、笔迹渲染 DLL、工具栏 DLL。作者要的是「运行即启动、自动附加、界面与功能与原软件一致」的独立程序，因此必须把每个构件的作用从符号表与字符串里反推出来，再用等效实现替掉。</p>
+    <div class="map">
+      <div class="side old">
+        <h3>原构件（静态分析确认）</h3>
+        <div class="list">
+          <div><span class="f">HiteAddIn.exe</span><span class="r">Qt5 UI · 透明覆盖窗 · eventFilter 抓输入</span></div>
+          <div><span class="f">HiteAddInPaiVsto.dll</span><span class="r">VSTO 插件 · 靠 SlideShowHWND 找放映窗</span></div>
+          <div><span class="f">HHDocPlayer.dll</span><span class="r">setToolBarParent · updateUIGeometry · SetParent</span></div>
+          <div><span class="f">Strokes.dll</span><span class="r">HHStrokesBrush · HHInkPoint · Quad 笔迹</span></div>
+          <div><span class="f">ControlCenter.dll</span><span class="r">24 个工具栏条目（笔色/荧光/激光/聚光/黑屏…）</span></div>
+        </div>
+      </div>
+      <div class="mid">→</div>
+      <div class="side new">
+        <h3>独立实现（.NET 4.0 / x86 / WinForms）</h3>
+        <div class="list">
+          <div><span class="f">WhiteboardForm.cs</span><span class="r">主窗口 · 233 行</span></div>
+          <div><span class="f">WpsMonitor.cs</span><span class="r">EnumWindows + SetWinEventHook 找放映窗 · 207 行</span></div>
+          <div><span class="f">OverlayManager.cs</span><span class="r">SetParent + DWM 缩略图 · 223 行</span></div>
+          <div><span class="f">StrokeEngine.cs</span><span class="r">GDI+ 笔迹渲染 · 350 行</span></div>
+          <div><span class="f">ToolbarManager.cs</span><span class="r">工具栏 · 261 行</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <h2>二、五个模块各自的替代关系<em>每一行都写明了「原实现用了什么 Win32 调用」</em></h2>
+    <div class="grid">
+      <div class="card"><div class="fn">WhiteboardApp.cs</div><div class="rp">替代 HiteAddIn.exe 的入口</div><p>把四个模块串起来，去掉 VSTO 与 WPS 安装依赖，编译成 <em>HiteWhiteBoard.exe</em> 后双击即用。</p></div>
+      <div class="card"><div class="fn">WhiteboardForm.cs</div><div class="rp">替代原 Qt 主 UI</div><p>用 WinForms + Win32 API 等效实现原 Qt 透明覆盖窗，保留输入捕获与画笔光标。</p></div>
+      <div class="card"><div class="fn">WpsMonitor.cs</div><div class="rp">替代 VSTO 的监听职责</div><p>不再依赖 get_SlideShowHWND，改用 <em>EnumWindows</em> 找 wpp.exe 放映窗并挂 <em>SetWinEventHook</em> 跟随窗口激活/关闭。</p></div>
+      <div class="card"><div class="fn">OverlayManager.cs</div><div class="rp">替代 HHDocPlayer.dll</div><p>用 <em>SetParent</em> + <em>SetWindowPos</em> 把画布挂到放映窗，再用 <em>DwmRegisterThumbnail</em> 做缩略图跟随，等价于原文的 setToolBarParent / updateUIGeometry。</p></div>
+      <div class="card"><div class="fn">StrokeEngine.cs</div><div class="rp">替代 Strokes.dll</div><p>重写笔迹数据模型（HHInkPoint 等价结构）与 GDI+ 抗锯齿渲染，含笔宽随速度变化的速度笔。</p></div>
+      <div class="card"><div class="fn">ToolbarManager.cs</div><div class="rp">替代 ControlCenter.dll</div><p>复刻 24 个工具条目：笔色、笔刷、平滑、荧光、几何、图章、激光、手势、纹理、粉笔、黑屏、计时、聚光、放大镜、翻页…</p></div>
+    </div>
+    <p class="note" style="margin-top:12px">另有一条 C++ 支线：<b>WpsMonitor/WpsMonitor.pro</b>（Qt5，185 行 .cpp + 51 行 .h）走 QLocalSocket 做同样的监视，作为不依赖 .NET 的备选实现；构建脚本用 csc.exe（.NET 4.0）而非 Visual Studio。</p>
+  </div>
+
+  <div class="band">
+    <h2>三、这次「Clean push」带上了什么</h2>
+    <div class="two">
+      <div>
+        <h3 style="font-size:13px;color:#93c5fd;margin-bottom:8px">六篇分析文档（01 → 06）</h3>
+        <div class="docs">
+          <div><span>01</span>IDA 重点分析清单：待定位函数与符号、置信度分级</div>
+          <div><span>02</span>阶段 1 动态复现检查清单（安装包状态、提取路径）</div>
+          <div><span>03</span>完整分析报告：版本、样本路径、静态只读结论</div>
+          <div><span>04</span>可行性评估（阶段 6）：独立化与自动附加修复</div>
+          <div><span>05</span>WPS 自动附加失效的根因与修复方案</div>
+          <div><span>06</span>独立程序架构设计（模块划分与调用关系）</div>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:13px;color:#93c5fd;margin-bottom:8px">脚本与实验记录</h3>
+        <div class="docs">
+          <div><span>PS</span>analyze_pe / pe_scan / enumerate_windows_enhanced：PE 头与窗口枚举</div>
+          <div><span>IDA</span>find_xrefs / find_xrefs_enhanced：关键字符串交叉引用</div>
+          <div><span>PS</span>extract_attempt / scan_embedded：NSIS 安装包提取尝试（失败留痕）</div>
+          <div><span>PS</span>remote_dynamic_analysis：在 192.168.142.129 的 WPS 教育版 VM 上跑动态分析</div>
+          <div><span>TXT</span>wps_extract_attempt / wps_embedded_pe_scan / wps_run_attempt：三次失败的原始输出</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="danger">
+    <b>必须先处理的一处泄露：SSH_CONNECTION_NOTES.md</b>
+    <p>这份笔记把实验虚拟机的 IP、SSH 端口、用户名与明文密码（<code>admin</code> / 明文口令（此处不复述））以及私钥路径一起写进了公开仓库。虽然是内网 VMnet8 的地址，但「明文密码 + 私钥路径」的组合不应该出现在任何公开仓库里。<b>建议立刻删掉该文件或改成占位符，并轮换该机密码</b>；同目录的 remote_dynamic_analysis.ps1 也引用了同一台机器。</p>
+  </div>
+  <div class="note" style="margin-top:14px">同一时期的提交信息写着「no binaries, no large files」，.gitignore 也明确排除了 zip/exe/dll/pdb/vsto/manifest 与 bin、obj——这是把一堆样本与安装包从仓库里剔除之后的干净版本。此项目与 StudentMain、LanClt 同属逆向练习：分析样本是流传的安装副本，不修改、不重打包原软件。</div>
+</body>
+</html>

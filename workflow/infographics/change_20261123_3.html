@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#0d0f14;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#e8eaf0;padding:40px 44px}
+.badge{display:inline-block;font-size:13px;font-weight:700;color:#12100a;background:#fbbf24;padding:4px 12px;border-radius:4px}
+h1{font-size:26px;font-weight:800;color:#fff;margin:10px 0 4px}
+.sub{font-size:13.5px;color:#8b93a3;margin-bottom:18px;line-height:1.85}
+.sub b{color:#d5dae4}
+.oneline{background:#161920;border-left:4px solid #fbbf24;border-radius:8px;padding:12px 16px;font-size:14px;color:#e8e0cc;margin-bottom:18px;line-height:1.8}
+.oneline b{color:#fbbf24}
+.sec{font-size:16px;font-weight:700;color:#fbbf24;margin:20px 0 10px;padding-left:10px;border-left:4px solid #fbbf24}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#161920;border:1px solid #2a2f3a;border-radius:12px;padding:14px 16px}
+.card h3{font-size:14.5px;margin-bottom:8px;color:#fbbf24}
+.card p,.card li{font-size:12.3px;line-height:1.78;color:#c8cedb}
+code,.mono{font-family:'JetBrains Mono',Consolas,monospace;background:#0e1117;color:#fcd34d;padding:1px 5px;border-radius:3px;font-size:11.5px}
+table{width:100%;border-collapse:collapse;font-size:12.3px}
+th{background:#1d2029;color:#fbbf24;padding:7px 9px;text-align:left;border:1px solid #32384a;font-weight:700}
+td{padding:7px 9px;border:1px solid #32384a;vertical-align:top;color:#c8cedb;line-height:1.68}
+.bar{height:34px;border-radius:6px;display:flex;overflow:hidden;border:1px solid #32384a;margin:6px 0 6px}
+.b1{background:linear-gradient(90deg,#fbbf24,#f59e0b);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#12100a}
+.b2{background:#3b4353;display:flex;align-items:center;justify-content:center;font-size:11.5px;color:#cbd2de}
+.lbl{display:flex;justify-content:space-between;font-size:11.6px;color:#8b93a3;margin-bottom:4px}
+.big{font-size:34px;font-weight:800;color:#fbbf24;font-family:'JetBrains Mono',Consolas,monospace;line-height:1.1}
+.big small{font-size:13px;color:#8b93a3;font-weight:400;font-family:inherit}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.step{background:#161920;border:1px solid #2a2f3a;border-radius:10px;padding:11px 13px}
+.step .n{font-size:12px;font-weight:800;color:#fbbf24;margin-bottom:4px}
+.step p{font-size:11.9px;color:#c8cedb;line-height:1.65}
+.foot{margin-top:20px;font-size:11.4px;color:#71798a;border-top:1px solid #32384a;padding-top:10px;line-height:1.8}
+.g{color:#86efac;font-weight:700}
+.tag{display:inline-block;background:#0e1117;border:1px solid #3f4657;color:#aeb8c8;border-radius:9px;padding:1px 8px;font-size:11px;margin:2px 2px 0 0;font-family:'JetBrains Mono',Consolas,monospace}
+</style>
+</head>
+<body>
+<div class="badge">Gitee · mc_lhz/TempFileTransfer · 数据入库 · 81f69e5</div>
+<h1>一个 txt 撑起本周 99.8% 的改动行 —— 但仓库不是代码库</h1>
+<div class="sub">提交 <b>81f69e5</b>「1」（签名 <b>LHZ</b>）· 2026-11-22 10:06 UTC · 新增 <b>Erdos问题1221题完整清单.txt</b> <b>+23372 行</b><br>
+同一个仓库里同时躺着 exe、xlsx、docx、zip、html —— 它是「临时文件交换站」，不是源码仓库</div>
+
+<div class="oneline">本周全部变化合计 <b>+23421 / −21</b> 行，其中 <b>23372 行</b>来自这一个文本文件（占比 <b>99.79%</b>）。把「代码量」当成活跃度指标会在这里彻底失真：<b>这是一次数据入库，不是一次功能开发</b>。</div>
+
+<h3 class="sec">① 改动行的构成：一边倒</h3>
+<div class="lbl"><span>本周增删行分布（+23421 / −21）</span><span>占全部新增行</span></div>
+<div class="bar">
+  <div class="b1" style="width:100%">Erdos问题1221题完整清单.txt　+23372　·　占 99.79%</div>
+</div>
+<div class="lbl" style="margin-top:2px"><span>■ 单一文本文件</span><span>其余 3 项合计 +49 行（占 0.21%，在图上不足半像素）</span></div>
+<div class="cols" style="margin-top:14px">
+  <div class="card">
+    <div class="big">23,372 <small>行 · 单文件新增</small></div>
+    <p style="margin-top:6px">文件名带明确口径：「1221 题完整清单」。按行数估算，单题约占 19 行，属于<b>结构化题库</b>形态（题干 + 选项/解答/标签分行存放），而不是一段程序。</p>
+  </div>
+  <div class="card">
+    <div class="big">20 <small>项 · 仓库根目录条目</small></div>
+    <div style="margin-top:8px;line-height:2.1">
+      <span class="tag">XmyzAiClient-latest.exe</span><span class="tag">RemoteConnecterWin7.exe</span><span class="tag">物理模拟仿真器.zip</span><span class="tag">SP.zip</span><span class="tag">6-10班.rar</span><span class="tag">综评导出_林昊哲_20261002.xlsx</span><span class="tag">国庆假期每日时间表_物化生.xlsx</span><span class="tag">志愿者协会报名表.docx</span><span class="tag">Erdos问题1221题完整清单.txt</span><span class="tag">desmos.html</span><span class="tag">geogebra.html</span><span class="tag">minesweeper.html</span><span class="tag">xiangqi.html</span><span class="tag">2048.html</span><span class="tag">闭形识别器.html</span><span class="tag">flv_gui/</span><span class="tag">…技术报告.md ×2</span>
+    </div>
+  </div>
+</div>
+
+<h3 class="sec">② 两个口径不一致：网页统计 vs API 明细</h3>
+<table>
+<tr><th style="width:220px">来源</th><th style="width:190px">统计结果</th><th>说明</th></tr>
+<tr><td><b>网页头部统计</b>（脚本最初落盘）</td><td class="mono">3 文件 · +23421 / −0</td><td>diff 正文里只展开 1 个文件：<code>物理模拟仿真器.zip</code>（二进制，<code>Binary files … differ</code>，无 patch）</td></tr>
+<tr><td><b>Gitee API 明细</b>（本次补充核对）</td><td class="mono">1 文件 · +23372 / −0</td><td>仅 <code>Erdos问题1221题完整清单.txt</code>，状态 <code>added</code>，<code>patch</code> 未返回（超长度被截断）</td></tr>
+<tr><td><b>结论</b></td><td colspan="2">两者相差 49 行、2 个文件。二进制与被截断的大 patch 是常见成因；<b>以 API 明细为准记账，网页统计仅作上限参考</b>，正文与配图中两个数字并列呈现，不合并。</td></tr>
+</table>
+
+<h3 class="sec">③ 这类仓库该怎么读</h3>
+<div class="flow">
+  <div class="step"><div class="n">看体积，不看行数</div><p>exe 与 zip 的「行数」没有意义。二进制文件的增删统计应折算成<b>仓库体积增量</b>，本周 23k 行里没有一行是需要 review 的代码。</p></div>
+  <div class="step"><div class="n">看用途，不看活跃</div><p>TempFileTransfer 承担「跨设备搬运」职能（安装包、导出表、仿真器、题库）。它高频变动不代表项目活跃，只代表文件在流动。</p></div>
+  <div class="step"><div class="n">看命名，不看提交信息</div><p>提交信息只有一个字符「1」。可读性完全依赖文件名——这恰好说明<b>在数据仓库里，文件名就是文档</b>。</p></div>
+  <div class="step"><div class="n">看隐私，不看便利</div><p>仓库内含「综评导出_林昊哲_20261002.xlsx」「志愿者协会报名表.docx」等含姓名与报送信息的文件；公开仓库承载个人数据文件需格外谨慎。</p></div>
+</div>
+
+<div class="cols" style="margin-top:14px">
+  <div class="card">
+    <h3>本周它在做什么</h3>
+    <p>把一份 1221 题的完整清单落到仓库，供其他设备取用。同类仓库在 11-08 也有一次提交（<code>4c1d87fb</code>），11-22 当天则有两次（<code>48753b28</code> 09:52、<code>81f69e5</code> 10:06），说明这是一次<b>连续搬运</b>，不是零散上传。</p>
+  </div>
+  <div class="card">
+    <h3>对后续的提示</h3>
+    <p>单文件 2.3 万行的文本，若要在别处检索或比对，建议按题号切分或转成结构化格式；留在 git 历史里会持续放大克隆体积。这属于仓库治理问题，不影响本周任何功能。</p>
+  </div>
+</div>
+
+<div class="foot">数据来源：提交 81f69e5 的网页 diff（3 文件 +23421/−0，仅展开二进制 zip）· Gitee API v5 <code>commits/81f69e5</code>（stats 23372、files 1 项、patch 未返回）· <code>contents?ref=master</code> 根目录 20 项清单 · 仓库最近三次提交时间。</div>
+</body>
+</html>

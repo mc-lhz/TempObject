@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#0c1219;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#e6edf3;padding:42px 46px}
+.badge{display:inline-block;font-size:13px;font-weight:700;color:#0c1219;background:#38bdf8;padding:4px 12px;border-radius:4px}
+h1{font-size:26px;font-weight:800;color:#fff;margin:10px 0 4px}
+.sub{font-size:13.5px;color:#8b9bb0;margin-bottom:22px;line-height:1.9}
+.sub b{color:#dbe7f2}
+.sec{font-size:16px;font-weight:700;color:#38bdf8;margin:22px 0 10px;display:flex;align-items:center;gap:8px}
+.sec::before{content:'';width:4px;height:16px;background:#38bdf8;border-radius:2px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#121a24;border:1px solid #263646;border-radius:12px;padding:16px 18px}
+.card h3{font-size:15px;color:#7dd3fc;margin-bottom:10px}
+.card p,.card li{font-size:12.8px;line-height:1.8;color:#c0d0de}
+code{font-family:'JetBrains Mono',Consolas,monospace;background:#1a2634;color:#93c5fd;padding:1px 5px;border-radius:3px;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{background:#16222e;color:#38bdf8;padding:6px 9px;text-align:left;border:1px solid #2c3e50}
+td{padding:6px 9px;border:1px solid #2c3e50;vertical-align:top;color:#c0d0de}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kbox{background:#121a24;border:1px solid #263646;border-radius:10px;padding:14px 16px;text-align:center}
+.kbox .v{font-size:23px;font-weight:800;color:#38bdf8;line-height:1.3}
+.kbox .l{font-size:11.5px;color:#7d8fa3;margin-top:2px}
+.stamp{border:2px dashed #f59e0b;border-radius:8px;padding:10px 16px;text-align:center;color:#fbbf24;font-size:14px;font-weight:800;letter-spacing:2px;background:#1b1710}
+.foot{margin-top:24px;font-size:11.5px;color:#5d6f82;border-top:1px solid #2c3e50;padding-top:10px;line-height:1.8}
+.hl{color:#fbbf24;font-weight:700}
+.g{color:#86efac}
+</style>
+</head>
+<body>
+<div class="badge">GitHub · 591iqAutomatic 归档 + AutoXMYZ 文档归一</div>
+<h1>单站技能包谢幕，三站聚合接班 —— 一次「归档前整理」</h1>
+<div class="sub">两个仓库同一目的、隔 34 分钟先后推送：<b>591iqAutomatic</b>（914d6bf · 11-08 14:59 UTC）→ <b>AutoXMYZ</b>（2c88d9f · 11-08 14:25 UTC）<br>
+合计 <b>15 个文件 +691/−807</b>：591iqAutomatic 3 文件 +10/−42 · AutoXMYZ 12 文件 +681/−765</div>
+
+<div class="sec">① 归档事件本身</div>
+<div class="cols">
+<div class="card">
+<h3>591iqAutomatic · 3 文件 +10/−42</h3>
+<p><b>914d6bf</b>「fix(docs): 归档日期更正为 2026-11-08（原写 2026-10-25）」</p>
+<p>· <code>README.md</code> 归档警示块日期由 <b>2026-10-25</b> 更正为 <b>2026-11-08</b>；另新增 8 行补上「<b class="hl">最后发布版本：v1.2</b>」。</p>
+<p>· <code>VERSION</code>：<code>v1.1 → v1.2</code>（归档前最后一次版本落位）。</p>
+<p>· 删除 <code>tools/TestCases/AiProxyTest.md</code>（<b>−40 行</b>）——连同其中「绑定 0.0.0.0 + 携带真实 AccessToken、局域网内任何人可用你的身份访问网关」这条风险提示一并移出仓库。</p>
+</div>
+<div class="card">
+<h3>AutoXMYZ · 12 文件 +681/−765</h3>
+<p><b>2c88d9f</b>「sync(XinYiWo): 跟进 591iq 远端最新（v1.2 归档前整理）」</p>
+<p>· <code>references/XinYiWo/VERSION</code> 同步为 <code>v1.2</code>，与源仓库对齐。</p>
+<p>· 删除实验脚本 <code>AiProxyTest.py</code>（<b>−71</b>）与同名 <code>.md</code>（<b>−40</b>）——实验性代码不进聚合包。</p>
+<p>· <code>SKILL.md</code> / <code>SUBSKILL.md</code> / <code>README.md</code> 去掉「（天蛙）」旧称，统一为「新壹我综评系统」。</p>
+</div>
+</div>
+<div style="margin-top:16px" class="stamp">591iqAutomatic · ARCHIVED 2026-11-08 · 仓库只读 · 后续开发迁移至 AutoXMYZ</div>
+
+<div class="sec">② 真正的结构手术：CHANGELOG + MEMORY 并入 AGENTS</div>
+<div class="kpi">
+<div class="kbox"><div class="v">−183</div><div class="l">CHANGELOG.md 行数（整文件删除）</div></div>
+<div class="kbox"><div class="v">−433</div><div class="l">MEMORY.md 行数（整文件删除）</div></div>
+<div class="kbox"><div class="v">+625 / −3</div><div class="l">AGENTS.md 承接全部内容</div></div>
+</div>
+<div class="card" style="margin-top:14px">
+<p><b>从「三文件并行」到「单一事实源」</b>：原结构是 <code>CHANGELOG.md</code> 记对外变更、<code>MEMORY.md</code> 记 AI 维护记忆、<code>AGENTS.md</code> 记结构与纪律——三份文件都要在每次改动后同步，天然容易漂移（历史记录里就出现过「VERSION 仍为 v1.1、发布前需 bump」这类版本漂移警告）。本次把两者整体并入 AGENTS，形成：</p>
+<table style="margin-top:10px">
+<tr><th style="width:34%;">AGENTS.md 新结构</th><th>内容来源</th></tr>
+<tr><td>## 变更历史（原 CHANGELOG.md，并入）</td><td>未发布（v1.1 之后，2026-10-25）→ v1.1 → v1.0 三段完整沿革，含「破坏性变更：删除遴选/投票域、删除人员枚举能力」</td></tr>
+<tr><td>## 开发记忆（原 MEMORY.md，并入）</td><td>历史坑与复盘、子系统边界、验证结论</td></tr>
+<tr><td>原有「架构 / 结构清单 / 安全纪律」段</td><td>保持不动，仅把 <code>XinYiWo/{…MEMORY.md, CHANGELOG.md…}</code> 改为 <code>AGENTS.md（含变更历史与开发记忆）</code></td></tr>
+</table>
+<p style="margin-top:10px">连带修改：根 <code>AGENTS.md</code> 的目录树同步、根 <code>SKILL.md</code> 的「子技能分区」说明改为「XinYiWo 另有 AGENTS（含变更历史与开发记忆）/VERSION」、坑位指引从「见 XinYiWo MEMORY.md」改为「见其「开发记忆」并入段」。</p>
+</div>
+
+<div class="sec">③ 归档前后对照</div>
+<div class="card">
+<table>
+<tr><th style="width:22%;">维度</th><th style="width:39%;">归档前（591iqAutomatic 单站）</th><th>归档后（AutoXMYZ 三站聚合）</th></tr>
+<tr><td>覆盖站点</td><td>仅 <code>www.591iq.cn</code>（新壹我）</td><td><code>xmyz.xmedu.cn</code>（CampusNet）+ <code>xmyzstudent.com</code>（学社）+ <code>www.591iq.cn</code>（新壹我）</td></tr>
+<tr><td>登录</td><td>各自登一套</td><td>同一组学号密码统一加载与登录</td></tr>
+<tr><td>文档结构</td><td>SUBSKILL + AGENTS + MEMORY + CHANGELOG + README + VERSION</td><td>SUBSKILL + AGENTS（含历史与记忆）+ README + VERSION</td></tr>
+<tr><td>实验代码</td><td>仓库内保留 AiProxyTest（.py + .md）</td><td><span class="g">已移除</span>，不进聚合包</td></tr>
+<tr><td>版本</td><td>v1.1 → <b>v1.2</b></td><td>XinYiWo 子树同步 <b>v1.2</b></td></tr>
+</table>
+</div>
+
+<div class="sec">④ 这次整理暴露的两条纪律</div>
+<div class="cols">
+<div class="card"><h3>版本必须先 bump 再归档</h3><p>归档前 <code>VERSION</code> 仍停在 v1.1，而契约里「VERSION 与最近 tag 一致」的检查只能给 WARN。先把版本落到 v1.2、再打归档标记，历史才自洽——否则归档版和发布版对不上号。</p></div>
+<div class="card"><h3>删除实验脚本要连风险提示一起走</h3><p>AiProxyTest 的说明文档里写着「0.0.0.0 + 真实 AccessToken = 局域网内任何人可用你的身份访问网关」。脚本删除时若只删代码、留下文档，等于把一条可被复用的作案说明留在公开仓库——本次两边（源码仓 + 聚合仓）都做了文档同步删除。</p></div>
+</div>
+
+<div class="foot">信息图数据 100% 取自 2026-11-09 落盘 diff（diffs/20261109_mc-lhz_591iqAutomatic.diff 与 diffs/20261109_mc-lhz_AutoXMYZ.diff），-183 / -433 / +625 / -3 / -71 / -40 等行数均为 diff 原文统计。</div>
+</body>
+</html>

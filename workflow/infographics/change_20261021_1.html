@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif; background:#0b1020; color:#e2e8f0; width:1500px; padding:44px 52px; }
+.top { display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+.badge { background:linear-gradient(135deg,#4f46e5,#818cf8); color:#fff; font-size:15px; font-weight:700; padding:6px 16px; border-radius:20px; }
+.top h1 { font-size:33px; color:#fff; font-weight:800; }
+.sub { color:#94a3b8; font-size:16px; margin:6px 0 22px; }
+.sub b { color:#818cf8; }
+.hero { background:linear-gradient(135deg,rgba(79,70,229,.18),rgba(129,140,248,.08)); border:1px solid rgba(129,140,248,.35); border-radius:16px; padding:22px 24px; margin-bottom:20px; }
+.hero h2 { color:#fff; font-size:22px; margin-bottom:10px; }
+.hero .d { color:#cbd5e1; font-size:14.5px; line-height:1.85; }
+.hero .d b { color:#a5b4fc; }
+.sec-title { font-size:21px; font-weight:800; color:#818cf8; margin:22px 0 12px; display:flex; align-items:center; gap:10px; }
+.sec-title .n { background:#4f46e5; color:#fff; width:30px; height:30px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+.panel { background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.09); border-radius:14px; padding:18px 20px; }
+.panel h3 { font-size:17px; margin-bottom:10px; color:#a5b4fc; }
+.panel .d { font-size:13.5px; color:#94a3b8; line-height:1.85; }
+.panel .d b { color:#cbd5e1; }
+.duo { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.trio { display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px; }
+table { width:100%; border-collapse:collapse; font-size:13.5px; margin-top:6px; }
+th { background:rgba(79,70,229,.28); color:#fff; padding:8px 10px; border:1px solid rgba(255,255,255,.14); text-align:left; }
+td { padding:7px 10px; border:1px solid rgba(255,255,255,.1); color:#cbd5e1; }
+td b { color:#fff; }
+.mono { font-family:"JetBrains Mono",Consolas,monospace; font-size:12.5px; }
+.old { color:#f87171; text-decoration:line-through; opacity:.85; }
+.new { color:#34d399; }
+.cards { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+.card { background:rgba(79,70,229,.10); border:1px solid rgba(129,140,248,.3); border-radius:12px; padding:14px 16px; }
+.card .t { font-size:14px; font-weight:800; color:#fff; margin-bottom:6px; }
+.card .s { font-size:12.5px; color:#94a3b8; line-height:1.6; }
+.arrow { display:inline-block; margin:0 6px; color:#64748b; font-size:14px; }
+.foot { margin-top:20px; padding-top:14px; border-top:1px solid rgba(255,255,255,.08); color:#64748b; font-size:13.5px; }
+</style>
+</head>
+<body>
+<div class="top"><span class="badge">StudyDbSkill</span><h1>BestGrade 分数工具集落地 + 标识符统一重构</h1></div>
+<div class="sub">提交 <b>683e921</b>「refactor: BestGrade 标识符统一为小驼峰（68 个 / 275 处）」· 2026-10-20 · 26 文件 <b>+1776/−236</b> · 同日 683e921 为唯一实质新提交（其余 31 项变化为历史仓库/已发布重复，已人工排除）</div>
+
+<div class="hero">
+  <h2>🧩 新增 BestGrade：学校分数系统只读工具集</h2>
+  <div class="d">配合智能错题整理工作流高效获取考试信息：<b>登录 → 绑定学生 → 考试列表 → 答题卡/原卷下载 → 成绩单截图</b>，网关 <b>hfs-be.yunxiao.com</b>（统一信封 <code style="background:rgba(79,70,229,.25);padding:1px 6px;border-radius:4px;">{"code":0,"msg":"...","data":...}</code>）。只读查询、不撞库不越权；本提交同时把存量代码的 <b>snake_case 标识符统一为小驼峰（camelCase）</b>——68 个标识符、275 处替换，覆盖代码、文档与测试。</div>
+</div>
+
+<div class="sec-title"><span class="n">1</span>能力范围（MVP，只读）</div>
+<div class="cards">
+  <div class="card"><div class="t">🔐 登录</div><div class="s">POST /v2/users/sessions，成功后保存 tokenSource="login" 与 loginInfo；支持 useToken 直用外部 token</div></div>
+  <div class="card"><div class="t">👤 学生绑定</div><div class="s">GET /v2/user-center/related-students；listStudents / selectStudent / switchStudent，兼容 {list:[...]}</div></div>
+  <div class="card"><div class="t">📋 考试列表</div><div class="s">GET /v3/exam/list（start/limit 分页）；resolveExam 按名称/序号定位；formatExam 格式化输出</div></div>
+  <div class="card"><div class="t">🖼 卷面图片</div><div class="s">GET /v3/exam/{id}/papers/{pid}/paper-picture；fetchImages 拉原卷+答题卡（kind both）到 outDir</div></div>
+</div>
+
+<div class="sec-title"><span class="n">2</span>重构核心：snake_case → camelCase（68 标识符 / 275 处）</div>
+<table>
+<tr><th style="width:24%;">旧（snake_case）</th><th style="width:4%;"></th><th style="width:24%;">新（camelCase）</th><th style="width:24%;">旧（snake_case）</th><th style="width:4%;"></th><th>新（camelCase）</th></tr>
+<tr><td class="mono old">is_auth_error</td><td>→</td><td class="mono new">isAuthError</td><td class="mono old">token_source</td><td>→</td><td class="mono new">tokenSource</td></tr>
+<tr><td class="mono old">get_json / post_json</td><td>→</td><td class="mono new">getJson / postJson</td><td class="mono old">base_url</td><td>→</td><td class="mono new">baseUrl</td></tr>
+<tr><td class="mono old">safe_name / mask_account</td><td>→</td><td class="mono new">safeName / maskAccount</td><td class="mono old">output_root</td><td>→</td><td class="mono new">outputRoot</td></tr>
+<tr><td class="mono old">exit_code</td><td>→</td><td class="mono new">exitCode</td><td class="mono old">class_name</td><td>→</td><td class="mono new">className</td></tr>
+<tr><td class="mono old">list_exams / list_students</td><td>→</td><td class="mono new">listExams / listStudents</td><td class="mono old">select_student / switch_student</td><td>→</td><td class="mono new">selectStudent / switchStudent</td></tr>
+<tr><td class="mono old">format_exam / format_paper</td><td>→</td><td class="mono new">formatExam / formatPaper</td><td class="mono old">format_student</td><td>→</td><td class="mono new">formatStudent</td></tr>
+<tr><td class="mono old">paper_pictures / answer_sheet</td><td>→</td><td class="mono new">paperPictures / answerSheet</td><td class="mono old">fetch_images</td><td>→</td><td class="mono new">fetchImages</td></tr>
+<tr><td class="mono old">resolve_paper</td><td>→</td><td class="mono new">resolvePaper</td><td class="mono old">_error_message</td><td>→</td><td class="mono new">_errorMessage</td></tr>
+<tr><td class="mono old">_print_json</td><td>→</td><td class="mono new">_printJson</td><td class="mono old">_write_json</td><td>→</td><td class="mono new">_writeJson</td></tr>
+<tr><td class="mono old">_ext_from_url</td><td>→</td><td class="mono new">_extFromUrl</td><td class="mono old">code_num</td><td>→</td><td class="mono new">codeNum</td></tr>
+<tr><td class="mono old">iter_files / test_compile</td><td>→</td><td class="mono new">iterFiles / testCompile</td><td class="mono old">login_name / login_info</td><td>→</td><td class="mono new">loginName / loginInfo</td></tr>
+<tr><td class="mono old">use_token</td><td>→</td><td class="mono new">useToken</td><td class="mono old">sniff_image / png_size</td><td>→</td><td class="mono new">sniffImage / pngSize</td></tr>
+</table>
+<div class="note" style="background:rgba(255,255,255,.04);border-left:4px solid #94a3b8;padding:12px 16px;border-radius:0 10px 10px 0;margin-top:12px;font-size:13.5px;color:#94a3b8;"><b>统一动机</b>：BestGrade 与既有工具集（IqClient 等）接口风格对齐，外部 API 字段本身即 camelCase（paperId / examId / studentName），代码层标识符与其同构，减少转换摩擦。</div>
+
+<div class="sec-title"><span class="n">3</span>架构分层（ScoreClient 门面 + Mixin）</div>
+<table>
+<tr><th style="width:20%;">模块</th><th style="width:16%;">角色</th><th>要点（重构后）</th></tr>
+<tr><td><b>ScoreClient.py</b></td><td>门面 + CLI</td><td>组合 Auth/Students/Exams/AnswerSheet/Http；build_parser 构建子命令（exams / images / scores）；cmd_images 拉卷面</td></tr>
+<tr><td><b>Access/Auth.py</b></td><td>认证</td><td>login（POST /v2/users/sessions）、useToken、isAuthError；保存 loginName/tokenSource/loginInfo</td></tr>
+<tr><td><b>Access/HttpTransport.py</b></td><td>传输层</td><td>getJson / postJson；统一信封校验（_unwrap 兼容 {code} 与 {meta.code} 两种）；download 图片；_errorMessage 构造错误</td></tr>
+<tr><td><b>StudentBase/Students.py</b></td><td>学生</td><td>listStudents / selectStudent / formatStudent（含班级 className 拼装）</td></tr>
+<tr><td><b>ExamCenter/Exams.py</b></td><td>考试</td><td>listExams / resolveExam / formatExam；resolvePaper 定位科目试卷</td></tr>
+<tr><td><b>ExamCenter/AnswerSheet.py</b></td><td>卷面</td><td>paperPictures / answerSheet / fetchImages（examId/paperId/outDir 参数）</td></tr>
+<tr><td><b>Common/Config.py</b></td><td>常量异常</td><td>BestGradeError（exitCode=3）/ UsageError（exitCode=2）；outputRoot / safeName / maskAccount</td></tr>
+</table>
+
+<div class="sec-title"><span class="n">4</span>测试体系：离线契约 + 只读联调</div>
+<div class="duo">
+  <div class="panel"><h3>🧪 TestContract.py（离线，+42/−42）</h3><div class="d">不需账号不联网：compileall 全量编译、模块导入、CLI 子命令存在、文档与实现同步、<b>禁用词检查</b>（防 snake_case 回潮）、凭据不被写入产物、useToken 路径正确。原 12 个 test_* 全部更名 test*（camelCase）。</div></div>
+  <div class="panel"><h3>🌐 TestLive.py（只读联调，+28/−28）</h3><div class="d">真实网关只读跑：登录成功且有 token → 绑定学生非空 → 逐个切换学生选第一个有考试数据的 → 拉考试列表（limit 5）→ fetchImages 下载原卷/答题卡 → sniffImage/pngSize 校验图片真实 PNG。全程只读不写任何数据。</div></div>
+</div>
+
+<div class="sec-title"><span class="n">5</span>新增文件与文档</div>
+<table>
+<tr><th style="width:34%;">文件</th><th style="width:12%;">增删</th><th>内容</th></tr>
+<tr><td><b>BestGrade/SKILL.md</b></td><td>+109/−0</td><td>技能声明（name/description/frontmatter）+ 能力范围 + 只读纪律 + 隐私提示</td></tr>
+<tr><td><b>BestGrade/reference/api.md</b></td><td>+160/−0</td><td>接口契约：网关/请求头 deviceType:3/hfs-token/统一信封/已实测读接口</td></tr>
+<tr><td><b>BestGrade/.gitignore</b></td><td>+14/−0</td><td>__pycache__/.env/下载产物（bestgrade-out/、BestGrade_*/、*.xlsx）</td></tr>
+<tr><td><b>tools/TestCases/TestContract.md / TestLive.md</b></td><td>+22 / +26</td><td>两类测试的使用说明与断言清单</td></tr>
+<tr><td><b>6 个 .py 模块 + 6 份 .md</b></td><td>重构</td><td>Auth/HttpTransport/Config/AnswerSheet/Exams/Students + ScoreClient：camelCase 全量替换</td></tr>
+</table>
+
+<div class="foot">信息图依据 20261021_mc-lhz_StudyDbSkill.diff 与 diff_summary_20261021.json 生成 · 标识符对照、接口路径、文件增删行均来自变更行原文 · 同日另有 31 项变化经人工核验为历史仓库/已发布重复，未纳入本图</div>
+</body>
+</html>

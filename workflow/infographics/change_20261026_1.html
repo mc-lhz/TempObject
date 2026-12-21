@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#160f1f;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#e6dcf2;padding:44px 46px}
+.badge{font-size:14px;font-weight:700;color:#a78bfa;letter-spacing:.5px}
+h1{font-size:27px;font-weight:800;color:#fff;margin:6px 0 4px}
+.sub{font-size:14px;color:#93a0b8;margin:2px 0 24px}
+.sub b{color:#e9ebf2}
+.sec{font-size:16px;font-weight:700;color:#a78bfa;margin:24px 0 12px;display:flex;align-items:center;gap:8px}
+.sec::before{content:'';width:4px;height:16px;background:#a78bfa;border-radius:2px;display:inline-block}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#1d1430;border:1px solid #342451;border-radius:12px;padding:16px 18px}
+.card h3{font-size:15px;color:#c4b5fd;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0}
+th{background:#2b1f4a;color:#c4b5fd;font-weight:600;padding:7px 10px;text-align:left;border:1px solid #3d2b66}
+td{padding:7px 10px;border:1px solid #342451;vertical-align:top;color:#d6cceb}
+code{color:#7dd3fc;font-family:Consolas,monospace;font-size:12px}
+.warn{background:#2d1f2e;border-left:4px solid #f59e0b;border-radius:8px;padding:12px 16px;font-size:13.5px;color:#fde68a;margin:10px 0}
+.ok{background:#10251d;border:1px solid #1e4a38;border-radius:8px;padding:12px 16px;font-size:13.5px;color:#86efac;margin:10px 0}
+.foot{margin-top:26px;font-size:12px;color:#5a6480;border-top:1px solid #342451;padding-top:12px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="badge">GitHub · 591iqAutomatic</div>
+<h1>同族漏检清单补齐 + 互动补全：点赞 / 收藏 / 消息读口</h1>
+<div class="sub">提交 <b>6b0e2f4</b>「docs: CHANGELOG/MEMORY 补同族漏检清单修复记录」· 2026-10-25 · 8 个文件 <b style="color:#4ade80;">+94</b>/<b style="color:#f87171;">−1</b>（RecordComment.py +25 / TaskAndMessage.py +17 / RecordQuery.py +11 为主）</div>
+
+<div class="sec">① 同族漏检清单补齐（+5 读口）</div>
+<div class="grid2">
+<div class="card">
+<h3>消息 / 动态流（TaskAndMessage）</h3>
+<table>
+<tr><th>方法</th><th>端点</th><th>分页键</th></tr>
+<tr><td><code>messages()</code></td><td><code>/msg/queryList</code></td><td>裸 <code>offset/limit</code>（与 tasks() 不同）</td></tr>
+<tr><td><code>dynamicMessages()</code></td><td><code>/msg/queryDynamicList</code></td><td><code>pageRowBounds</code>（信封不同）</td></tr>
+</table>
+<p style="font-size:12.5px;color:#b8aee0;margin-top:6px;">⚠️ <b>两套分页键不一致</b>：消息列表 <code>data.list.pdlist</code>；动态流 <code>data.pdlist</code>。行含 pcUrl 跳转。</p>
+<h3 style="margin-top:14px;">查重回填（RecordQuery）</h3>
+<p style="font-size:13px;"><code>checkRecordExist(recordType, gradeAliasId)</code> → <code>POST /record/checkRecordExist</code>，按「类型+年级」查本人是否已有该类记录，编辑页先查后填（rt=19 无记录时返回空）。</p>
+</div>
+<div class="card">
+<h3>个人主页互动读口（RecordComment）</h3>
+<table>
+<tr><th>方法</th><th>端点</th><th>说明</th></tr>
+<tr><td><code>receivedComments()</code></td><td><code>/sm/comment</code></td><td>某人「收到的评论」（个人主页）</td></tr>
+<tr><td><code>receivedFavours()</code></td><td><code>/sm/favour</code></td><td>某人「收到的赞」（同上）</td></tr>
+</table>
+<p style="font-size:12.5px;color:#b8aee0;margin-top:6px;">⚠️ 行内嵌评论者完整 <code>userInfo</code>（51 字段，含身份证/考号）→ 返回前 <code>_redactListEnvelope</code> 统一跑 <code>redactComment</code> <b>白名单收敛</b>；分页键 pageRowBounds。</p>
+</div>
+</div>
+
+<div class="sec">② 点赞功能漏检复盘（2026-10-25）</div>
+<div class="card">
+<p style="font-size:13.5px;line-height:1.9;"><b>根因链</b>：<code>/record/favour</code>（22 chunk）与 <code>/record/comment</code> 同处<b>记录卡片 chunk 家族</b>，但学生面闭包（20 seeds）对两者的命中率是 <b>0/22</b>——评论区能落地纯靠点名 + 定向 grep；建评论模块时也没做<b>兄弟清扫</b>，同 chunk 的 <code>favour</code>/<code>collect</code> 被挑剩。</p>
+<div class="ok"><b>已补三组开关</b>（实测幂等且零残留）：<code>/record/favour</code>（记录点赞/取消）· <code>/evaluateActivity/favour</code>（活动总结点赞/取消）· <code>/evaluateActivity/collect</code>（活动收藏/取消）＋ 记录点赞名单读取；CLI 增 <code>like</code> / <code>activity-like</code> / <code>activity-collect</code>（默认只预览、<code>--yes</code> 才写、回读回执）。</div>
+<div class="ok"><b>防复发</b>：<code>TestCases/ApiCoverageAudit.py</code>（端点覆盖审计：bundle 端点清单 vs skill 封装集，输出「同族缺口」报告，可复跑）＋ AGENTS 立下<b>「兄弟清扫」纪律</b>——把 2026-10-25「点赞漏检」这类盲区变成可复跑检查。</div>
+<div class="warn">⚠️ 扩种子重跑闭包（44 chunk）另浮出<b>活动报名家族</b>：<code>/evaluateActivity/join</code> … 同族缺口审计将继续收敛。</div>
+</div>
+
+<div class="foot">信息图依据 diff_summary_20261026.json（mc-lhz/591iqAutomatic 段）与 diffs/20261026_mc-lhz_591iqAutomatic.diff 生成 · 提交 6b0e2f4、8 文件 +94/−1 · 五读口/三组开关/复盘因果链均来自 CHANGELOG 与 MEMORY 原始 diff 行，未编造</div>
+</body>
+</html>

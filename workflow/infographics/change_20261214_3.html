@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1500px; background: #f7f5f0; color: #23303d; font-family: "Noto Sans CJK SC","Noto Sans SC",sans-serif; padding: 44px 52px 46px; }
+  .kicker { font-size: 13px; letter-spacing: 3px; color: #0f766e; }
+  h1 { font-size: 40px; line-height: 1.24; margin: 10px 0 8px; font-weight: 800; color: #10222e; }
+  h1 span { color: #0f766e; }
+  .sub { font-size: 15px; color: #5b6b7a; line-height: 1.75; }
+  .kpis { display: flex; gap: 14px; margin: 24px 0 24px; }
+  .kpi { flex: 1; background: #fffdf8; border: 1px solid #dfd8cb; border-top: 3px solid #0f766e; border-radius: 10px; padding: 14px 18px; }
+  .kpi b { display: block; font-size: 28px; color: #0f766e; font-weight: 800; }
+  .kpi small { font-size: 12px; color: #6b7a88; }
+  .spec { display: flex; gap: 0; background: #10222e; border-radius: 10px; overflow: hidden; margin-bottom: 20px; }
+  .spec div { flex: 1; padding: 12px 16px; border-right: 1px solid #24404f; }
+  .spec div:last-child { border-right: 0; }
+  .spec small { display: block; font-size: 11px; color: #7fa3ad; letter-spacing: 1px; }
+  .spec b { font-family: monospace; font-size: 14px; color: #99f6e4; font-weight: 600; }
+  .cols { display: flex; gap: 20px; }
+  .col { flex: 1; }
+  h2 { font-size: 17px; color: #0f766e; margin-bottom: 4px; }
+  h2 em { font-style: normal; font-size: 12.5px; color: #8a97a4; font-weight: 400; margin-left: 8px; }
+  .block { background: #fffdf8; border: 1px solid #dfd8cb; border-left: 3px solid #b91c1c; border-radius: 10px; padding: 13px 16px; margin-top: 10px; }
+  .block .h { display: flex; justify-content: space-between; align-items: baseline; }
+  .block .h b { font-size: 14px; color: #10222e; }
+  .block .h code { font-family: monospace; font-size: 12px; color: #b91c1c; background: #fbeeee; border: 1px solid #f0cfcf; border-radius: 4px; padding: 2px 6px; }
+  .block p { font-size: 12.7px; color: #4d5c69; line-height: 1.66; margin-top: 6px; }
+  .block p em { font-style: normal; color: #b45309; font-weight: 600; }
+  .tbl { width: 100%; border-collapse: collapse; font-size: 12.8px; margin-top: 10px; background: #fffdf8; }
+  .tbl th { background: #10222e; color: #99f6e4; font-weight: 600; padding: 8px 10px; text-align: left; }
+  .tbl td { padding: 7px 10px; border-bottom: 1px solid #e6e0d5; color: #3f4d5a; vertical-align: top; }
+  .tbl td.m { font-family: monospace; color: #0f766e; }
+  .tbl tr:nth-child(even) td { background: #faf7f1; }
+  .flow { display: flex; align-items: center; gap: 8px; margin: 12px 0 4px; flex-wrap: wrap; }
+  .chip { font-family: monospace; font-size: 12.5px; background: #e7f4f1; color: #115e59; border: 1px solid #b9ded8; border-radius: 999px; padding: 5px 12px; }
+  .chip.hot { background: #10222e; color: #99f6e4; border-color: #10222e; }
+  .arrow { color: #0f766e; font-size: 15px; }
+  .pfl { background: #10222e; border-radius: 9px; padding: 10px 14px; margin: 10px 0 12px; }
+  .pfl div { display: flex; align-items: baseline; gap: 12px; padding: 5px 0; border-bottom: 1px dashed #24404f; }
+  .pfl div:last-child { border-bottom: 0; }
+  .pfl .pt { width: 150px; font-family: monospace; font-size: 12.5px; color: #99f6e4; font-weight: 700; }
+  .pfl .pd { font-family: monospace; font-size: 11.8px; color: #a9c3cb; }
+  .pfl .out .pt { color: #fbbf24; }
+  .pfl .out .pd { color: #fcd34d; }
+  .ok { display: flex; gap: 12px; margin-top: 18px; }
+  .ok div { flex: 1; background: #eaf6f2; border: 1px solid #b9ded8; border-radius: 10px; padding: 12px 15px; }
+  .ok b { display: block; font-size: 19px; color: #0f766e; font-family: monospace; }
+  .ok small { font-size: 11.5px; color: #5f7d79; }
+  .quote { margin-top: 16px; background: #fffdf8; border: 1px solid #dfd8cb; border-left: 3px solid #0f766e; border-radius: 8px; padding: 12px 16px; font-size: 12.7px; color: #43525f; line-height: 1.7; }
+  .quote b { color: #0f766e; }
+  .note { font-size: 12px; color: #7d8894; line-height: 1.7; margin-top: 16px; border-top: 1px dashed #cfc7b8; padding-top: 12px; }
+</style>
+</head>
+<body>
+  <div class="kicker">REPO DEEP DIVE · mc-lhz/LanClt</div>
+  <h1>2018 年的被动模块，<span>今天重新弹出了原版面板</span></h1>
+  <div class="sub">建仓 12-12 15:16Z · 一次提交 <b>2e77e56</b>（12-13 05:27Z）· 37 文件 +2,596 行　·　目标：LanStar 2000 VC / LanStar 8 学生端「被动模块」LanClt.exe</div>
+
+  <div class="kpis">
+    <div class="kpi"><b>20 / 20</b><small>依赖 DLL 全部闭合（13 个曾被换成空壳、2 个缺失，均已重建）</small></div>
+    <div class="kpi"><b>3</b><small>互相掩盖的致命阻塞，必须依次击破</small></div>
+    <div class="kpi"><b>632 B</b><small>持续上报给模拟教师端的数据包</small></div>
+    <div class="kpi"><b>13~14</b><small>线程稳定运行，进程 25 MB</small></div>
+  </div>
+
+  <div class="spec">
+    <div><small>FORMAT</small><b>PE32 (x86) / MFC42</b></div>
+    <div><small>IMAGEBASE</small><b>0x400000</b></div>
+    <div><small>ENTRYPOINT</small><b>0x12EB4</b></div>
+    <div><small>TIMESTAMP</small><b>0x5BA45395 · 2018-09-21</b></div>
+    <div><small>VERSION</small><b>LanStar Passive v7.0.0.1</b></div>
+  </div>
+
+  <div class="cols">
+    <div class="col">
+      <h2>一、三个「看起来像同一个问题」的问题<em>每关掉一层，下一层才露出来</em></h2>
+      <div class="block">
+        <div class="h"><b>① 坏映像</b><code>0xC000007B</code></div>
+        <p>手写定长 PE 生成器产出的 DLL 缺 <em>.reloc</em> 段又没置 RELOCS_STRIPPED，可选头里 MajorLinkerVersion 写成了 BYTE。判断陷阱：<em>64 位宿主 LoadLibrary 一律报 err=193</em>，那是位数不匹配的假象。最终弃用手写 PE，改用 MSVC x86 cl.exe 真编译。</p>
+      </div>
+      <div class="block">
+        <div class="h"><b>② 入口点缺失</b><code>0xC0000139</code></div>
+        <p>静态比对导入 / 导出表，精确找出 8 个缺失符号：SimCom 缺 <em>??1CSimSend</em> 等 3 个，SimCom3 的 5 个导出名全错。要点是析构必须写成 <em>QAE（非虚）</em> 而不是 UAE；tagParam* 的构造函数要放在类体外，否则被内联、不生成外部符号。</p>
+      </div>
+      <div class="block">
+        <div class="h"><b>③ 注册表弹窗卡死</b><code>RegOpen failed!</code></div>
+        <p>LanCap32 以 <em>0xF003F（KEY_ALL_ACCESS）</em> 打开 HKLM\SOFTWARE\GoldenSoft\LanStar Settings。两层原因：WOW64 把 32 位读请求重定向到 WOW6432Node，而配置只写在 64 位视图；令牌还会因启动路径降权——同一探针在 C:\temp 下返回 0 OK，在 F:\Reverse 下返回 5 Access Denied。这个弹窗是<em>模态</em>的，不关掉整条 OnUserInit 链就卡死。</p>
+      </div>
+    </div>
+    <div class="col">
+      <h2>二、还原出来的协议<em>从 asm 里反推，不是猜</em></h2>
+      <div class="pfl">
+        <div><span class="pt">UDP 5030</span><span class="pd">m_ListenInit · type=2 · group=0x05063CE0 · cb=0x40E520</span></div>
+        <div><span class="pt">UDP 5040</span><span class="pd">m_ListenLogin · type=1 · group=0</span></div>
+        <div><span class="pt">UDP 5300</span><span class="pd">m_ListenComm · CommIndex 派生</span></div>
+        <div class="out"><span class="pt">UDP → 5060</span><span class="pd">教师端 · Send 目标端口 0x13C4</span></div>
+      </div>
+      <table class="tbl">
+        <tr><th style="width:34%">项</th><th>值</th></tr>
+        <tr><td>心跳</td><td class="m">SetTimer nIDEvent=0x3E9 · 5000 ms</td></tr>
+        <tr><td>tagParamSend</td><td class="m">0x18 字节：size / localIP</td></tr>
+        <tr><td>tagParamListen</td><td class="m">0x2C 字节：size/type/group/localIP/port/hWnd/callback</td></tr>
+        <tr><td>回调签名</td><td class="m">void cb(void* lp, UINT ucb, DWORD hWnd)</td></tr>
+        <tr><td>最小包</td><td class="m">0x50 = 80 字节</td></tr>
+        <tr><td>上报包</td><td class="m">632 字节（+0x50=0x01，+0x54=0x02）</td></tr>
+      </table>
+      <div class="quote">附加坑：asm 显示全局 <b>struct in_addr in</b> 全程序只有一处写入，还是清零。于是 <b>CSimSend::Send</b> 拿到的 destIP 恒为 0，直接触发 <b>WSAEADDRNOTAVAIL(10049)</b>。只能在自建 SimCom 内做回落：HostIP 字符串走 inet_addr，退化到 TeacherIP 的 DWORD 时必须<b>字节翻转</b>，否则会拼出 1.0.0.127。</div>
+    </div>
+  </div>
+
+  <div class="ok">
+    <div><b>13~14 线程</b><small>存活 ≥60s，Responding=True</small></div>
+    <div><b>112 个模块</b><small>含全部自建 DLL</small></div>
+    <div><b>20 / 20</b><small>DLL 导入符号全部满足</small></div>
+    <div><b>5030 / 5040 / 5300</b><small>三个 UDP 端点全部监听</small></div>
+    <div><b>3 个面板弹出</b><small>语音教学 / 开始抢答 / LanStar 8</small></div>
+  </div>
+
+  <div class="note">仓库结构：src 下 SimCom、SimCom3、LspCtrl、ScreenX 四套 C++ 实现与 .def 导出表，bin 里是可加载的 DLL，analysis 与 python 目录放探针脚本（check_imports / diag_static / teacher_udp），docs 有 REVIVAL_REPORT 与最终界面截图。同一批提交里还带了 launch 脚本与注册表授权脚本，全部为本地回环实验服务——和 StudentMain 一样，仅作逆向练习，不接入学校正在运行的系统。</div>
+</body>
+</html>

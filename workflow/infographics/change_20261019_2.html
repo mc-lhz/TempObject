@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif; background:#0a0e1a; color:#e2e8f0; width:1500px; padding:44px 52px; }
+.top { display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+.badge { background:linear-gradient(135deg,#7c3aed,#a78bfa); color:#fff; font-size:15px; font-weight:700; padding:6px 16px; border-radius:20px; }
+.top h1 { font-size:34px; color:#fff; font-weight:800; }
+.sub { color:#94a3b8; font-size:16px; margin:6px 0 22px; }
+.sub b { color:#a78bfa; }
+.hero { background:linear-gradient(135deg,rgba(124,58,237,.15),rgba(167,139,250,.1)); border:1px solid rgba(167,139,250,.3); border-radius:16px; padding:22px 24px; margin-bottom:20px; }
+.hero h2 { color:#fff; font-size:22px; margin-bottom:10px; }
+.hero .d { color:#cbd5e1; font-size:14.5px; line-height:1.85; }
+.hero .d b { color:#a78bfa; }
+.sec-title { font-size:21px; font-weight:800; color:#a78bfa; margin:22px 0 12px; display:flex; align-items:center; gap:10px; }
+.sec-title .n { background:#7c3aed; color:#fff; width:30px; height:30px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+.duo { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.panel { background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.09); border-radius:14px; padding:18px 20px; }
+.panel h3 { font-size:17px; margin-bottom:10px; }
+.panel .d { font-size:13.5px; color:#94a3b8; line-height:1.85; }
+.panel .d b { color:#cbd5e1; }
+table { width:100%; border-collapse:collapse; font-size:13.5px; margin-top:6px; }
+th { background:rgba(124,58,237,.25); color:#fff; padding:8px 10px; border:1px solid rgba(255,255,255,.14); text-align:left; }
+td { padding:7px 10px; border:1px solid rgba(255,255,255,.1); color:#cbd5e1; }
+td b { color:#fff; }
+.cardgrid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.card { background:rgba(255,255,255,.045); border:1px solid rgba(167,139,250,.25); border-radius:12px; padding:14px 16px; }
+.card .k { display:inline-block; font-size:12px; font-weight:700; padding:2px 10px; border-radius:10px; margin-bottom:6px; }
+.k-duibi { background:rgba(34,211,238,.18); color:#22d3ee; }
+.k-jizhi { background:rgba(251,191,36,.18); color:#fbbf24; }
+.k-gainian { background:rgba(52,211,153,.18); color:#34d399; }
+.k-yicuo { background:rgba(248,113,113,.18); color:#f87171; }
+.card .t2 { font-size:14.5px; color:#e2e8f0; font-weight:700; margin-bottom:3px; }
+.card .ch { font-size:12.5px; color:#94a3b8; }
+.note { background:rgba(255,255,255,.04); border-left:4px solid #94a3b8; padding:14px 18px; border-radius:0 10px 10px 0; margin-top:20px; font-size:14px; color:#94a3b8; }
+.note b { color:#cbd5e1; }
+.foot { margin-top:20px; padding-top:14px; border-top:1px solid rgba(255,255,255,.08); color:#64748b; font-size:13.5px; }
+</style>
+</head>
+<body>
+<div class="top"><span class="badge">StudyDbDatabase</span><h1>10 月月考档案 + 10 张知识点卡入库</h1></div>
+<div class="sub">提交 <b>a83f7cc</b>「fix: 考试日期更正为 2026-10-12，ID 保留登记日不变」· 2026-10-18 · 11 文件 <b>+535/−0</b>（考试档案 ×1 + 知识点卡 ×10）</div>
+
+<div class="hero">
+  <h2>🧬 厦门一中 2026-2027 学年第一学期 10 月月考（生物）</h2>
+  <div class="d">考试档案 <b style="font-family:monospace;">BIO-20261016-01</b>：全卷 20 题（第 I 卷选择 1-15 共 40 分 + 第 II 卷非选 16-20 共 60 分），覆盖选必1 <b>内环境与稳态、神经调节、体液调节</b>三章。卷子照片 11 张（原图在 data/inbox/，已 gitignore）。档案明确写着：「真正的产出是背后的知识点，错题只是证据」——延续 10-15 的方法论校准（错题是证据，知识点是资产）。</div>
+</div>
+
+<div class="sec-title"><span class="n">1</span>考试档案：明确判错 4 题（红笔批注交叉验证）</div>
+<table>
+<tr><th style="width:14%;">题号</th><th style="width:52%;">考点</th><th>章节</th></tr>
+<tr><td><b>2</b></td><td>手掌磨水泡，内环境成分</td><td>内环境与稳态 · 细胞生活的环境</td></tr>
+<tr><td><b>3</b></td><td>神经系统组成</td><td>神经调节 · 神经调节的结构基础</td></tr>
+<tr><td><b>4</b></td><td>呼吸中枢分级调节</td><td>神经调节 · 神经系统的分级调节</td></tr>
+<tr><td><b>16(1)(2)</b></td><td>细胞吸水失水实验</td><td>内环境与稳态 · 内环境的稳态</td></tr>
+</table>
+<div class="note" style="margin-top:12px;"><b>未能判定对错的部分</b>：选择题 1、5、6-15 图里没有标准答案，红笔只在部分题标了正确答案，其余无法从照片交叉验证——「硬判就是编」；非选择题 17-20 红笔改动密集且为连笔手写，能定位题号与考点但无法可靠转录——已转成知识点卡片，不再逐题建错题。</div>
+
+<div class="sec-title"><span class="n">2</span>本卷产出的 10 张知识点卡（对照 4 / 机制 2 / 概念 2 / 易错 2）</div>
+<div class="cardgrid">
+  <div class="card"><span class="k k-duibi">对照</span><div class="t2">兴奋在神经纤维与在突触的传导方向</div><div class="ch">神经调节 · 神经调节的基本方式 · [易混, 高频, 传导方向]</div></div>
+  <div class="card"><span class="k k-duibi">对照</span><div class="t2">降压药的四类作用靶点</div><div class="ch">体液调节 · 激素调节的过程 · [易混, 高频, 药物]</div></div>
+  <div class="card"><span class="k k-jizhi">机制</span><div class="t2">肾素-血管紧张素-醛固酮系统（RAAS）</div><div class="ch">体液调节 · 激素调节的过程 · [高频, 血压, 链条]</div></div>
+  <div class="card"><span class="k k-jizhi">机制</span><div class="t2">下丘脑-垂体-肾上腺皮质轴（HPA 轴）</div><div class="ch">体液调节 · 激素调节的过程 · [分级调节, 应激]</div></div>
+  <div class="card"><span class="k k-duibi">对照</span><div class="t2">胰高血糖素的受体只在肝细胞上</div><div class="ch">体液调节 · 激素调节的过程 · [易混, 受体, 实验推断]</div></div>
+  <div class="card"><span class="k k-gainian">概念</span><div class="t2">血糖的三个来源</div><div class="ch">体液调节 · 激素调节的过程 · [高频, 采分点, 答题完整性]</div></div>
+  <div class="card"><span class="k k-yicuo">易错</span><div class="t2">自主神经系统属于周围神经系统</div><div class="ch">神经调节 · 神经调节的结构基础 · [易混, 选择题高频]</div></div>
+  <div class="card"><span class="k k-gainian">概念</span><div class="t2">内环境的成分与「能找到」的判据</div><div class="ch">内环境与稳态 · 细胞生活的环境 · [易混, 选择题高频, 物质判断]</div></div>
+  <div class="card"><span class="k k-yicuo">易错</span><div class="t2">二糖不能通过细胞膜</div><div class="ch">内环境与稳态 · 内环境的稳态 · [高频, 实验设计, 易错点]</div></div>
+  <div class="card"><span class="k k-duibi">对照</span><div class="t2">神经纤维与突触的结构对比</div><div class="ch">神经调节 · 神经调节的基本方式 · [易混, 结构, 高频]</div></div>
+</div>
+
+<div class="sec-title"><span class="n">3</span>纪律与口径</div>
+<div class="duo">
+  <div class="panel"><h3 style="color:#a78bfa;">📌 错题只作证据</h3><div class="d">明确判错的 4 道题仅作为「哪道题验证了这条」的证据挂在 point_ref 上；<b>无法可靠判定的题不硬编</b>——图里没有标准答案就如实写「未能判定」。</div></div>
+  <div class="panel"><h3 style="color:#a78bfa;">🔖 登记日与 ID 语义</h3><div class="d">提交信息注明「考试日期更正为 2026-10-12，ID 保留登记日不变」：档案 ID 与登记日期保留 <b>2026-10-16</b>（created/updated 均为 2026-10-16），网页档所见文件 date 字段亦为 2026-10-16——ID 语义（登记日）与考试实际日期分离，避免 ID 随考试日期漂移。</div></div>
+</div>
+
+<div class="foot">信息图依据 20261019_mc-lhz_StudyDbDatabase.diff 与 diff_summary_20261019.json 生成 · 判错题号、卡片标题/种类/章节、纪律均来自 diff 变更行原文</div>
+</body>
+</html>

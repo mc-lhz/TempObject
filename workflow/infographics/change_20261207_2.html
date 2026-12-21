@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1500px; background: #f6f7fb; color: #1f2937; font-family: "Noto Sans SC","PingFang SC",sans-serif; padding: 46px 54px 50px; }
+  .kicker { font-size: 13px; letter-spacing: 3px; color: #6366f1; font-weight: 700; }
+  h1 { font-size: 41px; line-height: 1.25; margin: 12px 0 8px; font-weight: 800; color: #111827; }
+  h1 span { color: #6366f1; }
+  .sub { font-size: 15px; color: #6b7280; line-height: 1.7; }
+  .kpis { display: flex; gap: 16px; margin: 28px 0 30px; }
+  .kpi { flex: 1; background: #fff; border: 1px solid #e5e7eb; border-top: 4px solid #6366f1; border-radius: 12px; padding: 18px 20px; box-shadow: 0 2px 8px rgba(17,24,39,.05); }
+  .kpi b { display: block; font-size: 30px; color: #4f46e5; font-weight: 800; letter-spacing: -.5px; }
+  .kpi small { font-size: 12px; color: #6b7280; }
+  .band { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 24px 26px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(17,24,39,.04); }
+  .band h3 { font-size: 18px; color: #4338ca; margin-bottom: 6px; }
+  .band .lead { font-size: 13px; color: #6b7280; margin-bottom: 18px; line-height: 1.6; }
+  .flow { display: flex; gap: 12px; align-items: stretch; }
+  .fbox { flex: 1; background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 10px; padding: 16px 16px; }
+  .fbox .t { font-size: 14px; font-weight: 700; color: #3730a3; margin-bottom: 8px; }
+  .fbox p { font-size: 12.5px; line-height: 1.65; color: #4b5563; }
+  .arrow { display: flex; align-items: center; color: #a5b4fc; font-size: 22px; font-weight: 700; }
+  .grid2 { display: flex; gap: 16px; }
+  .grid2 > div { flex: 1; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: #eef2ff; color: #3730a3; text-align: left; padding: 9px 11px; border: 1px solid #e0e7ff; font-weight: 600; }
+  td { padding: 9px 11px; border: 1px solid #e5e7eb; color: #374151; vertical-align: top; line-height: 1.55; }
+  td b { color: #111827; }
+  .mono { font-family: "JetBrains Mono",monospace; font-size: 12px; color: #4f46e5; }
+  .chips { display: flex; flex-wrap: wrap; gap: 9px; }
+  .chip { background: #f3f4f6; border: 1px solid #e5e7eb; border-radius: 999px; padding: 7px 14px; font-size: 12.5px; color: #374151; }
+  .chip.hi { background: #eef2ff; border-color: #c7d2fe; color: #4338ca; font-weight: 600; }
+  .quote { margin-top: 16px; background: #f8fafc; border-left: 4px solid #6366f1; padding: 14px 16px; font-size: 13px; line-height: 1.75; color: #374151; border-radius: 0 8px 8px 0; }
+  .quote i { font-style: normal; color: #6b7280; }
+  .split { display: flex; gap: 16px; }
+  .split > div { flex: 1; }
+  .cmp { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 18px 20px; }
+  .cmp .h { font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+  .cmp.api .h { color: #059669; }
+  .cmp.web .h { color: #b45309; }
+  .cmp p { font-size: 12.5px; line-height: 1.7; color: #4b5563; }
+  .warn { margin-top: 6px; background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #f59e0b; border-radius: 10px; padding: 16px 18px; font-size: 13px; line-height: 1.75; color: #78350f; }
+  .warn b { color: #92400e; }
+</style>
+</head>
+<body>
+  <div class="kicker">Repo Change · 2026-12-07 · No.2</div>
+  <h1>246,933 个字符，画一条 <span>隐函数</span><br>—— 一个 6,246 行的单文件绘图器</h1>
+  <p class="sub">gitee/mc_lhz/TempFileTransfer · 提交 8b8df4f（message 只有一个「1」）· 2026-12-06 09:18 UTC · 新增 Relation-Explorer.html</p>
+
+  <div class="kpis">
+    <div class="kpi"><b>6,246</b><small>行（API 口径新增行数）</small></div>
+    <div class="kpi"><b>246,933</b><small>字符 / 259,316 字节</small></div>
+    <div class="kpi"><b>241</b><small>个 function 声明</small></div>
+    <div class="kpi"><b>0</b><small>个外部依赖（唯一 URL 是 SVG 命名空间）</small></div>
+  </div>
+
+  <div class="band">
+    <h3>它不是「再扫一遍像素」，而是先证明哪里没有零点</h3>
+    <p class="lead">页面帮助里自己写了算法路线：先给每个单元格函数值的严格上下界，不含零整块剪枝，含零才递归细分，最后用 Marching Squares 把等值线连起来。</p>
+    <div class="flow">
+      <div class="fbox"><div class="t">① 区间算术</div><p>对单元格做区间求值，得到 [下界, 上界]。整体不含 0 → 这块肯定没有曲线，直接丢弃。</p></div>
+      <div class="fbox"><div class="t">② 递归细分</div><p>上下界跨过 0 的单元格才有嫌疑，继续四分，直到像素级或精度上限。</p></div>
+      <div class="fbox"><div class="t">③ Marching Squares</div><p>在细分后的格点上按 16 种角落符号组合连线段，拼成闭合等值线。</p></div>
+    </div>
+    <div class="quote">
+      原文：<i>「因此不会像逐像素扫描那样漏掉细小结构。」</i> —— 剪枝保证不漏、细分保证精度，代价是要维护区间运算的误差传播。这也是它能同时处理隐函数与不等式区域的原因：不等式只要判符号，隐函数要判零。
+    </div>
+  </div>
+
+  <div class="band" style="margin-top:0">
+    <div class="split">
+      <div>
+        <h3 style="margin-bottom:10px">能力清单（页面里真实存在的控件）</h3>
+        <div class="chips">
+          <div class="chip hi">多关系式叠加</div><div class="chip hi">不等式区域填充</div>
+          <div class="chip">对数轴（x / y 独立）</div><div class="chip">网格 / 坐标轴 / 刻度标签</div>
+          <div class="chip">零点与极值标记</div><div class="chip">吸附</div>
+          <div class="chip">线宽 / 填充开关</div><div class="chip">渲染质量分档</div>
+          <div class="chip">参数化关系式</div><div class="chip">PNG 导出</div>
+          <div class="chip">明暗双主题</div><div class="chip">快捷键 F / G / L / D</div>
+        </div>
+      </div>
+      <div>
+        <h3 style="margin-bottom:10px">外加一个「曲线拟合」面板</h3>
+        <table>
+          <tr><th style="width:34%">模型</th><th>形式</th></tr>
+          <tr><td>线性 / 多项式</td><td>y = a + bx … 二次至八次（poly2–poly8）</td></tr>
+          <tr><td>指数</td><td>y = a·e^(bx)</td></tr>
+          <tr><td>对数 / 幂</td><td>y = a·ln x + b　·　y = a·x^b</td></tr>
+          <tr><td>输入</td><td>每行一组 <span class="mono">x, y</span>，一键拟合</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <h3>两个口径又对不上：一个文件，还是三个文件</h3>
+    <p class="lead">Gitee 对含二进制的提交，网页 stat 与 API files 从不一致——这已经是这个仓库的固定现象。</p>
+    <div class="split">
+      <div class="cmp api">
+        <div class="h">API 口径（以它为准）</div>
+        <p><b>1 个文件</b>：Relation-Explorer.html　<b>+6,246 / −0</b>，状态 added。<br>compare 接口同样只返回这一个文件，可交叉验证。</p>
+      </div>
+      <div class="cmp web">
+        <div class="h">网页 stat 口径</div>
+        <p><b>3 个文件 +8,674 / −0</b>：把同一次推送里的二进制 <span class="mono">1123高二上期中考.xlsx</span> 也计入文件数，行数无法与文本文件直接相加。</p>
+      </div>
+    </div>
+    <div class="quote">结论：正文与配图一律采用「1 文件 +6,246 行」，网页那个 8,674 只作口径注脚，不当事实使用。</div>
+  </div>
+
+  <div class="band" style="margin-bottom:0">
+    <h3>它是一串同名工具里的第三个</h3>
+    <table>
+      <tr><th style="width:22%">时间</th><th style="width:36%">产物</th><th>性质</th></tr>
+      <tr><td>更早</td><td><span class="mono">闭形识别器.html</span></td><td>前身，做闭形式（closed form）识别</td></tr>
+      <tr><td>11-29（上期）</td><td><span class="mono">wolfram-alpha-mirror.html</span>（8,214 行）</td><td>改名升级：符号计算、任意精度、整数关系、符号回归</td></tr>
+      <tr><td>12-06（本期）</td><td><span class="mono">Relation-Explorer.html</span>（6,246 行）</td><td>新方向：几何绘图，隐函数曲线 + 不等式区域</td></tr>
+    </table>
+    <div class="warn">
+      <b>仓库定位要写清：</b>TempFileTransfer 名义上是「临时文件中转」，实际同时托管数学工具主页与个人材料。本期新增的 xlsx 是<b>考卷表格</b>，仍在公开仓库里——这与「零依赖单文件工具」是两件事，不能混为一谈。
+    </div>
+  </div>
+</body>
+</html>

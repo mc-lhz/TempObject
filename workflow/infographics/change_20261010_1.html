@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>随笔头图 cover 功能落地</title>
+<style>
+  :root{
+    --bg:#0a0f1e; --card:#121a30; --line:#243152;
+    --c1:#38bdf8; --c2:#818cf8; --c3:#34d399; --c4:#fbbf24; --c5:#f87171;
+    --txt:#e6ecf7; --dim:#8b96b8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--txt);font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+       width:1500px;padding:46px 54px 54px;}
+  /* Hero */
+  .hero{border:1px solid var(--line);border-radius:20px;padding:34px 42px;
+        background:radial-gradient(1200px 420px at 20% -20%,rgba(56,189,248,.14),transparent 55%),
+                   linear-gradient(135deg,#131c38,#0c1428);position:relative;overflow:hidden;}
+  .hero::after{content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;
+               background:radial-gradient(circle,rgba(129,140,248,.15),transparent 70%);}
+  .tag{display:inline-block;font-size:13px;letter-spacing:2px;color:var(--c1);
+       border:1px solid rgba(56,189,248,.4);padding:4px 14px;border-radius:999px;margin-bottom:14px;}
+  h1{font-size:38px;font-weight:800;line-height:1.28;
+     background:linear-gradient(90deg,#fff,#7dd3fc,#a5b4fc);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .sub{margin-top:10px;color:var(--dim);font-size:15px;}
+  .sub b{color:var(--txt);}
+  .badges{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;}
+  .bd{font-size:13px;padding:6px 14px;border-radius:8px;border:1px solid var(--line);}
+  .bd.commit{font-family:ui-monospace,Consolas,monospace;color:var(--c2);}
+  .bd b{color:var(--c3);} .bd.red b{color:var(--c5);}
+  /* Section */
+  .sec{margin-top:34px;}
+  .sec-t{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:700;}
+  .sec-t .n{width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;
+            font-size:15px;font-weight:800;color:#0a0f1e;}
+  .n1{background:var(--c1);}.n2{background:var(--c2);}.n3{background:var(--c4);}.n4{background:var(--c3);}.n5{background:var(--c5);}
+  .sec-t .bar{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent);}
+  /* Grid cards */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px;}
+  .card{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:20px 22px;}
+  .card .ic{font-size:24px;margin-bottom:10px;}
+  .card .h{font-size:16px;font-weight:700;margin-bottom:8px;}
+  .card .h.blue{color:var(--c1);}.card .h.violet{color:var(--c2);}.card .h.green{color:var(--c3);}
+  .card p{font-size:13.5px;color:var(--dim);line-height:1.7;}
+  .card p b{color:var(--txt);}
+  .card .sc{margin-top:10px;font-size:12.5px;color:var(--c4);border-top:1px dashed var(--line);padding-top:10px;line-height:1.6;}
+  /* Flow */
+  .flow{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:16px;align-items:stretch;}
+  .fstep{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:16px 14px;text-align:center;position:relative;}
+  .fstep .no{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--c1),var(--c2));
+             color:#0a0f1e;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;}
+  .fstep .fh{font-size:13.5px;font-weight:700;margin-bottom:6px;}
+  .fstep p{font-size:12px;color:var(--dim);line-height:1.55;}
+  .fstep .tag2{display:inline-block;margin-top:8px;font-size:11px;color:var(--c1);
+               border:1px solid rgba(56,189,248,.35);padding:2px 8px;border-radius:6px;}
+  .farrow{align-self:center;text-align:center;color:var(--c1);font-size:20px;font-weight:700;}
+  /* Pit */
+  .pit{border:1px solid rgba(251,191,36,.45);border-radius:16px;background:rgba(251,191,36,.06);padding:20px 22px;}
+  .pit .h{color:var(--c4);}
+  .pit .sc{color:var(--c4);}
+  /* Table */
+  table{width:100%;border-collapse:collapse;margin-top:14px;font-size:13.5px;}
+  th{background:#16203f;color:var(--c1);padding:10px 12px;border:1px solid var(--line);text-align:left;font-weight:700;}
+  td{padding:9px 12px;border:1px solid var(--line);line-height:1.7;color:var(--dim);vertical-align:top;}
+  td b{color:var(--txt);}
+  code{background:#0d1526;color:#93c5fd;padding:1px 6px;border-radius:5px;font-size:12.5px;font-family:ui-monospace,Consolas,monospace;}
+  /* 2col */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;}
+  .chk{font-size:13px;color:var(--dim);line-height:1.75;padding-left:2px;}
+  .chk b{color:var(--txt);}
+  .chk .ok{color:var(--c3);font-weight:700;}
+  .note{margin-top:14px;border-left:4px solid var(--c3);background:rgba(52,211,153,.08);border-radius:0 12px 12px 0;
+        padding:14px 20px;font-size:13.5px;color:var(--dim);line-height:1.8;}
+  .note b{color:var(--txt);}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <span class="tag">GITHUB PAGES · 新功能落地</span>
+  <h1>随笔头图 cover 功能 · 恢复 hover 联动预览</h1>
+  <div class="sub">mc-lhz.github.io · 提交 <b>c94ed2a</b>「fix: 恢复随笔区 hover 联动预览（iframe 改造时丢掉的回归）」—— frontmatter 一行配置头图，首页预览卡与 /blog/ 列表同步呈现</div>
+  <div class="badges">
+    <span class="bd commit">c94ed2a</span>
+    <span class="bd">9 files</span>
+    <span class="bd">+423</span>
+    <span class="bd red">−13</span>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="sec-t"><span class="n n1">1</span>功能全景<span class="bar"></span></div>
+  <div class="grid3">
+    <div class="card">
+      <div class="ic">⚙️</div>
+      <div class="h blue">frontmatter 一行配置</div>
+      <p>博文头图写进 frontmatter：<code>cover: https://…</code>，<b>可选字段</b>——不写就不显示，预览卡退回占位符，列表页不出现缩略图空位。</p>
+      <div class="sc">schema 新增：src/content.config.ts · <code>cover: z.string().optional()</code></div>
+    </div>
+    <div class="card">
+      <div class="ic">🖼️</div>
+      <div class="h violet">首页随笔预览卡</div>
+      <p>随笔 iframe 内预览卡渲染 <code>&lt;img id="newsCover"&gt;</code>：封面区<b>高度固定 290px + object-fit: cover</b>，换图不改变卡片高度，iframe 高度上报逻辑完全不受影响。</p>
+      <div class="sc">src/pages/recent-essays.astro · data-cover 逐条目标注</div>
+    </div>
+    <div class="card">
+      <div class="ic">📚</div>
+      <div class="h green">/blog/ 列表缩略图</div>
+      <p>卡片改 flex 布局：左侧 <b>96×64 缩略图</b>（移动端 64×44），右侧文字包在 <code>.post-card-body</code>；有头图才渲染，无头图不留空位，布局与从前完全一致。</p>
+      <div class="sc">src/components/PostCard.astro · 尺寸写死防卡片高度变化</div>
+    </div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="sec-t"><span class="n n2">2</span>实现链路（cover → 渲染 → 兜底）<span class="bar"></span></div>
+  <div class="flow">
+    <div class="fstep"><div class="no">1</div><div class="fh">frontmatter</div><p>文章头部声明<br>cover 地址</p><span class="tag2">可选字段</span></div>
+    <div class="farrow">→</div>
+    <div class="fstep"><div class="no">2</div><div class="fh">coverSrc() 归一化</div><p>三种写法统一成可直接用的 src</p><span class="tag2">src/lib/cover.ts</span></div>
+    <div class="farrow">→</div>
+    <div class="fstep"><div class="no">3</div><div class="fh">组件渲染</div><p>PostCard / 随笔页<br>接收 cover prop</p><span class="tag2">+41/−11</span></div>
+    <div class="farrow">→</div>
+    <div class="fstep"><div class="no">4</div><div class="fh">预览卡展示</div><p>img + data-cover<br>referrerpolicy=no-referrer</p><span class="tag2">290px 固定</span></div>
+    <div class="farrow">→</div>
+    <div class="fstep"><div class="no">5</div><div class="fh">切换预热</div><p>new Image() 预拉取<br>切条目不闪白</p><span class="tag2">referrerPolicy 一致</span></div>
+    <div class="farrow">→</div>
+    <div class="fstep"><div class="no">6</div><div class="fh">onerror 兜底</div><p>加载失败一律<br>退回占位符</p><span class="tag2">不留天窗</span></div>
+  </div>
+  <div class="note"><b>关键保真约束：</b>预览卡封面区高度固定 290px + <code>object-fit: cover</code>，头图加载/切换不影响卡片高度 —— 这是「hover 联动预览回归修复」的核心：iframe 高度自适应上报（reportHeight）在头图就绪后通过 <code>load</code> 事件再次触发，父页高度始终贴合内容。</div>
+</div>
+
+<div class="sec">
+  <div class="sec-t"><span class="n n3">3</span>本次踩过并规避的坑<span class="bar"></span></div>
+  <div class="grid3">
+    <div class="pit">
+      <div class="ic">🔒</div>
+      <div class="h">外链必须是 https</div>
+      <p>站点跑在 https 上，<code>http://</code> 的图会被浏览器按<b>混合内容</b>直接拦掉 —— 不是样式问题，是图片根本不加载。构建期断言专门检查 frontmatter 里没有 http 头图。</p>
+      <div class="sc">verify-build.mjs：badScheme.length === 0</div>
+    </div>
+    <div class="pit">
+      <div class="ic">🧭</div>
+      <div class="h">裸相对路径补斜杠</div>
+      <p>写 <code>images/x.jpg</code> 而不是 <code>/images/x.jpg</code>，在文章页（<code>/blog/&lt;id&gt;/</code>）会解析成 <code>/blog/&lt;id&gt;/images/x.jpg</code>，必然 404。coverSrc() 统一补前导斜杠归一化。</p>
+      <div class="sc">src/lib/cover.ts 第 3 种写法</div>
+    </div>
+    <div class="pit">
+      <div class="ic">🕶️</div>
+      <div class="h">referrerpolicy="no-referrer"</div>
+      <p>两个 &lt;img&gt; 与预热请求都设了 no-referrer：一是外链图床收到 Referer 可能<b>直接拒绝热链</b>，二是顺便不把站点地址泄漏出去（QQ 空间搬来的记录就是这么处理的）。</p>
+      <div class="sc">预览卡 / 缩略图 / 预热 Image 三处一致</div>
+    </div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="sec-t"><span class="n n4">4</span>回归防线：两道验证<span class="bar"></span></div>
+  <div class="grid2">
+    <div>
+      <table>
+        <tr><th style="width:70%;">verify-build.mjs 新增断言（+58）</th><th style="width:30%;">检查项</th></tr>
+        <tr><td>博客目录动态扫描 frontmatter，不写死文件名</td><td>cover 头图存在</td></tr>
+        <tr><td>存在带头图 / 不带 cover 的文章各 ≥1</td><td>双分支验证</td></tr>
+        <tr><td>外链头图全部 https（http 混合内容被拦）</td><td>badScheme=0</td></tr>
+        <tr><td>随笔 iframe 每个列表项输出 data-cover</td><td>≥5 项 + 空值分支</td></tr>
+        <tr><td>预览卡 img、object-fit:cover、referrerpolicy、error 监听、预热 no-referrer</td><td>5 项链路断言</td></tr>
+        <tr><td>/blog/ 列表：卡片数==非草稿数、带头图才渲染缩略图、96×64 写死</td><td>布局一致性</td></tr>
+        <tr><td>随笔 iframe 未加 loading="lazy"（回归注释：Firefox/Safari 滚动才加载）</td><td>lazy 防回归</td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="card" style="height:100%;">
+        <div class="ic">🧪</div>
+        <div class="h blue">verify-mobile.py（新增 +175）</div>
+        <p class="chk">Playwright <b>三引擎 × 双设备</b> 矩阵（Chromium / Firefox / WebKit × iPhone 13 / Pixel 5），不滚动直接断言：</p>
+        <p class="chk"><span class="ok">√</span> 无横向溢出（scrollWidth ≤ vw）</p>
+        <p class="chk"><span class="ok">√</span> 顶端薄纱覆盖到 y=0；菜单未溢出视口</p>
+        <p class="chk"><span class="ok">√</span> 随笔 iframe 首屏即加载且高度已自适应</p>
+        <p class="chk"><span class="ok">√</span> 随笔列表 5 条；iframe 内无滚动条</p>
+        <p class="chk"><span class="ok">√</span> 3D 背景 canvas + WebGL 可用；项目卡片 8 张；TOTP 卡存在</p>
+        <p class="chk"><span class="ok">√</span> 无 JS 运行时错误；未装引擎自动跳过不算失败</p>
+        <div class="sc">支持 --shots out/ 留存截图 · 测线上或本地 preview</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="sec-t"><span class="n n5">5</span>结论<span class="bar"></span></div>
+  <div class="note" style="border-left-color:var(--c1);background:rgba(56,189,248,.07);">
+    本次提交在保持「iframe 高度自适应」与「三引擎行为一致」的前提下，把随笔区从纯占位符升级为<b>带头图、可 hover 联动预览</b>的完整卡片体验：一行 frontmatter 配置、两种路径写法（站内/外链）、双端渲染、三重兜底（https 校验 / 路径归一化 / onerror 占位），并配齐构建期与运行时两道回归防线 —— 是一次「功能 + 工程」同时收口的典型提交。
+  </div>
+</div>
+
+</body>
+</html>

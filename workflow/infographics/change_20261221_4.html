@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:1500px; background:#0d0d10; color:#e5e5e5; padding:46px 54px 50px;
+         font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+         background-image:radial-gradient(860px 400px at 88% -8%, rgba(239,68,68,.16), transparent 70%),
+                          radial-gradient(720px 380px at 0% 104%, rgba(248,113,113,.10), transparent 72%); }
+  .tag { display:inline-block; font-size:13px; letter-spacing:.14em; color:#f87171;
+         border:1px solid rgba(248,113,113,.45); border-radius:999px; padding:5px 14px; }
+  h1 { font-size:44px; line-height:1.2; margin:16px 0 10px; }
+  h1 em { font-style:normal; color:#ef4444; }
+  .sub { font-size:16.5px; color:#a3a3a3; line-height:1.75; max-width:1180px; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:24px; }
+  .kpi { background:rgba(239,68,68,.06); border:1px solid rgba(248,113,113,.2); border-radius:14px; padding:18px 20px; }
+  .kpi .n { font-size:38px; font-weight:700; color:#f87171; letter-spacing:-.02em; }
+  .kpi .n small { font-size:15px; color:#a3a3a3; font-weight:500; margin-left:4px; }
+  .kpi .l { font-size:13.5px; color:#a3a3a3; margin-top:6px; }
+  .card { background:rgba(23,23,26,.78); border:1px solid rgba(248,113,113,.16); border-radius:16px; padding:20px 22px; }
+  .card h2 { font-size:19px; margin-bottom:14px; color:#fafafa; }
+  .card h2 span { color:#f87171; }
+  table { width:100%; border-collapse:collapse; font-size:13.3px; }
+  th,td { text-align:left; padding:8px; border-bottom:1px solid rgba(248,113,113,.12); vertical-align:top; }
+  th { font-size:12.4px; color:#fca5a5; letter-spacing:.04em; }
+  .mono { font-family:"SFMono-Regular",Menlo,monospace; font-size:12.4px; color:#d4d4d4; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:22px; }
+  .lane { background:rgba(239,68,68,.05); border:1px dashed rgba(248,113,113,.3);
+          border-radius:12px; padding:12px 14px; margin-bottom:12px; }
+  .lane .h { font-size:13.2px; font-weight:700; color:#f87171; margin-bottom:6px; }
+  .lane .d { font-size:12.7px; color:#bdbdbd; line-height:1.75; }
+  .asm { background:#050507; border:1px solid rgba(248,113,113,.3); border-radius:12px;
+         padding:14px 16px; font-family:"SFMono-Regular",Menlo,monospace; font-size:13px; white-space:pre-wrap;
+         line-height:1.9; color:#e5e5e5; }
+  .asm .bad { color:#f87171; }
+  .asm .cmt { color:#737373; }
+  .ok { color:#4ade80; }
+  .note { margin-top:14px; font-size:12.8px; color:#a3a3a3; line-height:1.8;
+          border-left:3px solid rgba(248,113,113,.6); padding-left:13px; }
+  .steps { display:grid; grid-template-columns:repeat(5,1fr); gap:10px; margin-top:6px; }
+  .step { background:rgba(239,68,68,.05); border:1px solid rgba(248,113,113,.2);
+          border-radius:10px; padding:10px 11px; font-size:12.4px; line-height:1.6; color:#c7c7c7; }
+  .step b { display:block; color:#fca5a5; margin-bottom:3px; }
+  .foot { margin-top:18px; font-size:12.3px; color:#737373; display:flex; justify-content:space-between; }
+</style>
+</head>
+<body>
+  <span class="tag">mc-lhz/StudentMain · 逆向线 · 3 次提交</span>
+  <h1>两分钟，<em>让 2016 年的教师端看见学生</em></h1>
+  <p class="sub">极域课堂管理系统 V6.0（2016 豪华版）的原版 <span class="mono">TeacherMain.exe</span> 与
+     <span class="mono">StudentMain.exe</span> 都跑起来了，教师端成员列表里出现 <span class="mono">Student:01</span>，
+     事件区打出「会话中!」。全程没改一行原逻辑——改的是几处让同机通信自锁的字节。</p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="n">3<small>次</small></div><div class="l">含 2 次上期边界补记（12-13）</div></div>
+    <div class="kpi"><div class="n">57<small>文件</small></div><div class="l">末次提交 +8,302 / −275</div></div>
+    <div class="kpi"><div class="n">2<small>组</small></div><div class="l">魔术字握手：CANC/ASK/WACA · ANNO/LOGI</div></div>
+    <div class="kpi"><div class="n">0xCAD6D<small></small></div><div class="l">唯一挡路的崩溃偏移（access violation）</div></div>
+  </div>
+
+  <div class="cols">
+    <div class="card">
+      <h2>上线链路：<span>真正让名字出现的是 5512</span></h2>
+      <div class="lane">
+        <div class="h">① 发现层 · UDP 4705 · 组播 224.50.50.42</div>
+        <div class="d">
+          <span class="mono">CANC</span> 教师广播自身存在 → <span class="mono">OONC</span> 广播频道信息 →
+          <span class="mono">ASK</span> 学生请求可见教师 → <span class="mono">WACA</span> 教师响应并带回频道/连接信息。
+        </div>
+      </div>
+      <div class="lane">
+        <div class="h">② 媒体/在线层 · UDP 5512 · 组播 225.2.2.1</div>
+        <div class="d">
+          教师发 <span class="mono">ANNO</span>（72 字节）宣告媒体通道；学生算出端口
+          <span class="mono">5000 + ChannelId × 512 = 5512</span>，回 <span class="mono">LOGI</span>（446 字节）携带名称与计算机名。
+          教师端 <span class="mono">sub_4CB540</span> 处理 LOGI → 插入成员表 → 刷新 UI。
+        </div>
+      </div>
+      <table>
+        <tr><th style="width:26%">早期假设</th><th>实测结论</th></tr>
+        <tr><td>TCP 4806 / 53176 是上线主握手</td><td>端口确实在，但成员上线并不走它们</td></tr>
+        <tr><td>ComlayerAddress 127.0.0.1:8090 决定上线</td><td>只用于原版组件初始化，不是决定因素</td></tr>
+        <tr><td>学生断连会让学生端退出</td><td>机房实测否证：无连接时学生端始终稳定</td></tr>
+      </table>
+      <table style="margin-top:12px">
+        <tr><th style="width:30%">进程</th><th>监听 / 使用</th></tr>
+        <tr><td>原版 StudentMain.exe</td><td class="mono">TCP 53176 · UDP 4705 · UDP 5512</td></tr>
+        <tr><td>原版 TeacherMain.exe</td><td class="mono">UDP 4705（组播 224.50.50.42）· UDP 5512（组播 225.2.2.1）</td></tr>
+      </table>
+      <div class="note">同机运行是最大障碍：教师与学生都用 <span class="mono">192.168.49.1</span>，
+        <span class="mono">LibComLayer.dll</span> 会把「源 IP 等于本机接口 IP」的报文当成自身回环直接丢弃 → 发现层必须先拆这道锁。</div>
+    </div>
+
+    <div class="card">
+      <h2>补丁：<span>磁盘 5 处 + 运行时 3 处</span></h2>
+      <table>
+        <tr><th style="width:24%">目标</th><th style="width:20%">位置</th><th>改动</th></tr>
+        <tr><td>学生/教师 LibComLayer</td><td class="mono">模式 3B4604741F</td>
+            <td class="mono">…74 1F → …90 90<span class="ok">（允许同机源地址）</span></td></tr>
+        <tr><td>教师 LibBaseTrans</td><td class="mono">0x5F2A</td>
+            <td class="mono">WACA 目标改为 224.50.50.42</td></tr>
+        <tr><td>学生 LibBaseTrans</td><td class="mono">0x660B</td>
+            <td class="mono">75 18 → 90 90（每个 WACA 都上报频道到达）</td></tr>
+        <tr><td>学生 StudentMain</td><td class="mono">0x15822 / 0x17481</td>
+            <td class="mono">允许接收同机 ANNO / 报文处理器放行</td></tr>
+        <tr><td>教师 TeacherMain</td><td class="mono">0xCA2D2 / 0xCB553</td>
+            <td class="mono">接收线程与处理器放行同源 LOGI</td></tr>
+        <tr><td>教师 TeacherMain</td><td class="mono">0xCAD05</td>
+            <td class="mono">跳到 0x4CAE81，跳过定时器成员表遍历，保留 ANNO 发送</td></tr>
+      </table>
+      <div class="asm" style="margin-top:12px">
+<span class="cmt">; 只放行 LOGI 还不够——定时器遍历 std::map 与插入竞争</span>
+TeacherMain.exe
+Exception code: <span class="bad">0xC0000005</span>
+Fault offset:   <span class="bad">0x000CAD6D</span>
+0x4CAD6D: <span class="bad">mov esi, [ebx+0x10]</span>   <span class="cmt">; ebx 已是无效节点</span>
+      </div>
+      <div class="note">教师端 EXE 磁盘文件保持原版：启动器以 <span class="mono">CREATE_SUSPENDED</span> 建进程，
+        <span class="mono">WriteProcessMemory</span> 写入运行时补丁后 <span class="mono">ResumeThread</span>，
+        保证第一次执行媒体代码时补丁已就位，且不依赖 Frida。</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:22px">
+    <h2>一键回归：<span>run_original_e2e.py 的十步</span></h2>
+    <div class="steps">
+      <div class="step"><b>1</b>清理旧教师/学生进程</div>
+      <div class="step"><b>2</b>幂等应用磁盘补丁</div>
+      <div class="step"><b>3</b>写注册表 + LimitDate.dat</div>
+      <div class="step"><b>4</b>挂起启动并写运行时补丁</div>
+      <div class="step"><b>5</b>自动建账户选演示版</div>
+      <div class="step"><b>6</b>等教师端 UDP 5512 就绪</div>
+      <div class="step"><b>7</b>启动学生端</div>
+      <div class="step"><b>8</b>ReadProcessMemory 验证成员表非空</div>
+      <div class="step"><b>9</b>截图并输出 RESULT=E2E_OK</div>
+      <div class="step"><b>10</b>默认清理双方进程</div>
+    </div>
+    <div class="note" style="margin-top:14px">证据：<span class="mono">docs/screenshot_teacher_student_online.png</span>（成员列表 Student:01）、
+      <span class="mono">phase2/teacher_student_discovery.pcapng</span>（CANC/OONC）、
+      <span class="mono">phase2/handshake_udp.pcapng</span>（ANNO），
+      另有 <span class="mono">teacher_analysis/</span> 下 22 份反编译文本支撑每一处补丁的动机。
+      补记说明：<span class="mono">cd053cf</span>（桩 DLL 与运行目录组装，+383）与
+      <span class="mono">1e6230f</span>（教师端主界面截图）落在上期最后一次推送之后，本期一并归档。</div>
+  </div>
+
+  <div class="foot">
+    <span>mc-lhz/StudentMain：四阶段复原 · 阶段 5 端到端通过</span>
+    <span>末次提交 6647e22 · 2026-12-14T18:27:05Z</span>
+  </div>
+</body>
+</html>

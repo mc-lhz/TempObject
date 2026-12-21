@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#141019;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#e2dcf0;padding:44px 46px}
+.top{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.badge{font-size:14px;font-weight:700;color:#a78bfa;letter-spacing:.5px}
+h1{font-size:27px;font-weight:800;color:#fff}
+.sub{font-size:14px;color:#8b98b0;margin:4px 0 26px}
+.sub b{color:#e8eaed}
+.sec{font-size:16px;font-weight:700;color:#a78bfa;margin:26px 0 12px;display:flex;align-items:center;gap:8px}
+.sec::before{content:'';width:4px;height:16px;background:#a78bfa;border-radius:2px;display:inline-block}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#1a1428;border:1px solid #2e2444;border-radius:12px;padding:18px 20px}
+.card h3{font-size:15px;color:#c4b5fd;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0}
+th{background:#271c3f;color:#c4b5fd;font-weight:600;padding:8px 10px;text-align:left;border:1px solid #3a2c5c}
+td{padding:8px 10px;border:1px solid #2e2444;vertical-align:top;color:#d3c9e8}
+code{color:#7dd3fc;font-family:Consolas,monospace;font-size:12px}
+.new{background:#221a33;border:1px solid #3a2c5c;border-radius:8px;padding:10px 14px;font-size:13px;color:#c4b5fd;margin:8px 0}
+.fix{background:#12241d;border:1px solid #1d4a35;border-radius:8px;padding:10px 14px;font-size:13px;color:#86efac;margin:8px 0}
+.foot{margin-top:28px;font-size:12px;color:#55607a;border-top:1px solid #2e2444;padding-top:12px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="top"><span class="badge">GitHub · 591iqAutomatic</span></div>
+<h1>CHANGELOG 增「未发布」段：评论域 + 成长总结 + 图书查询 + 会话卫生</h1>
+<div class="sub">提交 <b>dda3f7a</b>「docs: CHANGELOG 增「未发布」段」· 2026-10-24T17:39:04Z · 1 个文件 <b style="color:#4ade80;">+24</b>/<b style="color:#f87171;">−0</b>（CHANGELOG.md，@@ -7,6 +7,30 @@）</div>
+
+<div class="sec">未发布段 · 新增能力（5 项）</div>
+<div class="grid2">
+<div class="card">
+<h3>① 评论互动域</h3>
+<div class="new">＋ <code>tools/RecordCenter/RecordComment.py</code>（含 CLI）——写实记录与活动课程总结的<b>评论查看 / 发布 / 删除、点赞名单</b>；评论列表内嵌在记录详情 <code>recordComment</code> 字段</div>
+<h3>② 成长报告自我总结</h3>
+<div class="new">＋ <code>tools/GrowReport/GrowComment.py</code>（含 CLI）——学生端评语的<b>读取与覆盖写入</b>（userType=01，800 字上限）<br>⚠️ 写入受 <code>studentEnd</code> 窗口强制（过期返回「学生总结已截止」），与「活动总结逾期不拦截」相反</div>
+</div>
+<div class="card">
+<h3>③ 图书查询</h3>
+<div class="new">＋ <code>historyBooks()</code> 历史图书列表；<code>book(isbn)</code> 按 ISBN 查书详情（自动清洗格式，只收 10/13 位纯数字）</div>
+<h3>④ 公告已读上报</h3>
+<div class="new">＋ <code>markAnnouncementRead(objId)</code>，与公告列表接口配对</div>
+<h3>⑤ 会话卫生</h3>
+<div class="new">＋ <code>IQClient.logout()</code> 主动注销 token，缩小凭据存活窗口</div>
+</div>
+</div>
+
+<div class="sec">未发布段 · 修复（4 项）</div>
+<div class="grid2">
+<div class="card">
+<h3>修复 A · Log 导入完备性</h3>
+<div class="fix">＋ <code>Feedback/SendFeedback.py</code>、<code>Export/ExportXlsx.py</code> 补 <code>Log</code> 导入——漏导入只在主流程 NameError，<code>-h</code> 冒烟覆盖不到；<code>TestContract</code> 新增「Log 导入完备性」检查兜住这一类</div>
+<h3>修复 B · 工单模板</h3>
+<div class="fix">＋ 「发现时间」不再写死 2026-10-05，缺省 = 当天</div>
+</div>
+<div class="card">
+<h3>修复 C · tasks() 文档修正</h3>
+<div class="fix">＋ status 语义修正（<b>1=逾期未完成 / 2=已办</b>），固化实测结论「逾期总结服务端不拦截」</div>
+</div>
+</div>
+
+<div class="foot">信息图依据 diff_summary_20261025.json（591iqAutomatic 段）与 diffs/20261025_mc-lhz_591iqAutomatic.diff 生成 · 提交 dda3f7a、1 文件 +24/−0 · 五新增四修复全部来自 CHANGELOG.md 原始 diff 行（评论域/成长总结/图书/公告/注销/Log/模板/status 语义），未编造</div>
+</body>
+</html>

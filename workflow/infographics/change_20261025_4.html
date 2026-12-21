@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#0c1210;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#d8e0d8;padding:44px 46px}
+.top{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.badge{font-size:14px;font-weight:700;color:#34d399;letter-spacing:.5px}
+h1{font-size:27px;font-weight:800;color:#fff}
+.sub{font-size:14px;color:#8b98b0;margin:4px 0 26px}
+.sub b{color:#e8eaed}
+.sec{font-size:16px;font-weight:700;color:#34d399;margin:26px 0 12px;display:flex;align-items:center;gap:8px}
+.sec::before{content:'';width:4px;height:16px;background:#34d399;border-radius:2px;display:inline-block}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#10181a;border:1px solid #1d2f2a;border-radius:12px;padding:18px 20px}
+.card h3{font-size:15px;color:#6ee7b7;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0}
+th{background:#16302a;color:#86efac;font-weight:600;padding:8px 10px;text-align:left;border:1px solid #22413a}
+td{padding:8px 10px;border:1px solid #1d2f2a;vertical-align:top;color:#c7d6cc}
+code{color:#7dd3fc;font-family:Consolas,monospace;font-size:12px}
+.step{display:flex;align-items:center;gap:12px;background:#10181a;border:1px solid #1d2f2a;border-radius:10px;padding:12px 16px;margin:8px 0;font-size:13.5px;color:#c7d6cc}
+.step b{color:#6ee7b7;min-width:150px}
+.step .n{background:#16302a;color:#86efac;font-weight:700;border-radius:50%;width:26px;height:26px;display:flex;align-items:center;justify-content:center;flex:0 0 26px}
+.matrix{font-size:12.5px;color:#c7d6cc;line-height:2}
+.matrix b{color:#6ee7b7}
+.pitfall{background:#332d14;border:1px solid #6b5c1f;color:#fde68a;border-radius:8px;padding:10px 14px;font-size:13px;margin:8px 0}
+.foot{margin-top:28px;font-size:12px;color:#55607a;border-top:1px solid #1d2f2a;padding-top:12px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="top"><span class="badge">GitHub · AutoXMYZ</span></div>
+<h1>ScoreTrend：成绩趋势分析与导出工具（全新）</h1>
+<div class="sub">提交 <b>e74ef10</b>「feat(xmyz): 成绩趋势分析工具 ScoreTrend」· 2026-10-24T17:29:08Z · 2 个文件 <b style="color:#4ade80;">+158</b>/<b style="color:#f87171;">−0</b>（ScoreTrend.py +119、ScoreTrend.md +27）</div>
+
+<div class="sec">定位：transcript 全量场次 → 「科目 × 场次 × 分数/段位%」矩阵</div>
+<p style="font-size:14px;line-height:1.9;color:#c7d6cc;">数据源：<code>transcript!readByStudent</code>（场次列表）+ <code>getTranscriptByStudent?transcriptId=</code>（明细行，<code>data[0].content</code> 为人类可读成绩行，形如「语文:116_  段次:70% 数学:125_ …」）。解析规则为 <b>2026-10-24 对 14 场实测归纳</b>，输出 xlsx 或控制台表。</div>
+
+<div class="sec">核心解析规则（parseContent，14 场实测归纳）</div>
+<div class="step"><span class="n">1</span><b>条目识别</b><code>PAIR_RE</code> 匹配「科目:值」；值尾下划线剥离（replace "_"→空格）；科目经 <code>SUBJECT_ALIASES</code> 规范化（别名→标准名，总分/总 分归一）</div>
+<div class="step"><span class="n">2</span><b>位次三种写法统一</b>「段次:70% / 段次%:19% / 百分比:56%」→ <code>PCT_RE</code> 提取数字，回填给<b>前一个科目</b>的 percent（段次/百分比是伪键，不是科目）</div>
+<div class="step"><span class="n">3</span><b>赋分独立成列</b>化学(赋分) / 生物(赋分) 各自成列——赋分科目与原始分科目分开对比</div>
+<div class="step"><span class="n">4</span><b>非考试场次过滤</b><code>isRealExam</code>：无任何「分数+百分比」对的场次（报名号/考场/身份证类信息表）判为非考试，不进趋势</div>
+<div class="step"><span class="n">5</span><b>非成绩条目保留</b>姓名跳过；其它裸键值（报名号/考场/身份证…）进 <code>other</code> 不丢弃，可追溯</div>
+
+<div class="sec">输出两通道</div>
+<div class="grid2">
+<div class="card">
+<h3>toXlsx → 「成绩趋势.xlsx」</h3>
+<div class="matrix">· 科目 × 场次矩阵，<b>上半行分数、下半行段位%</b>（交替行，每场 2 行）<br>· 段位% 单元格 <code>number_format="0%"</code>（/100 存储）<br>· 表头加粗；依赖 <b>openpyxl</b><br>· 列 = 全量出现的科目（含赋分列）</div>
+</div>
+<div class="card">
+<h3>toConsole → 控制台摘要</h3>
+<div class="matrix">· 每场一行关键科目摘要（只列真实考试）<br>· 用法示例：<code>collectTrend(c)</code> 全量解析 → <code>"\n".join(toConsole(trend))</code><br>· <b>性能提示</b>：每场一次 getTranscriptByStudent，14 场约 5 秒，批量重跑注意限速</div>
+</div>
+</div>
+
+<div class="pitfall">⚠️ 注意项：每场一次请求（限速）；xlsx 依赖 openpyxl；transcript 数据源含「分数+百分比」对才判定为真实考试——信息采集类场次自动过滤</div>
+
+<div class="foot">信息图依据 diff_summary_20261025.json（AutoXMYZ 段）与 diffs/20261025_mc-lhz_AutoXMYZ.diff 生成 · 提交 e74ef10、2 文件 +158/−0 · 三种位次写法/赋分列/isRealExam/other 兜底均来自 ScoreTrend.py 源码行，未编造</div>
+</body>
+</html>

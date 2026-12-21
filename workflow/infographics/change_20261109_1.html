@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#0a0f0d;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#e6f2ec;padding:42px 46px}
+.badge{display:inline-block;font-size:13px;font-weight:700;color:#0a0f0d;background:#4ade80;padding:4px 12px;border-radius:4px;letter-spacing:.5px}
+h1{font-size:26px;font-weight:800;color:#fff;margin:10px 0 4px}
+.sub{font-size:13.5px;color:#8aa79a;margin-bottom:22px;line-height:1.9}
+.sub b{color:#d8ece3}
+.sec{font-size:16px;font-weight:700;color:#4ade80;margin:22px 0 10px;display:flex;align-items:center;gap:8px}
+.sec::before{content:'';width:4px;height:16px;background:#4ade80;border-radius:2px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cols3{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:14px}
+.card{background:#101a16;border:1px solid #23392f;border-radius:12px;padding:16px 18px}
+.card.apop{border-color:#f59e0b55;background:#1a1409}
+.card.necr{border-color:#38bdf855;background:#0b1622}
+.card h3{font-size:15px;color:#86efac;margin-bottom:10px}
+.card.apop h3{color:#fbbf24}
+.card.necr h3{color:#7dd3fc}
+.card p,.card li{font-size:12.8px;line-height:1.8;color:#bfd6cb}
+code{font-family:'JetBrains Mono',Consolas,monospace;background:#1c2b24;color:#a7f3d0;padding:1px 5px;border-radius:3px;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{background:#16241d;color:#4ade80;padding:6px 9px;text-align:left;border:1px solid #2c453a}
+td{padding:6px 9px;border:1px solid #2c453a;vertical-align:top;color:#bfd6cb}
+.tag{display:inline-block;background:#16241d;border:1px solid #3c6b57;color:#86efac;border-radius:10px;padding:1px 9px;font-size:11.5px;margin:2px 2px}
+.tag.w{background:#2a1c10;border-color:#8a5a12;color:#fbbf24}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.step{background:#101a16;border:1px solid #23392f;border-radius:10px;padding:12px 14px}
+.step .n{font-size:12.5px;font-weight:800;color:#4ade80;margin-bottom:5px}
+.step p{font-size:12px;color:#bfd6cb;line-height:1.65}
+.foot{margin-top:24px;font-size:11.5px;color:#5b7a6d;border-top:1px solid #2c453a;padding-top:10px;line-height:1.8}
+.hl{color:#fbbf24;font-weight:700}
+</style>
+</head>
+<body>
+<div class="badge">GitHub · mc-lhz/RemoteConnecter · v1.7.3-beta.1</div>
+<h1>终端抢占接管合入 main —— 从「每秒互踢」到「凋亡 / 坏死」双语义</h1>
+<div class="sub">合并 <b>668aa3a</b>（<code>feat/term-displaced-takeover</code> · <code>--no-ff</code>）+ 记忆提交 <b>b7071b9</b>（docs(memory)）· 2026-11-08 15:21 UTC<br>
+变更 <b>6 文件 +305/−25</b>：term.css +86 · term.js +153/−3 · term.html +13 · term_bp.py +20 · MEMORY.md · utils.py（<code>v1.7.2 → v1.7.3-beta.1</code>）</div>
+
+<div class="sec">① 根因：三处叠加，两台设备每秒互踢</div>
+<div class="cols3">
+<div class="card"><h3>前端 · restoreSessions</h3><p>页面加载恢复会话时，若本地列表已全部附着，退化为直接取 <code>items[0]</code> —— 于是第二台设备一进来就抢第一个会话。</p></div>
+<div class="card"><h3>服务端 · attach</h3><p><code>wsTerminal</code> 的 attach 直接覆盖 <code>session.attached</code>，旧连接没有任何告知，只能从 onclose 感知断开。</p></div>
+<div class="card"><h3>前端 · onclose</h3><p>被踢方的 onclose <b>无条件自动重连</b>，立刻把对方再踢掉 → 两端互踢，形成每秒一次的死循环。</p></div>
+</div>
+
+<div class="sec">② 两种失联语义：凋亡 ≠ 坏死（本版核心设计）</div>
+<div class="cols">
+<div class="card apop">
+<h3>凋亡 · apoptotic（被接管）</h3>
+<p>服务端失权时先发 <code>{"type":"displaced"}</code> 帧再退出主循环 —— 会话进程<b>仍在后台保活</b>。</p>
+<p>前端新增 <code>apoptotic</code> 状态：<b>停止自动重连</b>，弹全屏遮罩卡片（<code>#displaced-mask</code>，z-index 200 高于侧边栏 100），主按钮「重新接管终端」/ 次按钮「关闭」。</p>
+<p>关闭卡片后工具条保留 <code>#reclaim-btn</code> <b>兜底入口</b>（琥珀色按钮，可随时回来抢）。接管只<b>重新 attach、不重置本地画面</b>。</p>
+<p>切前台时不自动抢占（<code>switchSession</code> 遇 apoptotic 直接 return），避免与对方再次互踢。</p>
+</div>
+<div class="card necr">
+<h3>坏死 · necrotic（网络断开）</h3>
+<p>没有 <code>displaced</code> 帧的普通 onclose（网络波动 / 服务重启）—— 语义完全不同：</p>
+<p>仍按<b>指数退避自动重连</b>，无需用户点击；状态文字补上实际等待秒数「<b>重连中 (第 N 次, Xs 后重试)</b>」。</p>
+<p>关键区分点就在这一个帧：有 displaced → 凋亡（人等机器）；无 displaced → 坏死（机器自己重试）。否则前端无法区分「被抢占」与「网络抖动」。</p>
+<p>服务端配套：<code>Log.i('term', f'displaced session={session.sessionID}')</code> 留审计 — 被谁何时抢走可追溯。</p>
+</div>
+</div>
+
+<div class="sec">③ 顺带修复：回放注入设备应答，污染 shell 输入缓冲</div>
+<div class="card">
+<p><b>故障表现</b>：刷新页面后终端回放，用户敲的第一条命令变成乱码（命令前多了不可见字节）。<b>成因链</b>：回放内容里含 DA 设备属性查询 → xterm 解析后生成 <code>?1;2c</code> 应答 → 该应答经 <code>onData</code> 被当成用户输入写进 pty → 污染 shell 输入缓冲。</p>
+<p style="margin-top:8px"><b>修法（三道闸）</b>：① 服务端回放完发 <code>{"type":"replayDone"}</code>；② 前端回放期间置 <code>suppressData</code>，<code>onData</code> 直接丢弃应答；③ <b>不能只凭 replayDone 放行</b>——xterm 的 <code>write()</code> 是异步解析，replayDone 到达时回放可能仍在队列里，故用 <code>pendingWrites</code> 计数 + <code>term.write</code> 回调等待解析队列排空才恢复输入；另设 <b>5s 兜底超时</b>兼容没有 replayDone 帧的老服务端。</p>
+<p style="margin-top:8px"><b>验证</b>：Playwright + Edge <b>16/16 全过</b>（凋亡不自动抢占、接管与兜底按钮、退避秒数、接管后输入/回放）+ 刷新回放回归 <b>3/3</b>。</p>
+</div>
+
+<div class="sec">④ 版本与分支状态</div>
+<div class="card">
+<table>
+<tr><th style="width:220px;">项</th><th>状态</th></tr>
+<tr><td>utils.py VERSION</td><td><code>v1.7.3-beta.1</code>（两次变更合并：v1.7.2-beta.2→v1.7.3-beta.1、v1.7.2→v1.7.3-beta.1）</td></tr>
+<tr><td>main 顶</td><td><code>668aa3a</code>，由 <code>feat/term-displaced-takeover</code> 以 <code>--no-ff</code> 合入；分支上的 v1.7.2 与 v1.7.3-beta.1 提交均已并入</td></tr>
+<tr><td>分支清理</td><td>本地/远端功能分支均已删除，只剩 <code>main</code> 与 <code>Win7</code>（12c3902，v1.4.2，无终端）</td></tr>
+<tr><td>exe 提醒</td><td><code>dist/RemoteConnecter.exe</code>（21MB）于 11-08 22:21 按 <b>v1.7.2</b> 打包并完成无头冒烟；合并后版本已升到 v1.7.3-beta.1，<span class="hl">需重新打包才是最新版本</span></td></tr>
+</table>
+</div>
+
+<div class="sec">⑤ 前端状态机（term.js 新增字段）</div>
+<div class="flow">
+<div class="step"><div class="n">displacedDismissed</div><p>是否已关闭全屏卡片；关闭后改走工具条 #reclaim-btn</p></div>
+<div class="step"><div class="n">suppressData</div><p>回放期间抑制 xterm 自动应答外发</p></div>
+<div class="step"><div class="n">replayPhase / replayParsed</div><p>回放阶段与 replayDone 是否已到</p></div>
+<div class="step"><div class="n">pendingWrites</div><p>回放数据中尚未解析完的 write 数；归零才放行输入</p></div>
+</div>
+<p style="margin-top:10px"><span class="tag">wsTerminal</span><span class="tag">displaced 帧</span><span class="tag">replayDone 帧</span><span class="tag">apoptotic 状态</span><span class="tag">#displaced-mask</span><span class="tag">#reclaim-btn</span><span class="tag w">exe 待重打包</span></p>
+
+<div class="foot">信息图数据 100% 取自 2026-11-09 落盘 diff（diffs/20261109_mc-lhz_RemoteConnecter.diff，6 文件 +305/−25）与提交 b7071b9 的 MEMORY 原文，未编造。文件行数、帧名、字段名、版本号、验证比分均为原文数值。</div>
+</body>
+</html>

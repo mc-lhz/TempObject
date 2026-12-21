@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif; background:#0a0e1a; color:#e2e8f0; width:1500px; padding:44px 52px; }
+.top { display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+.badge { background:linear-gradient(135deg,#dc2626,#ea580c); color:#fff; font-size:15px; font-weight:700; padding:6px 16px; border-radius:20px; }
+.top h1 { font-size:34px; color:#fff; font-weight:800; }
+.sub { color:#94a3b8; font-size:16px; margin:6px 0 22px; }
+.sub b { color:#f87171; }
+.sec-title { font-size:21px; font-weight:800; color:#f87171; margin:24px 0 12px; display:flex; align-items:center; gap:10px; }
+.sec-title .n { background:#dc2626; color:#fff; width:30px; height:30px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+.duo { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.panel { background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.09); border-radius:14px; padding:18px 20px; }
+.panel h3 { font-size:17px; margin-bottom:10px; }
+.panel .d { font-size:13.5px; color:#94a3b8; line-height:1.85; }
+.panel .d b { color:#cbd5e1; }
+.leak { background:rgba(220,38,38,.1); border:1px solid rgba(220,38,38,.35); border-radius:14px; padding:18px 20px; margin-top:18px; }
+.leak h3 { color:#f87171; font-size:17px; margin-bottom:10px; }
+.leak .d { color:#cbd5e1; font-size:14px; line-height:1.85; }
+.leak .d b { color:#fca5a5; }
+.gates { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:8px; }
+.gate { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:12px; padding:16px 14px; text-align:center; }
+.gate .no { width:28px; height:28px; border-radius:50%; background:#dc2626; color:#fff; font-weight:800; display:inline-flex; align-items:center; justify-content:center; margin-bottom:8px; }
+.gate .t { font-size:15px; font-weight:700; color:#fff; margin-bottom:6px; }
+.gate .d { font-size:12.5px; color:#94a3b8; line-height:1.65; }
+.foot { margin-top:18px; padding-top:14px; border-top:1px solid rgba(255,255,255,.08); color:#64748b; font-size:13.5px; }
+</style>
+</head>
+<body>
+<div class="top"><span class="badge">AutoXMYZ</span><h1>会话移出仓库 + 二进制敏感扫描 + 入库前四道闸</h1></div>
+<div class="sub">提交 <b>1d5ab5f</b>「fix: 会话移出仓库 + 二进制敏感扫描 + 入库前四道闸」· 2026-10-17 · 9 文件 <b style="color:#f87171;">+415/−64</b></div>
+
+<div class="sec-title"><span class="n">1</span>会话凭据：从「靠 .gitignore 挡」到「路径隔离」</div>
+<div class="duo">
+  <div class="panel"><h3 style="color:#f87171;">❌ 旧方案：会话写进仓库</h3><div class="d">登录后把活 JSESSIONID 默认写在 <b>reference/.session.json</b>，每次登录都会把<b>可直接冒用身份的活凭据</b>落进工作区；仓库刻意没有 .gitignore，一旦 <b>git add -A</b> 就会把凭据推上 GitHub。<b>靠 .gitignore 挡 = 记得配才行</b>，漏配即泄漏。</div></div>
+  <div class="panel"><h3 style="color:#4ade80;">✅ 新方案：会话默认在仓库外</h3><div class="d">新增跨平台用户数据目录 <b>_userDataDir()</b>：Windows 走 <b>%LOCALAPPDATA%\AutoXMYZ\</b>、类 Unix 走 <b>~/.local/share/AutoXMYZ/</b>，会话默认写那里；仓库内 <b>reference/.session.json 降级为占位模板</b>（仅提示未登录）。覆盖优先级：<b>AUTOMXYZ_SESSION 环境变量 &gt; 默认路径</b>。<b>路径隔离 = 不配也不会漏</b>。</div></div>
+</div>
+
+<div class="leak"><h3>🔍 二进制扫描：实测踩出来的教训</h3><div class="d"><b>.pyc 会把编译期常量还原成明文</b>——scan_sensitive.py 自己把「学号/密码/姓名」拆成字符元组 <b>_PARTS</b> 存着，源码确实没有连续明文；但 <b>python -m py_compile</b> 后，字节码里三个元组就是重新拼好的明文串。而旧扫描器<b>只读文本、且跳过 __pycache__</b>，于是这个泄漏「从它眼皮底下走过去」。修复：<b>① 不跳过 __pycache__；② 文本与二进制一视同仁（二进制走 bytes 模式）；③ 排除自身（含自己的 .pyc），避免自指噪声。</b></div></div>
+
+<div class="sec-title"><span class="n">2</span>入库前四道闸（precommit_check.py 新增，158 行）</div>
+<div class="gates">
+  <div class="gate"><div class="no">1</div><div class="t">编译产物</div><div class="d">存在 __pycache__ / *.pyc 直接判失败——宁可失败，也不「静默带着走」</div></div>
+  <div class="gate"><div class="no">2</div><div class="t">敏感串扫描</div><div class="d">调 scan_sensitive.py，文本 + 二进制双模式</div></div>
+  <div class="gate"><div class="no">3</div><div class="t">会话文件</div><div class="d">确认仓库内仍是占位模板，无活 JSESSIONID</div></div>
+  <div class="gate"><div class="no">4</div><div class="t">契约审计</div><div class="d">调 TestContract.py，能力红线与结构一起验</div></div>
+</div>
+
+<div class="sec-title"><span class="n">3</span>配套更新</div>
+<div class="duo">
+  <div class="panel"><div class="d"><b>端点统计</b>：683 个唯一端点（只读 <b>359</b> / 写类 <b>324</b>，较前微调 360/323）——统计口径随模块抓取更新。<b>SKILL.md</b> 同步会话路径说明与 tools/Build/ 六步复现链（登录 → 抓 97 个 JS 模块 → 三方合并 → 只读探测 13 分钟 → 重生成 api.md → 入库前检查）。</div></div>
+  <div class="panel"><div class="d"><b>HttpTransport.py</b>：SESSION_FILE 从仓库路径改为用户目录 + 环境变量覆盖；<b>LoginSession.md / LoginSession.py</b> 同步会话存储说明；<b>AGENTS.md</b> 补「凭据不进仓库」红线。安全边界从「靠自觉」变成「靠结构」。</div></div>
+</div>
+
+<div class="foot">信息图依据 20261018_mc-lhz_AutoXMYZ.diff 与 diff_summary_20261018.json 生成 · 四道闸与二进制教训均来自 precommit_check.py / scan_sensitive.py 变更行</div>
+</body>
+</html>

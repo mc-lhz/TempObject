@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif; background:#081712; color:#e2f2e8; width:1500px; padding:44px 52px; }
+.top { display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+.badge { background:linear-gradient(135deg,#059669,#10b981); color:#052e21; font-size:15px; font-weight:800; padding:6px 16px; border-radius:20px; }
+.top h1 { font-size:30px; color:#fff; font-weight:800; }
+.sub { color:#94b8a8; font-size:15.5px; margin:6px 0 22px; }
+.sub b { color:#34d399; }
+.hero { background:linear-gradient(135deg,rgba(5,150,105,.16),rgba(52,211,153,.07)); border:1px solid rgba(52,211,153,.35); border-radius:16px; padding:20px 24px; margin-bottom:20px; }
+.hero h2 { color:#fff; font-size:21px; margin-bottom:8px; }
+.hero .d { color:#c7e6d5; font-size:14px; line-height:1.8; }
+.hero .d b { color:#6ee7b7; }
+.sec-title { font-size:20px; font-weight:800; color:#34d399; margin:22px 0 10px; display:flex; align-items:center; gap:10px; }
+.sec-title .n { background:#059669; color:#fff; width:29px; height:29px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; font-size:14px; }
+table { width:100%; border-collapse:collapse; font-size:13px; margin-top:4px; }
+th { background:rgba(5,150,105,.3); color:#fff; padding:7px 9px; border:1px solid rgba(255,255,255,.14); text-align:left; }
+td { padding:6px 9px; border:1px solid rgba(255,255,255,.1); color:#c7e6d5; }
+td b { color:#fff; }
+.mono { font-family:"JetBrains Mono",Consolas,monospace; font-size:12.5px; color:#6ee7b7; }
+.del { color:#f87171; text-decoration:line-through; }
+.add { color:#4ade80; }
+.compare { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:6px; }
+.cbox { border-radius:12px; padding:14px 16px; font-size:13px; }
+.cbox .t { font-weight:800; margin-bottom:6px; }
+.cbox .s { font-size:12.5px; line-height:1.7; }
+.cold { background:rgba(248,113,113,.08); border:1px solid rgba(248,113,113,.3); }
+.cold .t { color:#f87171; }
+.cnew { background:rgba(74,222,128,.08); border:1px solid rgba(74,222,128,.3); }
+.cnew .t { color:#4ade80; }
+.foot { margin-top:20px; padding-top:14px; border-top:1px solid rgba(255,255,255,.08); color:#7aa28f; font-size:13px; }
+.note { background:rgba(255,255,255,.04); border-left:4px solid #34d399; padding:11px 15px; border-radius:0 10px 10px 0; margin-top:12px; font-size:13px; color:#94b8a8; }
+.note b { color:#d5efe2; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:6px; }
+.card { background:rgba(5,150,105,.1); border:1px solid rgba(52,211,153,.28); border-radius:12px; padding:13px 15px; }
+.card .t { font-size:14px; font-weight:800; color:#fff; margin-bottom:4px; }
+.card .s { font-size:12.5px; color:#94b8a8; line-height:1.65; }
+.card .s b { color:#c7e6d5; }
+</style>
+</head>
+<body>
+<div class="top"><span class="badge">GitHub · StudyDbSkill</span><h1>schema 1.13 迁移：错题证据并入知识卡，双资产合一</h1></div>
+<div class="sub">提交 <b>7c6a099</b>「refactor: 工具迁移到 schema 1.13（错题证据并入知识卡）」· 2026-10-23T12:13:52Z · <b>14 个文件 +394/−277</b> · 配套数据仓 StudyDbDatabase 并行迁移（c061c66）</div>
+
+<div class="hero">
+  <h2>🧬 变更本质：取消 errors/，错题作为证据挂到知识点卡上</h2>
+  <div class="d">这是 StudyDb 学习库自 10-20 复习闭环状态机之后的<b>第二次结构性重构</b>（推翻 1.6 版的双资产设计）。此前「错题 errors/ 一题一文件」与「知识点 points/ 一主题一文件」分开存放，同一道题反复错时知识资产与错题流水各自漂移。schema 1.13 把两者合并为<b>单一知识资产库</b>：<b>一张卡 = 知识点正文 + `## 错题证据` 下的若干个 `###` 块</b>，复习状态（status/review_count/last_review/next_review/verified）挂在<b>整卡</b>上。工具链同步迁移：<span class="mono">Queue.py</span> / <span class="mono">Mark.py</span> 递归读 <span class="mono">points/&lt;章&gt;/KP-*.md</span>，<span class="mono">ValidateRecords.py</span> 改为校验卡片字段 + 每条证据块。</div>
+</div>
+
+<div class="sec-title"><span class="n">1</span>前后结构对比</div>
+<div class="compare">
+  <div class="cbox cold"><div class="t">改造前（schema 1.6）</div><div class="s">
+    <b>errors/</b>：一道错题一个文件（24 字段：exam/date/qtype/cause/difficulty…）<br>
+    <b>points/</b>：一个知识点一个文件（11 字段）<br>
+    错题引用知识点（point_ref），复习按错题排期<br>
+    混淆「知识点」与「错题」是这类系统最常见的死法
+  </div></div>
+  <div class="cbox cnew"><div class="t">改造后（schema 1.13）</div><div class="s">
+    <b>points/</b>：唯一真源，按【章】分文件夹，一张卡一个知识点<br>
+    <b>卡内</b>：正文 + <span class="mono">## 错题证据</span> 下的 <span class="mono">###</span> 块（错因/错解/教训）<br>
+    <b>复习状态挂整卡</b>，一张卡就是一个复习单元<br>
+    <b>errors/ 已取消</b>：不再单独成文件
+  </div></div>
+</div>
+
+<div class="sec-title"><span class="n">2</span>三份文档的迁移要点（diff 落盘文件）</div>
+<table>
+<tr><th style="width:18%;">文件</th><th style="width:14%;">规模</th><th>关键变更</th></tr>
+<tr><td class="mono">SKILL.md</td><td>+19/−23</td><td>目录树删除 <span class="mono">errors/</span>；「两种记录两种生命周期」→「一张卡 = 知识点 + 错题证据」；双资产对照表重构为「正文 ↔ 证据块」；「错题 Schema」改为「卡片 Schema（schema 1.13）」；删除旧字段（exam/date/qtype/cause/difficulty）示例</td></tr>
+<tr><td class="mono">AGENTS.md</td><td>+10/−7</td><td>真源层 <span class="mono">errors/</span> 移除；「错题 24 字段 / 知识点 11 字段」→「知识卡 1 种文件」；错题 chapter/point 必填 → 卡必填且须与文件夹一致；新增证据块校验规则（错因命中 causes.md、错解与教训缺一即失败）；tags 只作补充检索不能替代章节归属</td></tr>
+<tr><td class="mono">MEMORY.md</td><td>+17/−0</td><td>新增「1.13 errors/ 与 points/ 合并为单一知识资产库（推翻 1.6）」条目：迁移代价（exam/date/qtype/difficulty 字段消失，考试归属由证据块标题承担，按题型统计暂时失去字段支撑）；point_ref 退化为自引用</td></tr>
+</table>
+
+<div class="sec-title"><span class="n">3</span>迁移要点与设计理由</div>
+<div class="grid">
+  <div class="card"><div class="t">✅ 为什么合并</div><div class="s">同一道错题反复错，病灶通常只有<b>一个知识点</b>。合并后复一次习就是补一个知识点，而不是把同一道题刷三遍；分开存会让知识资产与错题流水各自漂移。</div></div>
+  <div class="card"><div class="t">⚠️ 满分但犹豫也要记</div><div class="s">用户原话「这个项目注重知识点而不是错题整理」。系统收的是知识点不是错题本——<b>答题卡满分但考试时犹豫，说明这个点没稳</b>，也要作为证据保留，复核时不得删除。</div></div>
+  <div class="card"><div class="t">📐 归属规则收紧</div><div class="s">卡：chapter/point 必填且与 <span class="mono">points/&lt;章&gt;/</span> 文件夹一致；证据块：错因必填命中 causes.md，我的错解与教训缺一即校验失败；tags 只能补充检索。</div></div>
+  <div class="card"><div class="t">🔄 复习状态机延续</div><div class="s">10-20 落地的状态机（新错→已订正→已复现→已掌）与守卫逻辑不变，只是状态从「错题级」上移到「<b>整卡级</b>」；一卡多证据时「会但粗心」优先触发守卫。</div></div>
+</div>
+
+<div class="note"><b>配套数据迁移</b>：数据仓 StudyDbDatabase 并行提交 c061c66 已把 18 条错题并入 19 张知识卡，errors/ 整目录删除（本仓 diff 另见 Database 信息图）。</div>
+
+<div class="foot">信息图依据 diff_summary_20261024.json（StudyDbSkill 段）与 diffs/20261024_mc-lhz_StudyDbSkill.diff 生成 · 提交 7c6a099、14 文件 +394/−277、SKILL/AGENTS/MEMORY 三文档逐行变更均来自原始 diff · API 统计 14 文件，diff 落盘 3 个文档文件，如实呈现</div>
+</body>
+</html>

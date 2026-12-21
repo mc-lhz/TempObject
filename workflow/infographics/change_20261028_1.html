@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#0d1321;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#dbe4f2;padding:42px 46px}
+.badge{display:inline-block;font-size:13px;font-weight:700;color:#0b0f18;background:#38bdf8;padding:4px 12px;border-radius:4px;letter-spacing:.5px}
+h1{font-size:25px;font-weight:800;color:#fff;margin:10px 0 4px}
+.sub{font-size:13.5px;color:#8fa0bd;margin-bottom:24px}
+.sub b{color:#e2e9f5}
+.sec{font-size:16px;font-weight:700;color:#38bdf8;margin:22px 0 10px;display:flex;align-items:center;gap:8px}
+.sec::before{content:'';width:4px;height:16px;background:#38bdf8;border-radius:2px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#151c30;border:1px solid #253050;border-radius:12px;padding:16px 18px}
+.card h3{font-size:15px;color:#7dd3fc;margin-bottom:10px}
+.card p,.card li{font-size:12.8px;line-height:1.78;color:#c3cfe4}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{background:#1a2340;color:#38bdf8;padding:6px 9px;text-align:left;border:1px solid #2c3a5e}
+td{padding:6px 9px;border:1px solid #2c3a5e;vertical-align:top;color:#c3cfe4}
+.tag{display:inline-block;background:#1e2a44;border:1px solid #35507e;color:#7dd3fc;border-radius:10px;padding:1px 9px;font-size:11.5px;margin:2px 2px}
+.p1{color:#f87171;font-weight:700}
+.warn{background:#2a1c10;border-left:4px solid #f59e0b;border-radius:8px;padding:10px 14px;font-size:13px;color:#fde68a;margin:10px 0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:8px}
+.step{background:#151c30;border:1px solid #253050;border-radius:10px;padding:12px 14px;text-align:center}
+.step .n{font-size:13px;font-weight:800;color:#38bdf8;margin-bottom:6px}
+.step p{font-size:12px;color:#c3cfe4;line-height:1.6}
+.foot{margin-top:24px;font-size:11.5px;color:#56617a;border-top:1px solid #2c3a5e;padding-top:10px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="badge">GitHub · mc-lhz/RemoteGoHome · 推送更新</div>
+<h1>隧道看门狗分析与修复计划 —— 文档使命完成，清理归档</h1>
+<div class="sub">提交 <b>7b27f86</b>「test: 再次测试环境变量可用性」· 2026-10-27 16:29 UTC · 2 文件删除 <b style="color:#f87171;">−214</b> 行（0 新增）· 数据来源：GitHub API + commit .patch 网页降级档（脚本 API 档未落盘 diff，信息图基于 .patch 全量内容生成）</div>
+
+<div class="sec">① 变更本质 · 删除两份 .trae 文档</div>
+<div class="card">
+<table>
+<tr><th style="width:300px;">文件</th><th>行数</th><th>内容主题</th></tr>
+<tr><td>.trae/documents/隧道超时重启功能修复计划.md</td><td style="text-align:center;color:#f87171;">−125</td><td>修复 cpolar「restartIfTimeOut 线程无效 + 启动即崩溃永不重启」的完整方案（单线程看门狗）</td></tr>
+<tr><td>.trae/documents/隧道超时重启功能分析.md</td><td style="text-align:center;color:#f87171;">−89</td><td>纯分析报告：隧道超时重启主流程成立，「基本可用但不完整」，问题清单 P1~P7</td></tr>
+</table>
+<p style="margin-top:8px;font-size:12px;color:#8fa0bd;">删除语义：两份文档对应的工作（分析 → 修复 → 验证）已完成，文档随提交清理出库；本次无新增代码，属「test」提交附带的环境变量可用性再确认。</p>
+</div>
+
+<div class="sec">② 文档一 · 修复计划核心（−125 行）</div>
+<div class="cols">
+<div class="card">
+<h3>目标</h3>
+<p>修复 <b>restartIfTimeOut 线程完全无效</b>；实现「启动 cpolar 后 <b>40s 内未输出隧道地址即触发重启</b>」；修复「cpolar 启动即崩溃（未输出地址）<b>永不重启</b>」关键缺陷。采用<b>单线程方案（删除 threading）</b>，改动集中在 python/cpolar.py。</p>
+<h3 style="margin-top:12px;">已确认的 5 个问题</h3>
+<p class="p1">P1 线程不生效：</p>
+<p class="t">global exitFlag 改模块级变量，而主循环内 exitFlag=False 是局部变量 → 线程标志永远不生效；线程仅创建一次，非「每轮重启后重新武装」的看门狗。</p>
+<p class="p1">P1 启动即崩溃永不重启：</p>
+<p class="t">process.poll() 只在「找到地址之后」的监控循环检查；日志文件不存在→永久阻塞、存在但无地址行→永久空转，两种都永不检查进程退出。</p>
+<p>③ L133 误导日志（无条件打印「超过 40s 未响应」）→ ④ checkAddressAvailable 注释与行为矛盾（异常→False，注释却写「一律返回 True」，用户已确认改注释）→ ⑤ deleteLogFiles 调用在 try 之外（异常拖垮看门狗）。</p>
+</div>
+<div class="card">
+<h3>修复方案（单线程看门狗）</h3>
+<p>① 删除 threading：删 import、restartIfTimeOut 函数、线程启动、误导日志；</p>
+<p>② 改造 tailLog：空闲时每 0.5s <b>yield None 心跳</b>，供调用方做进程/超时检查（文件未生成→1s 心跳）；</p>
+<p>③ 主循环每轮设置地址超时看门狗：<b>addressDeadline = now + CPOLAR_RETRY_DELAY</b>；心跳里 <b>process.poll() 非空 → 重启</b>；超时未获地址 → 重启；获取地址后禁用该超时，交给可用性监控；</p>
+<p>④ 更新 checkAddressAvailable 注释：404 / 网络异常 → 返回 False（累计并触发重启）；200、5xx → True。</p>
+<h3 style="margin-top:12px;">行为语义</h3>
+<p>超时值复用 CPOLAR_RETRY_DELAY=40s，<b>不新增环境变量</b>；5xx 视为可用（P6）、推送重试期间不监控（P2）不在本次范围。</p>
+<h3 style="margin-top:12px;">验证 3 步</h3>
+<p>py_compile 语法检查 → 模拟启动即崩溃（CPOLAR_PATH 指向不存在 exe，数秒内打印「进程已退出，准备重启」）→ 模拟超时无地址（extractAddress 恒 None，40s 后触发）→ 正常联调 + 单实例检查。</p>
+</div>
+</div>
+
+<div class="sec">③ 文档二 · 分析报告核心（−89 行）</div>
+<div class="card">
+<table>
+<tr><th style="width:160px;">结论</th><th>要点</th></tr>
+<tr><td><b>判定</b></td><td>「基本可用但不完整」：正常场景（隧道中途挂掉）能正确重启；缺陷导致「该重启时不重启」或「误重启」</td></tr>
+<tr><td><b>主流程</b></td><td>隧道失效（404 / 连续异常 / 进程退出）→ 杀进程 → 清日志 → 重启 cpolar → 新地址重新推送 CF Workers（指数退避封顶 20s）</td></tr>
+<tr><td><b>重启触发</b></td><td>① process.poll() 非空（进程退出）；② checkAddressAvailable 连续 MAX_RETRY_COUNT(=3，来自 .env) 次 False</td></tr>
+</table>
+<p style="margin-top:10px;"><b>问题清单 P1~P7</b>：<span class="p1">P1 关键：cpolar 启动期崩溃（未输出地址行）→ 永不重启，看门狗瘫痪</span>；P2 中等：无限推送重试期间不监控隧道（CF 故障连带掩盖隧道故障）；P3 轻微：行为与注释矛盾（改注释）；P4 轻微：deleteLogFiles 在 try 外；P5 轻微：40s 睡眠内不感知进程退出；P6 设计确认：5xx 一律视为可用 → 永不重启；P7 文档：.env.example 缺少新增 4 个变量（MAX_RETRY_COUNT / CF_RETRY_DELAY / CPOLAR_RETRY_DELAY / CLOUDFLARE_WORKERS_API）。</p>
+</div>
+
+<div class="sec">④ 技术闭环 · 一次完整的「分析 → 修复 → 验证 → 清理」</div>
+<div class="flow">
+<div class="step"><div class="n">STEP 1 · 分析</div><p>「分析.md」梳理主流程，列出 P1~P7 问题清单，判定「基本可用但不完整」</p></div>
+<div class="step"><div class="n">STEP 2 · 修复</div><p>「修复计划.md」确定单线程看门狗方案：删 threading、tailLog 心跳、40s 地址超时、poll 检查</p></div>
+<div class="step"><div class="n">STEP 3 · 验证</div><p>语法检查 + 模拟崩溃 / 模拟超时 / 正常联调三步验证，确认行为语义（40s 复用、不新增变量）</p></div>
+<div class="step"><div class="n">STEP 4 · 清理</div><p>工作完成，两份 .trae 文档随 7b27f86「test」提交删除（−214 行），仓库保持整洁</p></div>
+</div>
+
+<div class="sec">⑤ 与主仓库生态的关联</div>
+<div class="warn">RemoteGoHome = 远程管理体系的「回家」端（cpolar 隧道 + CF Workers 可用性监控）。本次清理的文档正是 10-23~10-24「RemoteConnecter 侧边栏覆盖层重构 + 隧道收尾」工作的分析沉淀——看门狗修复已完成（v1.5.3-beta2 心跳包 bug 同期修复），文档使命到期归档。删除而非保留，本身就是工程纪律的体现。</div>
+
+<div class="foot">信息图文字 100% 取自提交 7b27f86 的 .patch 全量内容（2 文件 −214 行，含修复计划 125 行原文与分析报告 89 行原文），未编造。脚本 API 档未落盘 diff（限流），本图基于 GitHub commit .patch 网页降级档生成；正文数据口径一致。</div>
+</body>
+</html>

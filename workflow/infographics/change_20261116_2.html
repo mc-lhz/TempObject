@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#100d09;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#f3ede2;padding:40px 44px}
+.badge{display:inline-block;font-size:13px;font-weight:700;color:#100d09;background:#fbbf24;padding:4px 12px;border-radius:4px;letter-spacing:.5px}
+h1{font-size:26px;font-weight:800;color:#fff;margin:10px 0 4px}
+.sub{font-size:13.5px;color:#a8977c;margin-bottom:20px;line-height:1.9}
+.sub b{color:#e8dcc4}
+.oneline{background:#1c1610;border-left:4px solid #fbbf24;border-radius:8px;padding:12px 16px;font-size:14px;color:#f0e3cb;margin-bottom:20px;line-height:1.75}
+.oneline b{color:#fbbf24}
+.sec{font-size:16px;font-weight:700;color:#fbbf24;margin:20px 0 10px;display:flex;align-items:center;gap:8px}
+.sec::before{content:'';width:4px;height:16px;background:#fbbf24;border-radius:2px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.card{background:#171310;border:1px solid #3a3023;border-radius:12px;padding:14px 16px}
+.card.old{border-color:#8f2f2255;background:#1a100e}
+.card.new{border-color:#fbbf2455;background:#1b1610}
+.card.ok{border-color:#4ade8055;background:#0f1a13}
+.card.hit{border-color:#8f2f22;background:#1c100e}
+.card h3{font-size:14.5px;margin-bottom:8px;color:#fbbf24}
+.card.old h3{color:#fca5a5}
+.card.ok h3{color:#86efac}
+.card p,.card li{font-size:12.4px;line-height:1.8;color:#d3c5ab}
+code{font-family:'JetBrains Mono',Consolas,monospace;background:#241d14;color:#fcd34d;padding:1px 5px;border-radius:3px;font-size:11.8px}
+table{width:100%;border-collapse:collapse;font-size:12.4px}
+th{background:#1e1811;color:#fbbf24;padding:7px 9px;text-align:left;border:1px solid #42372a;font-weight:700}
+td{padding:7px 9px;border:1px solid #42372a;vertical-align:top;color:#d3c5ab;line-height:1.7}
+.mono{font-family:'JetBrains Mono',Consolas,monospace;font-size:11.4px}
+.del{color:#fca5a5;text-decoration:line-through;text-decoration-color:#7f1d1d}
+.add{color:#86efac}
+.tag{display:inline-block;background:#1e1811;border:1px solid #6b5837;color:#fbbf24;border-radius:10px;padding:1px 9px;font-size:11.5px;margin:2px 2px}
+.tag.r{background:#241110;border-color:#8f2f22;color:#fca5a5}
+.tag.g{background:#0f1a13;border-color:#2f6b46;color:#86efac}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.step{background:#171310;border:1px solid #3a3023;border-radius:10px;padding:11px 13px}
+.step .n{font-size:12px;font-weight:800;color:#fbbf24;margin-bottom:4px}
+.step p{font-size:12px;color:#d3c5ab;line-height:1.65}
+.foot{margin-top:22px;font-size:11.5px;color:#8a7860;border-top:1px solid #42372a;padding-top:10px;line-height:1.8}
+.hl{color:#fca5a5;font-weight:700}
+.g{color:#86efac;font-weight:700}
+.codebox{font-family:'JetBrains Mono',Consolas,monospace;font-size:11.6px;line-height:1.7;background:#120e0a;border:1px solid #332b21;border-radius:8px;padding:9px 11px;color:#d3c5ab;white-space:pre-wrap;word-break:break-all}
+</style>
+</head>
+<body>
+<div class="badge">GitHub · mc-lhz/mc-lhz.github.io · 首页入口</div>
+<h1>四张卡片只通向两个地方 —— 双卡换位，把 console 接上线</h1>
+<div class="sub">提交 <b>5bc751b</b> <code>docs: 修改文章内容</code> · 2026-11-14 23:40 +0800 · 1 文件 <b>+6 / −6</b> · <code>public/index.html</code><br>
+同批两处相邻改动：先让主卡改指 <code>console</code>，再把功能卡退回根路径、并把旧深路径写进卡片描述</div>
+
+<div class="oneline">改前「Chm实验室 / Phy实验室」各有两张卡，4 个入口只通向 <b>2 个目的地</b>（根路径 ×2、<code>chemical/new</code> 与 <code>physics/new</code> 各一）。<b>console 页在首页此前没有任何入口</b>。换位后理论上 4 个入口对 4 个目的地 —— 但实测 <b>console 在 Pages 上返回 404</b>。</div>
+
+<div class="sec">① 逐卡对照：谁让位、谁接班</div>
+<table>
+<tr><th style="width:90px">卡片</th><th>改前 href</th><th>改后 href</th><th style="width:250px">描述文案</th><th style="width:120px">语义</th></tr>
+<tr><td><b>Chm 主卡</b></td><td class="mono"><span class="del">/NBChemistryOffline/?moduleId=9</span></td><td class="mono add">/NBChemistryOffline/console?moduleId=9</td><td>「已开启器材选项」（未变）</td><td>根路径 → 控制台</td></tr>
+<tr><td><b>Chm 副卡</b></td><td class="mono"><span class="del">/NBChemistryOffline/chemical/new?moduleId=9</span></td><td class="mono add">/NBChemistryOffline/?moduleId=9</td><td>「已开启器材选项」→「已开启器材选项，<b>chemical/new</b>」</td><td>深路径降为备忘</td></tr>
+<tr><td><b>Phy 主卡</b></td><td class="mono"><span class="del">/NBPhysicsOffline/?moduleId=1</span></td><td class="mono add">/NBPhysicsOffline/console?moduleId=1</td><td>「没啥特殊的」（未变）</td><td>根路径 → 控制台</td></tr>
+<tr><td><b>Phy 副卡</b></td><td class="mono"><span class="del">/NBPhysicsOffline/physics/new?moduleId=1</span></td><td class="mono add">/NBPhysicsOffline/?moduleId=1</td><td>「没啥特殊的」→「<b>physics/new</b>」</td><td>深路径降为备忘</td></tr>
+</table>
+
+<div class="sec">② 入口数 vs 目的地数：这次到底解决了什么</div>
+<div class="cols">
+  <div class="card old">
+    <h3>改前 · 4 入口 → 2 目的地</h3>
+    <div class="codebox">Chm 卡 A ─┐
+          ├─→ /NBChemistryOffline/        （重复）
+Chm 卡 B ─┘      └ chemical/new
+
+Phy 卡 A ─┐
+          ├─→ /NBPhysicsOffline/         （重复）
+Phy 卡 B ─┘      └ physics/new
+
+console  ✕ 无任何入口（存在但不可达）</div>
+    <p style="margin-top:8px">两张主卡与两张副卡各自重复占用首屏：<b>看起来 4 个功能，实际 2 个目的地 + 2 个未接线</b>。</p>
+  </div>
+  <div class="card new">
+    <h3>改后 · 4 入口 → 4 目的地（设计意图）</h3>
+    <div class="codebox">Chm 卡 A ──→ console?moduleId=9      ← 新增接线
+Chm 卡 B ──→ /?moduleId=9              ← 回主入口
+Phy 卡 A ──→ console?moduleId=1      ← 新增接线
+Phy 卡 B ──→ /?moduleId=1              ← 回主入口
+
+old deep path 只写进 desc：「chemical/new」「physics/new」</div>
+    <p style="margin-top:8px">深路径没有被删除，而是<b>从 URL 位置搬到描述文字里</b>：还能被搜索到、被看见，但不再占据一张卡的点击权。</p>
+  </div>
+</div>
+
+<div class="sec">③ 线上实测：设计意图 vs 托管现实</div>
+<table>
+<tr><th style="width:430px">路径</th><th style="width:110px">HTTP</th><th>说明</th></tr>
+<tr><td class="mono">/NBChemistryOffline/console?moduleId=9</td><td class="hl">404</td><td>首页主卡实际指向的目标；静态托管下无对应页面</td></tr>
+<tr><td class="mono">/NBChemistryOffline/?moduleId=9</td><td class="g">200</td><td>仍有目录 index，可正常打开</td></tr>
+<tr><td class="mono">/NBChemistryOffline/chemical/new?moduleId=9</td><td class="hl">404</td><td>旧深路径，本次已从 href 撤下</td></tr>
+<tr><td class="mono">/NBPhysicsOffline/console?moduleId=1</td><td class="hl">404</td><td>同上，物理侧同构</td></tr>
+<tr><td class="mono">/NBPhysicsOffline/?moduleId=1</td><td class="g">200</td><td>可正常打开</td></tr>
+<tr><td class="mono">/NBPhysicsOffline/physics/new?moduleId=1</td><td>301</td><td>被重定向（仍可用，但本批改动的描述写的是它）</td></tr>
+</table>
+
+<div class="sec">④ 404 页面不是白的：它加载了旧版化学配置</div>
+<div class="cols">
+  <div class="card hit">
+    <h3>404 回落页里搬出了什么</h3>
+    <p style="line-height:1.9">请求 <code>console</code> 得到的是项目自定义 404 页，其 <code>&lt;base href="/NBChemistryOffline/"&gt;</code>，并继续加载
+    <code>assets/nb-config.js?v=huaxue_v3.21.7-beta</code>、<code>nb-fixtures.js</code>、<code>show-hidden-equipment.js</code>、<code>webcomponents-bundle.js</code>。</p>
+    <p style="margin-top:8px">也就是说：<b>点进 console 会看到一屏能渲染的旧版化学界面</b>，但 HTTP 状态是 404，路由不是 console ——「看起来能用」比「明显打不开」更危险。</p>
+  </div>
+  <div class="card ok">
+    <h3>还缺的一步</h3>
+    <p style="line-height:1.9">① 若 console 已有实现，需要把它<b>构建进 Pages 产物</b>（或配 404→index 的 SPA 回落，让前端路由接管）；<br>
+    ② 若 console 尚未实现，主卡应暂时回退到 <code>/?moduleId=</code>，避免首屏第一张卡就是 404；<br>
+    ③ 同批的 desc 文案（「，chemical/new」「physics/new」）在线上仍是旧值，说明这次改动<b>只部分部署</b>。</p>
+  </div>
+</div>
+
+<div class="sec">⑤ 顺带修掉的一致性问题</div>
+<div class="flow">
+  <div class="step"><div class="n">描述风格</div><p>Chm 写「已开启器材选项」、Phy 写「没啥特殊的」——同为实验模块，一个有信息一个近乎占位。</p></div>
+  <div class="step"><div class="n">改为结构化</div><p>Phy 的「没啥特殊的」被替换为 <code>physics/new</code>：描述从情绪化占位变成<b>可追踪的路径事实</b>。</p></div>
+  <div class="step"><div class="n">路径不丢失</div><p>被撤下的深路径没有直接删掉，而是写入 desc，保留可发现性。</p></div>
+  <div class="step"><div class="n">参数不变</div><p>四条 href 的 <code>moduleId</code>（化学 9 / 物理 1）全部原样保留，只换路径段。</p></div>
+</div>
+
+<div class="foot">数据来源：提交 5bc751b 的 diff（<code>public/index.html</code>，4 个 hunk：@@ −1630 与 @@ −1647 各两段）· 线上核对：2026-11-16 对 <code>mc-lhz.github.io</code> 的 6 条路径实测状态码，及首页 HTML 中实际的 <code>data-href</code> 与 <code>card-desc</code> 取值。</div>
+</body>
+</html>

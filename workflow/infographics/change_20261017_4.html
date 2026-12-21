@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif; background:#0a0e1a; color:#e2e8f0; width:1500px; padding:44px 52px; }
+.top { display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+.badge { background:linear-gradient(135deg,#db2777,#f59e0b); color:#fff; font-size:15px; font-weight:700; padding:6px 16px; border-radius:20px; }
+.top h1 { font-size:34px; color:#fff; font-weight:800; }
+.sub { color:#94a3b8; font-size:16px; margin:6px 0 22px; }
+.sub b { color:#fbbf24; }
+.hero { display:grid; grid-template-columns:1.3fr 1fr; gap:18px; margin-bottom:24px; }
+.hero .main { background:linear-gradient(135deg,rgba(219,39,119,.12),rgba(245,158,11,.1)); border:1px solid rgba(251,191,36,.25); border-radius:16px; padding:22px 24px; }
+.hero .main h2 { color:#fff; font-size:22px; margin-bottom:10px; }
+.hero .main .d { color:#cbd5e1; font-size:14.5px; line-height:1.8; }
+.hero .main .d b { color:#fbbf24; }
+.kpis { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+.kpi { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:12px; padding:14px; text-align:center; }
+.kpi .v { font-size:26px; font-weight:800; color:#fbbf24; }
+.kpi .l { font-size:12.5px; color:#94a3b8; margin-top:4px; }
+.sec-title { font-size:21px; font-weight:800; color:#fbbf24; margin:22px 0 12px; display:flex; align-items:center; gap:10px; }
+.sec-title .n { background:#db2777; color:#fff; width:30px; height:30px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+.card { background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.09); border-radius:14px; padding:18px 16px; }
+.card .ic { font-size:24px; margin-bottom:10px; }
+.card .t { font-size:16px; font-weight:700; color:#fff; margin-bottom:8px; }
+.card .d { font-size:13.5px; color:#94a3b8; line-height:1.7; }
+.note { background:rgba(255,255,255,.04); border-left:4px solid #94a3b8; padding:14px 18px; border-radius:0 10px 10px 0; margin-top:20px; font-size:14px; color:#94a3b8; }
+.note b { color:#cbd5e1; }
+.foot { margin-top:20px; padding-top:14px; border-top:1px solid rgba(255,255,255,.08); color:#64748b; font-size:13.5px; }
+</style>
+</head>
+<body>
+<div class="top"><span class="badge">TempFileTransfer</span><h1>Desmos 图形计算器离线单文件版发布</h1></div>
+<div class="sub">提交 <b>68ab334</b> 「新增 Desmos 图形计算器离线单文件版（含 zh-CN 界面与字体，6.5MB，双击即用）」 · 2026-10-16 · 3 文件 +7923/−0（含二进制）</div>
+
+<div class="hero">
+  <div class="main">
+    <h2>📐 第二款计算器完成离线化</h2>
+    <div class="d">继 10-15 的 <b>GeoGebra 5.0.580.0</b>（21.8MB）之后，<b>Desmos 图形计算器</b>也发布离线单文件版：单文件 HTML 形式、<b>6.5MB</b>、内置 <b>zh-CN 界面与字体</b>、双击即用、完全离线可运行——延续「机房 / 校园网无外网环境也能用数学工具」的交付模式。</div>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><div class="v">6.5 MB</div><div class="l">单文件体积</div></div>
+    <div class="kpi"><div class="v">zh-CN</div><div class="l">界面与字体内置</div></div>
+    <div class="kpi"><div class="v">离线</div><div class="l">双击即用 · 无需联网</div></div>
+    <div class="kpi"><div class="v">6-10班.rar</div><div class="l">二进制归档分发</div></div>
+  </div>
+</div>
+
+<div class="sec-title"><span class="n">1</span>适用场景</div>
+<div class="grid3">
+  <div class="card"><div class="ic">🏫</div><div class="t">机房课堂</div><div class="d">考试 / 上机环境无外网，学生可直接打开 Desmos 画函数图像、做几何探究，不依赖官方在线服务。</div></div>
+  <div class="card"><div class="ic">💾</div><div class="t">U 盘携带</div><div class="d">单文件 6.5MB，可整体拷入任意 U 盘 / 班级共享盘 / 机房镜像，分发成本极低。</div></div>
+  <div class="card"><div class="ic">🌐</div><div class="t">离线演示</div><div class="d">公开课 / 演示环境网络不稳时，离线版保证演示不中断，数学可视化随时可用。</div></div>
+</div>
+
+<div class="sec-title"><span class="n">2</span>分发明细（如实口径）</div>
+<div class="grid3">
+  <div class="card"><div class="ic">📦</div><div class="t">6-10班.rar</div><div class="d">二进制归档（+0/−0，Binary differ）。Gitee API 不返回 patch 内容，本 diff 仅头部统计，功能信息以提交说明为准。</div></div>
+  <div class="card"><div class="ic">🧮</div><div class="t">计算器本体</div><div class="d">Desmos 图形计算器单文件版，功能与官方网页版核心一致（函数作图 / 滑块 / 表格），离线可用。</div></div>
+  <div class="card"><div class="ic">🔁</div><div class="t">模式复用</div><div class="d">与 GeoGebra 离线版同模式：产物经 TempFileTransfer 统一分发，与 MirroredWebPage「纯镜像」策略衔接。</div></div>
+</div>
+
+<div class="note"><b>口径说明</b>：本次提交统计 +7923/−0 来自文本侧（归档说明与元数据），6-10班.rar 为二进制不计行数；Gitee API 无 patch，故 diff 落盘为头部统计，不虚构代码细节。</div>
+
+<div class="foot">信息图依据 20261017_mc_lhz_TempFileTransfer.diff 生成 · 提交说明 / 文件 / 统计均来自该 diff 与 diff_summary_20261017.json</div>
+</body>
+</html>

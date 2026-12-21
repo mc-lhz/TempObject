@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;
+    background:radial-gradient(1000px 500px at 88% -10%,rgba(56,189,248,0.22),transparent 60%),
+    radial-gradient(900px 460px at -8% 112%,rgba(45,212,191,0.18),transparent 60%),
+    linear-gradient(160deg,#081018 0%,#0a1720 52%,#0e2130 100%);
+    color:#E8F2F6;min-height:100vh;padding:44px 52px}
+  .wrap{max-width:1396px;margin:0 auto}
+  .head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:26px}
+  .kicker{font-size:12px;letter-spacing:3px;color:#7FA3B4;margin-bottom:10px}
+  h1{font-size:35px;font-weight:900;background:linear-gradient(90deg,#fff,#A5E3F5);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{font-size:16.5px;color:#A6C6D4;margin-top:7px}
+  .date{font-size:13px;color:#7FA3B4}
+  .divider{height:1px;background:linear-gradient(90deg,rgba(56,189,248,0.6),rgba(45,212,191,0.12) 55%,transparent);margin-bottom:26px}
+  .badges{display:flex;gap:16px;margin-bottom:26px}
+  .badge{flex:1;border:1px solid rgba(255,255,255,0.09);background:rgba(255,255,255,0.045);border-radius:16px;padding:14px 20px}
+  .badge .lb{font-size:12px;color:#7FA3B4;letter-spacing:1.5px}
+  .badge .vl{font-size:26px;font-weight:900;margin-top:4px}
+  .badge .vl.cy{color:#38BDF8}.badge .vl.grn{color:#2DD4BF}.badge .vl.amb{color:#FBBF24}
+  .section{border:1px solid rgba(255,255,255,0.10);border-radius:20px;padding:24px 28px;margin-bottom:24px;
+    background:linear-gradient(180deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02))}
+  .stitle{font-size:16px;font-weight:800;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+  .stitle .bar{width:9px;height:22px;border-radius:5px;background:linear-gradient(180deg,#38BDF8,#2DD4BF)}
+  .stitle .no{font-size:11px;color:#5F8EA3;font-weight:700;letter-spacing:2px;margin-left:auto}
+  .pipeline{display:flex;align-items:stretch;gap:8px}
+  .pstep{flex:1;border-radius:14px;padding:16px 14px;background:rgba(0,0,0,0.25);border:1px solid rgba(255,255,255,0.09)}
+  .pstep .t{font-size:14.5px;font-weight:800;color:#fff;margin-bottom:5px}
+  .pstep .d{font-size:12px;color:#9FC0CD;line-height:1.5}
+  .pstep.hl{border-color:rgba(56,189,248,0.55);background:rgba(56,189,248,0.10)}
+  .pstep.hl2{border-color:rgba(45,212,191,0.55);background:rgba(45,212,191,0.08)}
+  .arrow{display:flex;align-items:center;color:#38BDF8;flex-shrink:0}
+  .grid2{display:flex;gap:22px}
+  .panel{flex:1;border:1px solid rgba(255,255,255,0.09);background:rgba(255,255,255,0.04);border-radius:18px;padding:20px 22px}
+  .pt{font-size:15px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+  .pt .bar{width:8px;height:20px;border-radius:4px;background:linear-gradient(180deg,#2DD4BF,#38BDF8)}
+  .row{display:flex;gap:10px;align-items:flex-start;padding:9px 0;font-size:13.5px;color:#D3E6EC;line-height:1.55}
+  .row .k{font-family:ui-monospace,Consolas,monospace;font-size:12px;font-weight:700;color:#7DD3FC;background:rgba(56,189,248,0.12);border-radius:7px;padding:3px 9px;white-space:nowrap;flex-shrink:0}
+  .row .v{color:#C4DEE9}
+  .probe{border:1px solid rgba(255,255,255,0.09);background:rgba(0,0,0,0.22);border-radius:14px;padding:14px 18px;margin-bottom:12px;display:flex;gap:14px;align-items:center}
+  .probe .ptag{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;letter-spacing:1px;flex-shrink:0;text-align:center;line-height:1.3}
+  .probe .ptag.probe{background:rgba(251,191,36,0.15);color:#FCD34D;border:1px solid rgba(251,191,36,0.4)}
+  .probe .ptag.real{background:rgba(45,212,191,0.15);color:#5EEAD4;border:1px solid rgba(45,212,191,0.4)}
+  .probe .pbody .pt{font-size:14.5px;font-weight:800;color:#fff}
+  .probe .pbody .pd{font-size:12.5px;color:#9FC0CD;margin-top:3px;line-height:1.5}
+  .probe .pstatus{margin-left:auto;font-size:12px;font-weight:800;color:#5EEAD4;background:rgba(45,212,191,0.12);border-radius:999px;padding:5px 14px;white-space:nowrap}
+  .foot{display:flex;justify-content:space-between;margin-top:6px;font-size:12.5px;color:#4E7A8C;letter-spacing:1px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div>
+      <div class="kicker">ENGINEERING LOG · 工程记录</div>
+      <h1>邮件反馈系统：探测 · 验证 · 接入自动化</h1>
+      <div class="sub">feedback.mclhz.de5.net · Cloudflare Worker 邮件反馈站</div>
+    </div>
+    <div style="text-align:right">
+      <div class="date">2026-10-05</div>
+    </div>
+  </div>
+  <div class="divider"></div>
+
+  <div class="badges">
+    <div class="badge"><div class="lb">真实反馈已送达</div><div class="vl grn">2 条</div></div>
+    <div class="badge"><div class="lb">接口契约项</div><div class="vl cy">5 项</div></div>
+    <div class="badge"><div class="lb">校验规则</div><div class="vl amb">2 条</div></div>
+    <div class="badge"><div class="lb">每日健康检查</div><div class="vl grn" style="font-size:20px">已接入</div></div>
+  </div>
+
+  <div class="section">
+    <div class="stitle"><span class="bar"></span>一条反馈的完整链路<span class="no">SYSTEM FLOW</span></div>
+    <div class="pipeline">
+      <div class="pstep"><div class="t">用户填写表单</div><div class="d">message / name / email / page<br>message 必填</div></div>
+      <div class="arrow"><svg width="20" height="14" viewBox="0 0 22 14"><path d="M1 7h18M14 1.5 20 7l-6 5.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="pstep hl"><div class="t">POST /api/feedback</div><div class="d">Cloudflare Worker 入口<br>JSON 请求，CORS 全放开</div></div>
+      <div class="arrow"><svg width="20" height="14" viewBox="0 0 22 14"><path d="M1 7h18M14 1.5 20 7l-6 5.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="pstep"><div class="t">服务端校验</div><div class="d">message 非空<br>email 格式合法 → 400 + 原因</div></div>
+      <div class="arrow"><svg width="20" height="14" viewBox="0 0 22 14"><path d="M1 7h18M14 1.5 20 7l-6 5.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="pstep hl2"><div class="t">发送邮件</div><div class="d">直达 minecraft_lhz@163.com<br>附带来源页面信息</div></div>
+      <div class="arrow"><svg width="20" height="14" viewBox="0 0 22 14"><path d="M1 7h18M14 1.5 20 7l-6 5.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="pstep hl"><div class="t">返回回执</div><div class="d">{ ok: true, id }<br>客户端收到确认</div></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="panel">
+      <div class="pt"><span class="bar"></span>接口契约实测</div>
+      <div class="row"><span class="k">POST</span><span class="v">/api/feedback — 唯一入口（JSON）</span></div>
+      <div class="row"><span class="k">400</span><span class="v">message 不能为空 / email 格式不正确</span></div>
+      <div class="row"><span class="k">OPTIONS</span><span class="v">204 · CORS *（跨域可用）</span></div>
+      <div class="row"><span class="k">GET /</span><span class="v">首页表单页（健康检查判据）</span></div>
+      <div class="row"><span class="k">管理</span><span class="v">无公开读取/管理 API（/api/admin 404）</span></div>
+    </div>
+    <div class="panel">
+      <div class="pt"><span class="bar"></span>两次真实反馈验证</div>
+      <div class="probe">
+        <div class="ptag probe">PROBE<br>探测</div>
+        <div class="pbody"><div class="pt">workflow-probe</div><div class="pd">自动化系统接入探测 · probe@example.com</div></div>
+        <div class="pstatus">已送达</div>
+      </div>
+      <div class="probe">
+        <div class="ptag real">BUG<br>反馈</div>
+        <div class="pbody"><div class="pt">GitHub 限流问题反馈</div><div class="pd">反馈「获取失败」问题并收集修复结论</div></div>
+        <div class="pstatus">已送达</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="stitle"><span class="bar"></span>接入每日自动化（健康检查）<span class="no">WORKFLOW</span></div>
+    <div class="pipeline">
+      <div class="pstep"><div class="t">每日 GET 首页</div><div class="d">feedback.mclhz.de5.net<br>HTTP 200 且含表单标记</div></div>
+      <div class="arrow"><svg width="20" height="14" viewBox="0 0 22 14"><path d="M1 7h18M14 1.5 20 7l-6 5.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="pstep hl"><div class="t">判定在线/离线</div><div class="d">在线 → 正常；离线 → 记录原因</div></div>
+      <div class="arrow"><svg width="20" height="14" viewBox="0 0 22 14"><path d="M1 7h18M14 1.5 20 7l-6 5.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="pstep"><div class="t">写入三处</div><div class="d">记录正文一行 · run_status.feedback<br>每日汇总输出</div></div>
+      <div class="arrow"><svg width="20" height="14" viewBox="0 0 22 14"><path d="M1 7h18M14 1.5 20 7l-6 5.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="pstep hl2"><div class="t">随每日记录发布</div><div class="d">次日 04:00 自动巡检<br>离线特别提示</div></div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>2026-10-05 · 由每日自动化通读工作日志生成 · 全部信息来自真实接口探测</span>
+    <span>591IQ · DAILY MONITOR</span>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1500px; background: #fbf7ff; color: #241a33; font-family: "Noto Sans SC","PingFang SC",sans-serif; padding: 46px 54px 50px; }
+  .kicker { font-size: 13px; letter-spacing: 3px; color: #7c3aed; font-weight: 700; }
+  h1 { font-size: 40px; line-height: 1.28; margin: 12px 0 8px; font-weight: 800; }
+  h1 span { color: #7c3aed; }
+  .sub { font-size: 15px; color: #6b7280; line-height: 1.7; }
+  .kpis { display: flex; gap: 16px; margin: 26px 0 28px; }
+  .kpi { flex: 1; background: #fff; border: 1px solid #e9d8ff; border-radius: 12px; padding: 16px 18px; border-left: 4px solid #8b5cf6; }
+  .kpi b { display: block; font-size: 27px; color: #6d28d9; font-weight: 800; }
+  .kpi small { font-size: 12px; color: #7c6f8f; }
+  .cols { display: flex; gap: 18px; margin-bottom: 22px; }
+  .col { flex: 1; background: #fff; border: 1px solid #ede9fe; border-radius: 14px; padding: 20px 22px; }
+  .col h2 { font-size: 16px; margin-bottom: 12px; padding-bottom: 9px; border-bottom: 1px dashed #ddd6fe; }
+  .col.rm h2 { color: #b91c1c; }
+  .col.add h2 { color: #6d28d9; }
+  .col .filelist { font-family: "JetBrains Mono",monospace; font-size: 12.5px; line-height: 2.05; }
+  .col.rm .filelist { color: #b91c1c; }
+  .col.add .filelist { color: #4c1d95; }
+  .col .num { color: #9ca3af; font-size: 11.5px; font-family: inherit; }
+  .reason { margin-top: 12px; font-size: 12.5px; line-height: 1.7; color: #6b7280; background: #f9fafb; border-radius: 8px; padding: 10px 12px; }
+  .band { background: #fff; border: 1px solid #ede9fe; border-radius: 14px; padding: 22px 24px; margin-bottom: 20px; }
+  .band h3 { font-size: 17px; color: #5b21b6; margin-bottom: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: #f3e8ff; color: #5b21b6; text-align: left; padding: 9px 11px; border: 1px solid #ede9fe; }
+  td { padding: 9px 11px; border: 1px solid #f1ecfb; color: #374151; line-height: 1.6; vertical-align: top; }
+  td b { color: #241a33; }
+  code { font-family: "JetBrains Mono",monospace; font-size: 12px; color: #6d28d9; background: #f5f3ff; padding: 1px 5px; border-radius: 4px; }
+  .flow { display: flex; gap: 10px; align-items: center; margin-top: 4px; }
+  .step { flex: 1; background: #faf5ff; border: 1px solid #e9d8ff; border-radius: 10px; padding: 13px 14px; }
+  .step .n { font-size: 11px; color: #a78bfa; font-weight: 700; letter-spacing: 1px; }
+  .step .t { font-size: 13.5px; font-weight: 700; color: #4c1d95; margin: 5px 0 6px; }
+  .step p { font-size: 12px; line-height: 1.6; color: #5b5568; }
+  .ar { color: #c4b5fd; font-size: 20px; font-weight: 700; }
+  .warn { background: #fff1f2; border: 1px solid #fecdd3; border-left: 4px solid #e11d48; border-radius: 10px; padding: 16px 18px; font-size: 13px; line-height: 1.75; color: #881337; margin-bottom: 20px; }
+  .warn b { color: #9f1239; }
+  .fix { background: #f0f9ff; border: 1px solid #bae6fd; border-left: 4px solid #0284c7; border-radius: 10px; padding: 16px 18px; font-size: 13px; line-height: 1.75; color: #0c4a6e; }
+  .fix b { color: #075985; }
+</style>
+</head>
+<body>
+  <div class="kicker">Repo Change · 2026-12-07 · No.3</div>
+  <h1>把「假后端」从源码里搬出去：<br>mock 变成一次 <span>构建期注入</span></h1>
+  <p class="sub">mc-lhz/XMYZStudentVue · 提交 279cbee · 7 个文件 +520 / −109（净 +411）· 补记此前未收录的提交内容</p>
+
+  <div class="kpis">
+    <div class="kpi"><b>−86</b><small>行：被删掉的源码内适配器</small></div>
+    <div class="kpi"><b>+454</b><small>行：外部注入脚本 __dev-auth.js</small></div>
+    <div class="kpi"><b>+45</b><small>行：注入器 inject.sh</small></div>
+    <div class="kpi"><b>0</b><small>处业务源码被改动</small></div>
+  </div>
+
+  <div class="cols">
+    <div class="col rm">
+      <h2>上一版的做法：在 src 里造数据</h2>
+      <ul class="filelist">
+        <li>src/utils/mockAdapter.js <span class="num">删除 · 86 行</span></li>
+        <li>.env.mock <span class="num">删除 · VITE_ENABLE_MOCK=true</span></li>
+        <li>src/utils/http.js <span class="num">−8 行：拆掉适配器接线</span></li>
+        <li>deploy-pages.yml <span class="num">去掉 --mode mock</span></li>
+      </ul>
+      <p class="reason">问题不在于「能不能跑」，而在于这套逻辑长在业务代码里：每个 axios 实例都要记得接一次适配器，发布出去的是「打过补丁的应用」。</p>
+    </div>
+    <div class="col add">
+      <h2>现在的做法：构建完再注入</h2>
+      <ul class="filelist">
+        <li>scripts/inject/__dev-auth.js <span class="num">新增 · 454 行</span></li>
+        <li>scripts/inject/inject.sh <span class="num">新增 · 45 行</span></li>
+        <li>deploy-pages.yml <span class="num">新增 Inject 步骤</span></li>
+        <li>GitHub-Pages部署说明.md <span class="num">改写说明</span></li>
+      </ul>
+      <p class="reason">源码保持原样，构建产物 dist/index.html 里多一段外部脚本：拦截 api.xmyzstudent.com 的 XHR/fetch，返回录制的上游真实数据，顺带注入登录态。</p>
+    </div>
+  </div>
+
+  <div class="band">
+    <h3>一次构建里，注入发生在哪一步</h3>
+    <div class="flow">
+      <div class="step"><div class="n">STEP 1</div><div class="t">npm run build</div><p>只带 <code>--base</code> 覆盖子路径，不再传 <code>--mode mock</code>；路由用 BASE_URL，源码无需改。</p></div>
+      <div class="ar">→</div>
+      <div class="step"><div class="n">STEP 2</div><div class="t">inject.sh dist</div><p>把 __dev-auth.js 写进 dist 并在 index.html 里挂上引用，参数带上 Pages 的 BASE_PATH。</p></div>
+      <div class="ar">→</div>
+      <div class="step"><div class="n">STEP 3</div><div class="t">复制 404.html</div><p>复制的是「已注入」的 index.html，深链回落时同样带着 mock 层。</p></div>
+      <div class="ar">→</div>
+      <div class="step"><div class="n">STEP 4</div><div class="t">上传 Pages</div><p>静态站点直接可用：44 个路由无需后端，管理页也能进。</p></div>
+    </div>
+  </div>
+
+  <div class="band">
+    <h3>为什么非要注入，不能留一个「开关」</h3>
+    <table>
+      <tr><th style="width:20%">约束</th><th>事实</th></tr>
+      <tr><td><b>托管形态</b></td><td>GitHub Pages 是纯静态，没有 Node/PHP 进程，任何接口都要在前端伪造</td></tr>
+      <tr><td><b>跨域</b></td><td>真实后端 api.xmyzstudent.com 会拒绝来自 mc-lhz.github.io 的跨域请求，不能真连线</td></tr>
+      <tr><td><b>代码纯净</b></td><td>mock 若留在 src，等于把「演示态」编进业务包；抽到 scripts/ 后，删掉注入步骤即可回到真实接口</td></tr>
+      <tr><td><b>可复现</b></td><td>注入脚本是仓库内的文件，CI 每次构建执行同一条命令，不依赖某台机器上的临时改动</td></tr>
+    </table>
+  </div>
+
+  <div class="warn">
+    <b>风险没有消失，只是换了位置。</b>__dev-auth.js 会写入本地会话，让 isLoggedIn 与 canManage 系列判为真，并放行约 49 条管理路由、屏蔽 token 过期事件。它现在仍然跟着生产 Pages 站点一起发布——也就是说，线上的「已登录」是脚本编出来的，任何人打开都能看到管理界面。演示站点与可对外站点，必须先划清边界。
+  </div>
+
+  <div class="fix">
+    <b>一处必要的勘误：</b>上期正文把「5 文件 +112/−5、新增 mockAdapter」记在 279cbee 名下，实际那是它的上一个提交 15151b7（feat(pages): add front-end mock layer）。按本次 .patch 还原，279cbee 是<b>反向操作</b>：删掉适配器、改用外部注入，7 文件 +520/−109。本期按真实内容重写，避免把「加 mock」与「撤 mock」记成同一件事。
+  </div>
+</body>
+</html>

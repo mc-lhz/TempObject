@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>XMYZStudentTally · 登录体系与数据同步</title>
+<style>
+  :root{--bg:#0a0f1e;--card:#121a30;--line:#243152;--c1:#38bdf8;--c2:#818cf8;--c3:#34d399;--c4:#fbbf24;--c5:#f87171;--txt:#e6ecf7;--dim:#8b96b8;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--txt);font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;width:1500px;padding:46px 54px 54px;}
+  .hero{border:1px solid var(--line);border-radius:20px;padding:32px 42px;background:radial-gradient(1200px 400px at 80% -20%,rgba(52,211,153,.13),transparent 55%),linear-gradient(135deg,#131c38,#0c1428);position:relative;overflow:hidden;}
+  .hero::after{content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;background:radial-gradient(circle,rgba(56,189,248,.12),transparent 70%);}
+  .tag{display:inline-block;font-size:13px;letter-spacing:2px;color:var(--c3);border:1px solid rgba(52,211,153,.4);padding:4px 14px;border-radius:999px;margin-bottom:14px;}
+  h1{font-size:36px;font-weight:800;line-height:1.28;background:linear-gradient(90deg,#fff,#6ee7b7,#7dd3fc);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .sub{margin-top:10px;color:var(--dim);font-size:14.5px;line-height:1.7;}
+  .sub b{color:var(--txt);}
+  .badges{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;}
+  .bd{font-size:13px;padding:6px 14px;border-radius:8px;border:1px solid var(--line);}
+  .bd.commit{font-family:ui-monospace,Consolas,monospace;color:var(--c2);}
+  .bd b{color:var(--c3);} .bd.red b{color:var(--c5);}
+  .sec{margin-top:32px;}
+  .sec-t{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:700;}
+  .sec-t .n{width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:#0a0f1e;}
+  .n1{background:var(--c1);}.n2{background:var(--c2);}.n3{background:var(--c3);}.n4{background:var(--c4);}
+  .sec-t .bar{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent);}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px;}
+  .card{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:20px 22px;}
+  .card .ic{font-size:24px;margin-bottom:8px;}
+  .card .h{font-size:15.5px;font-weight:700;margin-bottom:8px;}
+  .card p{font-size:13px;color:var(--dim);line-height:1.8;}
+  .card p b{color:var(--txt);}
+  .card code{background:#0d1526;color:#93c5fd;padding:1px 6px;border-radius:5px;font-size:12px;font-family:ui-monospace,Consolas,monospace;}
+  .card li{font-size:13px;color:var(--dim);line-height:1.8;padding:4px 0;border-bottom:1px dashed rgba(36,49,82,.6);list-style:none;}
+  .card li:last-child{border-bottom:none;}
+  .card li b{color:var(--txt);}
+  .flow{display:flex;align-items:center;gap:8px;margin-top:14px;flex-wrap:wrap;}
+  .fnode{border:1px solid var(--line);background:#16203f;border-radius:10px;padding:8px 14px;font-size:12.5px;color:var(--txt);}
+  .fnode b{color:var(--c1);}
+  .farrow{color:var(--c4);font-size:16px;}
+  .note{margin-top:14px;border-left:4px solid var(--c4);background:rgba(251,191,36,.08);border-radius:0 12px 12px 0;padding:14px 20px;font-size:13.5px;color:var(--dim);line-height:1.85;}
+  .note b{color:var(--txt);}
+  .note.warn{border-left-color:var(--c5);background:rgba(248,113,113,.08);}
+  table{width:100%;border-collapse:collapse;margin-top:14px;font-size:13px;}
+  th{background:#16203f;color:var(--c1);padding:9px 12px;border:1px solid var(--line);text-align:left;font-weight:700;}
+  td{padding:8px 12px;border:1px solid var(--line);line-height:1.7;color:var(--dim);vertical-align:top;}
+  td b{color:var(--txt);}
+  td.cnt{text-align:center;font-weight:700;}
+  .up{color:var(--c5);font-weight:700;}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <span class="tag">GITEE · 功能新增 + 数据同步</span>
+  <h1>XMYZStudentTally · 登录体系合入与投票数据同步</h1>
+  <div class="sub">mc_lhz/XMYZStudentTally · 提交 <b>54956cf</b>「hy3：同步本地文件夹内容（含 tally.json 修改与班级座号姓名.py）」（2026-10-11）—— 本地 L 版基座合入 trae 分支登录体系 + 现场投票数据同步 + 2 处工程修复</div>
+  <div class="badges">
+    <span class="bd commit">54956cf</span>
+    <span class="bd">4 files</span>
+    <span class="bd">+401</span>
+    <span class="bd red">−9</span>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="sec-t"><span class="n n1">1</span>新增登录体系（app.py · 合入 trae/agent-5TJPoO 分支 auth 模块）<span class="bar"></span></div>
+  <div class="flow">
+    <div class="fnode">POST <b>/api/v2/auth/login</b><br>admin / admin123（env 可覆盖）</div>
+    <span class="farrow">→</span>
+    <div class="fnode"><b>issueSessionToken()</b><br>secrets.token_hex(24)</div>
+    <span class="farrow">→</span>
+    <div class="fnode">内存会话 <b>7 天有效</b><br>{token, user, expiresAt, campusInfo}</div>
+    <span class="farrow">→</span>
+    <div class="fnode">GET <b>/api/v2/permissions/my</b><br>10 项管理员权限集</div>
+  </div>
+  <div class="grid3" style="margin-top:16px;">
+    <div class="card"><div class="ic">🔐</div><div class="h" style="color:var(--c1);">resolveToken 三级校验</div><p>dev token（<code>__dev-auth.js</code> 注入的 <code>dev-local-token</code>，兼容前端镜像）→ 严格固定 token（<code>TALLY_AUTH_TOKEN</code> / --token）→ 内存会话 token（7 天）。任意一级通过即放行。</p></div>
+    <div class="card"><div class="ic">💾</div><div class="h" style="color:var(--c2);">会话不落盘</div><p>用户与会话<b>全部放内存</b>，不写 tally.json（本地工具性质，重启后重新登录即可）；管理员账号用环境变量 <code>TALLY_ADMIN_USER/PASS</code> 配置，默认 admin/admin123。</p></div>
+    <div class="card"><div class="ic">🚫</div><div class="h" style="color:var(--c3);">校园网登录不支持</div><p><code>loginType == "campus"</code> 直接返回「校园网登录暂不支持，请使用普通账号登录」—— 与 trae 版口径一致，只保留本地管理员账号。</p></div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="sec-t"><span class="n n2">2</span>tally.json 数据同步（+237/−7）<span class="bar"></span></div>
+  <table>
+    <tr><th style="width:26%;">字段</th><th style="width:20%;">旧值</th><th style="width:20%;">新值</th><th>说明</th></tr>
+    <tr><td><b>nextRecordId</b></td><td>19</td><td class="up">42</td><td>投票记录自增指针推进（本地新增 20+ 条记录后）</td></tr>
+    <tr><td><b>活动 updatedAt</b></td><td>2026-09-06</td><td class="up">2026-09-17 17:08</td><td>主席竞选活动最后更新时刻同步</td></tr>
+    <tr><td><b>刘希瑞 voteCount</b></td><td>220</td><td class="up">225</td><td>新增 5 票（records id 19-23，delta=1）</td></tr>
+    <tr><td><b>魏奕涵 voteCount</b></td><td>544</td><td class="up">554</td><td>新增 10 票（records id 24-25，delta=5×2）</td></tr>
+    <tr><td><b>李瑞霖 voteCount</b></td><td>551</td><td class="up">1,145,975</td><td><b>⚠️ 异常值</b>：疑似测试/注入数据，需人工核查</td></tr>
+    <tr><td><b>方奕尘 voteCount</b></td><td>324</td><td class="up">349</td><td>新增 25 票</td></tr>
+    <tr><td><b>肖以晨 voteCount</b></td><td>799</td><td class="up">10,888</td><td><b>⚠️ 异常值</b>：新增 records 28-35 等（delta=10×10+），同样需核查</td></tr>
+  </table>
+  <div class="note warn"><b>数据健康提示：</b>李瑞霖（551→1145975）与肖以晨（799→10888）的票数出现数量级跳变，明显超出正常投票增量 —— 疑似存在刷票/异常写入，建议核对源站 tally 数据与 records 审计日志（<code>undone</code> 不可变审计字段可用于回溯）。</div>
+</div>
+
+<div class="sec">
+  <div class="sec-t"><span class="n n3">3</span>班级座号姓名.py（新增 +30）<span class="bar"></span></div>
+  <div class="grid3">
+    <div class="card"><div class="ic">1️⃣</div><div class="h" style="color:var(--c1);">#1 整除统计</div><p>输出 900-1000 中所有能被 5 整除的偶数，并统计个数（循环 + 双条件判断）。</p></div>
+    <div class="card"><div class="ic">2️⃣</div><div class="h" style="color:var(--c2);">#2 约数统计</div><p>输入整数 n，输出该数所有约数（因数）并统计个数（<code>for i in range(1, n+1)</code>）。</p></div>
+    <div class="card"><div class="ic">3️⃣</div><div class="h" style="color:var(--c3);">#3 质数判断</div><p>输入正整数判断质数/合数（提示统计因数个数；<code>while isPrime</code> + <code>i*i &gt; n</code> 提前终止优化）。</p></div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="sec-t"><span class="n n4">4</span>工程修复 + 三源合并说明<span class="bar"></span></div>
+  <div class="grid2">
+    <div class="card"><div class="ic">🐛</div><div class="h" style="color:var(--c4);">Werkzeug reloader 泄漏修复</div><p>app.py main() 主动清理 <code>WERKZEUG_RUN_MAIN</code> / <code>WERKZEUG_SERVER_FD</code> 环境变量 + <code>use_reloader=False</code> —— 修复 reloader 子进程误复用旧 socket fd（<b>WinError 10038</b>），强制全新绑定。</p></div>
+    <div class="card"><div class="ic">🧬</div><div class="h" style="color:var(--c2);">三源合并取舍</div><p>① 基座 = 本地 L 版（meta 计数器 / 原子落盘 / WS 广播 / undone 审计，tally.json 结构不变）；② 合入 trae 分支登录体系（SQLite 方案<b>未采用</b>，保留 json 存储）；③ flask-tally D 版 170 文件整站镜像<b>不采纳</b>。</p></div>
+  </div>
+  <div class="note"><b>总体评价：</b>本次是「功能合入 + 数据同步 + 小修」三合一 —— 登录体系补上了大屏投票工具的管理侧能力，tally.json 把现场投票推进到 09-17 状态；两处异常票数需要关注，但记录审计字段（id/delta/createdAt/undone）完整，可回溯。</div>
+</div>
+
+</body></html>

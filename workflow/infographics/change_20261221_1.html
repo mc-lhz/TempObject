@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1500px; background: #0b1220; color: #e2e8f0;
+    font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+    padding: 46px 54px 52px;
+    background-image: radial-gradient(900px 420px at 88% -8%, rgba(56,189,248,.18), transparent 70%),
+                      radial-gradient(700px 380px at 4% 104%, rgba(16,185,129,.14), transparent 72%);
+  }
+  .tag { display: inline-block; font-size: 13px; letter-spacing: .16em; color: #38bdf8;
+         border: 1px solid rgba(56,189,248,.45); border-radius: 999px; padding: 5px 14px; }
+  h1 { font-size: 46px; line-height: 1.16; margin: 18px 0 10px; letter-spacing: .01em; }
+  h1 em { font-style: normal; color: #38bdf8; }
+  .sub { font-size: 16.5px; color: #94a3b8; line-height: 1.7; max-width: 1180px; }
+  .rule { height: 1px; background: linear-gradient(90deg, rgba(56,189,248,.75), rgba(56,189,248,0)); margin: 26px 0 24px; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .kpi { background: rgba(148,163,184,.07); border: 1px solid rgba(148,163,184,.16);
+         border-radius: 14px; padding: 18px 20px; }
+  .kpi .n { font-size: 40px; font-weight: 700; letter-spacing: -.02em; }
+  .kpi .n small { font-size: 16px; font-weight: 500; color: #94a3b8; margin-left: 4px; }
+  .kpi .l { font-size: 13.5px; color: #94a3b8; margin-top: 6px; }
+  .blue .n { color: #38bdf8; } .green .n { color: #34d399; } .amber .n { color: #fbbf24; } .slate .n { color: #cbd5e1; }
+  .cols { display: grid; grid-template-columns: 1.15fr .85fr; gap: 22px; margin-top: 24px; }
+  .card { background: rgba(15,23,42,.72); border: 1px solid rgba(148,163,184,.16);
+          border-radius: 16px; padding: 20px 22px; }
+  .card h2 { font-size: 19px; margin-bottom: 14px; color: #f1f5f9; }
+  .card h2 span { color: #38bdf8; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid rgba(148,163,184,.13); vertical-align: top; }
+  th { color: #7dd3fc; font-weight: 600; font-size: 12.5px; letter-spacing: .04em; }
+  td.mono { font-family: "SFMono-Regular", Menlo, monospace; font-size: 12.5px; color: #cbd5e1; }
+  .del { color: #f87171; } .keep { color: #34d399; }
+  .pill { display: inline-block; font-size: 11.5px; padding: 2px 8px; border-radius: 999px;
+          background: rgba(56,189,248,.14); color: #7dd3fc; border: 1px solid rgba(56,189,248,.3); }
+  .gitee td { font-size: 13px; }
+  .note { margin-top: 22px; font-size: 13px; color: #94a3b8; line-height: 1.8;
+          border-left: 3px solid rgba(56,189,248,.6); padding-left: 14px; }
+  .foot { margin-top: 20px; font-size: 12.5px; color: #64748b; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+  <span class="tag">WEEKLY REPO REVIEW · 2026-12-21 · 第 6 期</span>
+  <h1>7 条报警，<em>4 件实事</em></h1>
+  <p class="sub">GitHub 侧五仓在 13 天里连成三条线：一所中学的三维重建、两支 2016–2018 年的教学软件被重新点亮、一支屏幕笔被 Python 重写。
+     Gitee 侧本期 API 被限流堵死，改用网页摘要逐仓核对后判定空窗。</p>
+  <div class="rule"></div>
+
+  <div class="kpis">
+    <div class="kpi blue"><div class="n">4<small>项</small></div><div class="l">审校后保留的真变化</div></div>
+    <div class="kpi green"><div class="n">14<small>次</small></div><div class="l">收录提交（含上期边界补记 2 次）</div></div>
+    <div class="kpi amber"><div class="n">+24,146<small>行</small></div><div class="l">四仓末次提交新增行合计</div></div>
+    <div class="kpi slate"><div class="n">0<small>项</small></div><div class="l">Gitee 本期变化（逐仓核实）</div></div>
+  </div>
+
+  <div class="cols">
+    <div class="card">
+      <h2>报警 → 实事：<span>三条剔除，各有硬证据</span></h2>
+      <table>
+        <tr><th style="width:26%">原始报警</th><th style="width:30%">判定依据</th><th>结论</th></tr>
+        <tr>
+          <td>mc-lhz/MikuSB<br><span class="mono">push@2026-11-12</span></td>
+          <td>头部提交 <span class="mono">148446b</span>「chore(release): 6.2.3」时间 2026-11-12T17:18:25Z，早于本周窗口 5 周</td>
+          <td class="del">剔除（旧提交回填）</td>
+        </tr>
+        <tr>
+          <td>mc-lhz/XMYZStudentVue<br><span class="mono">push@12-13T14:39:23Z</span></td>
+          <td>该键与上期已发布键只差 1 秒（…23Z vs …24Z），头部仍是 <span class="mono">9e09ff8</span>＋<span class="mono">14de7bc</span></td>
+          <td class="del">剔除（时间戳漂移）</td>
+        </tr>
+        <tr>
+          <td>mc-lhz/XMYZStudent<br><span class="mono">meta@language</span></td>
+          <td>网页降级档不返回 language，基线里的语言字段被置空，非仓库真实变更</td>
+          <td class="del">剔除（字段缺失）</td>
+        </tr>
+        <tr>
+          <td>其余 4 项</td>
+          <td>ungh.cc 全量 55 仓交叉核对，pushedAt 落在窗口内的恰好是这 4 个</td>
+          <td class="keep">保留</td>
+        </tr>
+      </table>
+      <div class="note">本周仍处 GitHub 匿名 API 限流窗口（core 配额为 0），仓库列表与提交全靠网页降级档；
+        因此所有时间戳都必须以「分支级提交流 + 头部 sha」反证，不能只看仓库 pushed_at。</div>
+    </div>
+
+    <div class="card">
+      <h2>Gitee：<span>API 被墙，改走网页摘要</span></h2>
+      <table class="gitee">
+        <tr><th>仓库</th><th>Last Updated</th></tr>
+        <tr><td>TempFileTransfer</td><td class="mono">2026-12-13</td></tr>
+        <tr><td>xysu2026</td><td class="mono">2026-10-27</td></tr>
+        <tr><td>2026_129</td><td class="mono">2026-10-03</td></tr>
+        <tr><td>aitest-using-xmyzstudent</td><td class="mono">2026-10-01</td></tr>
+        <tr><td>ayes2026 / remote-connecter-installer</td><td class="mono">2026-09-13 / 09-05</td></tr>
+        <tr><td>file-storage / ycopy / bilimusic</td><td class="mono">2026-07-16 / 09-17 / 2025-09-27</td></tr>
+      </table>
+      <div class="note" style="border-left-color:#fbbf24">
+        <span style="color:#fbbf24">API 状态</span>：<span class="mono">403 Forbidden (Rate Limit Exceeded)</span>，
+        匿名配额耗尽且提交页已改为登录可见。9 个仓库的网页摘要日期均 ≤ 12-13，
+        与 12-14 基线一致 → <b>本期 Gitee 无变化</b>；基线原样保留，若下周恢复则一并补记。
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:22px">
+    <h2>四件实事：<span>一条校园线，两条逆向线</span></h2>
+    <table>
+      <tr><th style="width:15%">仓库</th><th style="width:9%">类别</th><th style="width:24%">末次提交</th>
+          <th style="width:14%">末次规模</th><th>一句话</th></tr>
+      <tr><td><b>mc-lhz/XMYZ</b></td><td><span class="pill">推送</span></td>
+          <td>feat: 新增厦门一中思明校区三维校园漫游（<span class="mono">eb1aca3</span>）</td>
+          <td>25 文件 +10,328</td>
+          <td>857 行单文件页面装下 95 栋楼、2,221 棵树，35 项 Playwright 全绿</td></tr>
+      <tr><td><b>mc-lhz/WpsHelper</b></td><td><span class="pill">推送</span></td>
+          <td>merge: 合并阶段 1–7 逆向分析与 Python 屏幕笔（<span class="mono">8769520</span>）</td>
+          <td>78 文件 +4,925</td>
+          <td>58,950 条导出建索引，再用 1,748 行 Python 复刻原版侧栏</td></tr>
+      <tr><td><b>mc-lhz/StudentMain</b></td><td><span class="pill">推送</span></td>
+          <td>[阶段5] 原版教师端发现并列出学生端（<span class="mono">6647e22</span>）</td>
+          <td>57 文件 +8,302/−275</td>
+          <td>UDP 4705 发现 + 5512 登录，2016 年的极域课堂跑通端到端</td></tr>
+      <tr><td><b>mc-lhz/LanClt</b></td><td><span class="pill">推送</span></td>
+          <td>Add native LanCap32 screen transport（<span class="mono">2df2cd4</span>）</td>
+          <td>7 文件 +591/−72</td>
+          <td>画面交还给 LanCap32 原生管道，127.0.0.1 的 10049 被 127.0.0.2 绕开</td></tr>
+    </table>
+  </div>
+
+  <div class="foot">
+    <span>数据源：GitHub 网页降级档（Atom + commit.patch）· ungh.cc 交叉校验 · Gitee 网页摘要</span>
+    <span>仓库 64（GH 55 / Gitee 9）· Star 12 · Fork 5</span>
+  </div>
+</body>
+</html>

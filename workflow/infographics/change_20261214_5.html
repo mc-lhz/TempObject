@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1500px; background: #f5f3ff; color: #2b2350; font-family: "Noto Sans CJK SC","Noto Sans SC",sans-serif; padding: 44px 52px 46px; }
+  .kicker { font-size: 13px; letter-spacing: 3px; color: #6d28d9; }
+  h1 { font-size: 40px; line-height: 1.24; margin: 10px 0 8px; font-weight: 800; color: #241b4d; }
+  h1 span { color: #7c3aed; }
+  .sub { font-size: 15px; color: #5b5478; line-height: 1.75; }
+  .kpis { display: flex; gap: 14px; margin: 24px 0 22px; }
+  .kpi { flex: 1; background: #fff; border: 1px solid #ddd6fe; border-top: 3px solid #7c3aed; border-radius: 10px; padding: 14px 18px; }
+  .kpi b { display: block; font-size: 28px; color: #6d28d9; font-weight: 800; }
+  .kpi small { font-size: 12px; color: #6b6489; }
+  .band { background: #fff; border: 1px solid #e4defc; border-radius: 12px; padding: 20px 22px; margin-bottom: 18px; }
+  .band h2 { font-size: 17px; color: #6d28d9; margin-bottom: 4px; }
+  .band h2 em { font-style: normal; font-size: 12.5px; color: #8b84a6; font-weight: 400; margin-left: 10px; }
+  .layers { display: flex; gap: 16px; margin-top: 14px; }
+  .ly { flex: 1; border-radius: 10px; padding: 15px 17px; }
+  .ly.a { background: #fdf2ff; border: 1px solid #f0c9f5; border-left: 3px solid #c026d3; }
+  .ly.b { background: #fff7ed; border: 1px solid #fed7aa; border-left: 3px solid #ea580c; }
+  .ly h3 { font-size: 14px; margin-bottom: 6px; }
+  .ly.a h3 { color: #a21caf; }
+  .ly.b h3 { color: #c2410c; }
+  .ly p { font-size: 12.6px; color: #4a4468; line-height: 1.68; }
+  .ly code { font-family: monospace; font-size: 11.8px; background: #f3e8ff; color: #7c3aed; border-radius: 4px; padding: 1px 5px; }
+  .ly.b code { background: #ffedd5; color: #c2410c; }
+  .flow { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+  .step { flex: 1; background: #f7f5ff; border: 1px solid #e4defc; border-radius: 9px; padding: 12px 13px; }
+  .step .no { font-family: monospace; font-size: 11px; color: #7c3aed; }
+  .step b { display: block; font-size: 13px; color: #241b4d; margin: 3px 0 5px; }
+  .step span { font-size: 12px; color: #625b80; line-height: 1.55; }
+  .step.arrow { flex: 0 0 26px; border: 0; background: transparent; color: #7c3aed; font-size: 17px; text-align: center; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.8px; margin-top: 10px; }
+  th { background: #f3e8ff; color: #6d28d9; font-weight: 600; padding: 8px 10px; text-align: left; border: 1px solid #e4defc; }
+  td { padding: 8px 10px; border: 1px solid #ece7fb; color: #4a4468; line-height: 1.55; vertical-align: top; }
+  td.m { font-family: monospace; color: #6d28d9; font-size: 12.2px; }
+  .ok { display: flex; gap: 12px; margin-top: 8px; }
+  .ok div { flex: 1; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 9px; padding: 12px 14px; }
+  .ok b { display: block; font-size: 17px; color: #15803d; font-family: monospace; }
+  .ok small { font-size: 11.5px; color: #4d7c5f; }
+  .blue { background: #eff6ff; border: 1px solid #bfdbfe; border-left: 3px solid #2563eb; border-radius: 10px; padding: 14px 16px; }
+  .blue b { color: #1d4ed8; font-size: 13px; }
+  .blue p { font-size: 12.6px; color: #33507a; line-height: 1.7; margin-top: 5px; }
+  .note { font-size: 12px; color: #7d7796; line-height: 1.7; margin-top: 14px; border-top: 1px dashed #d7cff0; padding-top: 12px; }
+</style>
+</head>
+<body>
+  <div class="kicker">CROSS-REPO FIX · XMYZStudentVue + XMYZStudent</div>
+  <h1>302 与 528：一次 beautify 留下的<span>括号债</span></h1>
+  <div class="sub">源码侧 <b>9e09ff8</b> + <b>14de7bc</b>（12-13 04:07Z）· 构建产物侧 <b>cd0a20f</b>（12-13 14:50Z / gh-pages）· 两个仓库先后按同一标准结清</div>
+
+  <div class="kpis">
+    <div class="kpi"><b>302</b><small>源码里被吞掉 <code>{</code> 的 at-rule 声明行</small></div>
+    <div class="kpi"><b>528</b><small>产物里同样缺括号的位置（72 个 CSS）</small></div>
+    <div class="kpi"><b>3 → 0</b><small>PostCSS 报错数（全站 76 个 CSS 解析）</small></div>
+    <div class="kpi"><b>0</b><small>除补括号外，样式内容逐字节未变</small></div>
+  </div>
+
+  <div class="band">
+    <h2>一、现象不是「样式写错了」，而是「样式根本没进来」<em>两层根因，缺一不可</em></h2>
+    <div class="layers">
+      <div class="ly a">
+        <h3>第一层 · 漏引入两个共享作用域 CSS</h3>
+        <p>voice 组件族的样式分两部分：6 个带 scopeId 的页面级 CSS 已由 <code>main.js</code> 全局引入，但 <code>voices-theme.css</code>（<code>data-v-62cd8186</code>，通知宿主 + 全局 .vx-* 设计系统）与 <code>useVoiceIdentity.css</code>（<code>data-v-204de06a</code> 绑定弹窗 / <code>data-v-b7bc9f6b</code> 画笔）漏了。构建产物里这三个 scopeId 命中 <b>0 条规则</b>——所以整片页面「骨架在、皮肤没了」。</p>
+      </div>
+      <div class="ly b">
+        <h3>第二层 · beautify 还原时吞掉了 at-rule 的左括号</h3>
+        <p>这两个文件来自 beautify 反向还原，<b>302 处</b> <code>@font-face</code> / <code>@keyframes</code> / <code>@media</code> / <code>@supports</code> 声明行的 <code>{</code> 被吞、行尾只剩空格。浏览器解析器容错，页面看起来「能用」；但 PostCSS（Vite 6）严格校验会直接失败——这正是当初绕开引入的原因。</p>
+      </div>
+    </div>
+    <div class="flow">
+      <div class="step"><div class="no">STEP 1</div><b>补齐两行 import</b><span>main.js 增加 voices-theme、useVoiceIdentity 全局引入</span></div>
+      <div class="step arrow">→</div>
+      <div class="step"><div class="no">STEP 2</div><b>补 302 个左括号</b><span>含 styles/pages 与 r2t 下的内联副本</span></div>
+      <div class="step arrow">→</div>
+      <div class="step"><div class="no">STEP 3</div><b>反向还原校验</b><span>去掉补的括号再比对：内容逐字节相同</span></div>
+      <div class="step arrow">→</div>
+      <div class="step"><div class="no">STEP 4</div><b>构建 + 计算样式验证</b><span>CDP 读 CSSOM 与 getComputedStyle 双重确认</span></div>
+    </div>
+  </div>
+
+  <div class="band">
+    <h2>二、验证不是「看起来好了」，是逐条读到值<em>CSSOM 6,617 条规则 · 产物 1,166,846 字节</em></h2>
+    <table>
+      <tr><th style="width:26%">检查项</th><th style="width:36%">期望</th><th>实测</th></tr>
+      <tr><td>三个 scopeId 回填</td><td class="m">11 / 20 / 1 条</td><td>全部命中，构建产物 CSS 1,166,846 字节</td></tr>
+      <tr><td>keyframes</td><td class="m">定义 + 引用各 2 次</td><td>3 个动画均成对出现</td></tr>
+      <tr><td>.vx-page</td><td class="m">display:flex · 背景 #e8e2d4</td><td>计算样式 <b>rgb(232,226,212)</b>，与设计稿一致</td></tr>
+      <tr><td>.vx-notice-mask</td><td class="m">position:fixed</td><td>padding 88.74px 20px 20px，遮罩真实覆盖</td></tr>
+      <tr><td>.bind-confirm-mask</td><td class="m">position:fixed</td><td>绑定弹窗命中，不再是无样式裸文本</td></tr>
+      <tr><td>路由回归</td><td class="m">34 / 34</td><td>首页像素 RMS = 0，动画 0 降级</td></tr>
+    </table>
+  </div>
+
+  <div class="band">
+    <h2>三、下游仓库同步结清：gh-pages 上的 528 处<em>XMYZStudent · cd0a20f</em></h2>
+    <p class="note" style="margin:0;border:0;padding:0">提交说明写得很清楚：共 <b>528 处</b> @font-face / @keyframes / @media / @supports 声明行缺少 <b>{</b>，反向还原校验样式内容零改动；PostCSS 解析全站 <b>76 个 CSS</b> 由 <b>3 错</b>转为 <b>0 错</b>——「与下游 XMYZStudentVue 的 voice CSS 修复保持同一标准」。72 个文件、+528/−528，每一行都是「加一个左括号」。</p>
+    <div class="ok">
+      <div><b>72</b><small>受影响的 CSS 文件</small></div>
+      <div><b>+528 / −528</b><small>净行数完全相等（纯替换）</small></div>
+      <div><b>76 → 0</b><small>PostCSS 解析错误</small></div>
+      <div><b>11.6 小时</b><small>源码修完 → 产物同步（04:07Z → 14:50Z）</small></div>
+    </div>
+  </div>
+
+  <div class="blue">
+    <b>这条修复与上一期的 mock 注入是互补的两件事</b>
+    <p>上期（12-07）补的是「后端」：Pages 纯静态、真实 API 拒绝跨域，于是构建后注入 __dev-auth.js 拦住 XHR/fetch 并回放录制数据。这次补的是「皮肤」：同一套构建产物里，voice 组件族的两个共享 CSS 从未被引入、且引用了也过不了 PostCSS 校验。一个让页面有数据，一个让页面有样式；两者都只作用于 dist，业务源码行为不变。</p>
+  </div>
+
+  <div class="note">提交作者署名是 <b>Genie Agent &lt;agent@genie.local&gt;</b>——这两个修复由自动化代理完成，提交说明里逐条写明了根因、补丁范围与验证方式。锚点记录：<b>14de7bc</b> 在 GitHub-Pages部署说明.md 追加 16 行「修复记录」章节，把上面两层根因与验证数据固定成文档，避免下次重犯。</div>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif; background:#0b1020; color:#e2e8f0; width:1500px; padding:44px 52px; }
+.top { display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+.badge { background:linear-gradient(135deg,#059669,#34d399); color:#053b2d; font-size:15px; font-weight:800; padding:6px 16px; border-radius:20px; }
+.top h1 { font-size:32px; color:#fff; font-weight:800; }
+.sub { color:#94a3b8; font-size:16px; margin:6px 0 22px; }
+.sub b { color:#34d399; }
+.hero { background:linear-gradient(135deg,rgba(5,150,105,.16),rgba(52,211,153,.07)); border:1px solid rgba(52,211,153,.35); border-radius:16px; padding:22px 24px; margin-bottom:20px; }
+.hero h2 { color:#fff; font-size:22px; margin-bottom:10px; }
+.hero .d { color:#cbd5e1; font-size:14.5px; line-height:1.85; }
+.hero .d b { color:#6ee7b7; }
+.sec-title { font-size:21px; font-weight:800; color:#34d399; margin:22px 0 12px; display:flex; align-items:center; gap:10px; }
+.sec-title .n { background:#059669; color:#fff; width:30px; height:30px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+table { width:100%; border-collapse:collapse; font-size:13.5px; margin-top:6px; }
+th { background:rgba(5,150,105,.3); color:#fff; padding:8px 10px; border:1px solid rgba(255,255,255,.14); text-align:left; }
+td { padding:7px 10px; border:1px solid rgba(255,255,255,.1); color:#cbd5e1; }
+td b { color:#fff; }
+.mono { font-family:"JetBrains Mono",Consolas,monospace; font-size:12.5px; color:#6ee7b7; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:8px; }
+.card { background:rgba(5,150,105,.1); border:1px solid rgba(52,211,153,.3); border-radius:12px; padding:13px 15px; }
+.card .t { font-size:14px; font-weight:800; color:#fff; margin-bottom:5px; }
+.card .s { font-size:12.5px; color:#94a3b8; line-height:1.65; }
+.card .s b { color:#cbd5e1; }
+.foot { margin-top:20px; padding-top:14px; border-top:1px solid rgba(255,255,255,.08); color:#64748b; font-size:13.5px; }
+.note { background:rgba(255,255,255,.04); border-left:4px solid #94a3b8; padding:12px 16px; border-radius:0 10px 10px 0; margin-top:12px; font-size:13.5px; color:#94a3b8; }
+.note b { color:#cbd5e1; }
+</style>
+</head>
+<body>
+<div class="top"><span class="badge">Gitee · TempFileTransfer</span><h1>新增 FLV 多线程接收器（GUI + 命令行）</h1></div>
+<div class="sub">提交 <b>1de62de</b>「新增 FLV 多线程接收器（GUI + 命令行，支持自定义请求头、自动重连、保存 FLV）」· 2026-10-22T04:46:15Z · 7 个文件 <b>+1206/−0</b> · 新目录 flv_gui/</div>
+
+<div class="hero">
+  <h2>📥 变更核心：HTTP-FLV 直播流接收与压测工具落地</h2>
+  <div class="d">在临时文件传输仓新增 <b>flv_gui/</b> 目录：一套 <b>HTTP-FLV 直播流接收工具</b>，同时提供 <b>Tkinter 图形界面</b> 与 <b>命令行（flv_real.py）</b> 两种入口。核心能力：<b>多线程</b>同时接收同一 FLV 地址（每线程独立连接）、实时展示每线程速度/累计流量/音视频标签数/分辨率编码、支持自定义请求头（Cookie/Referer）、忽略 TLS 证书、自动重连、按线程保存 .flv 文件。同仓继续承载 SP.zip 与雷池WAF挑战分析报告 zip 归档。</div>
+</div>
+
+<div class="sec-title"><span class="n">1</span>功能矩阵</div>
+<div class="grid">
+  <div class="card"><div class="t">🔄 多线程接收</div><div class="s">同时建立 <b>N 个独立连接</b>接收同一 FLV 地址，用于直播流<b>并发压测</b>与<b>多路存档</b>；线程启动支持「错开」间隔，避免同时连接。</div></div>
+  <div class="card"><div class="t">📊 实时指标</div><div class="s">每线程显示<b>速度、累计流量、视频/音频/总标签数、时间戳、分辨率与编码</b>，方便观测流质量与带宽占用。</div></div>
+  <div class="card"><div class="t">🔑 自定义请求头</div><div class="s">每行一个 <span class="mono">Name: Value</span>（如 Referer、Cookie），适配<b>需登录/防盗链</b>的直播源；支持<b>忽略 TLS 证书</b>。</div></div>
+  <div class="card"><div class="t">💾 自动重连 + 保存</div><div class="s">连接中断后按上限<b>自动重连</b>（0 不重连）；可选保存为 .flv，按线程命名 <span class="mono">T1_时间戳.flv</span>；http/https 均可。</div></div>
+</div>
+
+<div class="sec-title"><span class="n">2</span>参数与命令行</div>
+<table>
+<tr><th style="width:18%;">参数</th><th>含义</th></tr>
+<tr><td class="mono">线程数</td><td>同时建立的接收连接数</td></tr>
+<tr><td class="mono">时长</td><td>到时间自动停止，0 表示不限</td></tr>
+<tr><td class="mono">错开</td><td>线程启动间隔，避免同一瞬间一起连接</td></tr>
+<tr><td class="mono">超时</td><td>单次网络读取超时秒数</td></tr>
+<tr><td class="mono">重连次数</td><td>连接中断后的重连上限，0 表示不重连</td></tr>
+<tr><td class="mono">保存 FLV</td><td>按线程分别保存为 T1_时间戳.flv、T2_时间戳.flv</td></tr>
+</table>
+<table style="margin-top:12px;">
+<tr><th style="width:36%;">命令（示例）</th><th>说明</th></tr>
+<tr><td class="mono">flv_real.py probe URL --duration 5</td><td>探测流信息（5 秒采样）</td></tr>
+<tr><td class="mono">flv_real.py client URL --duration 60 --output captures --name live.flv</td><td>接收并保存 60 秒</td></tr>
+<tr><td class="mono">flv_real.py probe URL --header "Referer: http://10.110.13.39/" --header "Cookie: a=b"</td><td>带自定义请求头探测</td></tr>
+</table>
+
+<div class="sec-title"><span class="n">3</span>目录结构（新增）</div>
+<table>
+<tr><th style="width:24%;">路径</th><th style="width:14%;">规模</th><th>内容</th></tr>
+<tr><td class="mono">flv_gui/README.md</td><td>+70</td><td>完整使用文档：功能列表、GUI/源码/命令行运行方式、参数说明、请求头示例、常见问题</td></tr>
+<tr><td class="mono">flv_gui/flv_gui.exe</td><td>二进制</td><td>打包好的图形界面可执行文件（双击即用）</td></tr>
+<tr><td class="mono">flv_gui/requirements.txt</td><td>+1</td><td class="mono">requests>=2.31</td></tr>
+</table>
+
+<div class="sec-title"><span class="n">4</span>FAQ 要点与并存归档</div>
+<div class="note" style="margin-top:0;"><b>使用提示</b>：① <span class="mono">10.110.13.39</span> 为内网地址，不在校园网或未连 VPN 时无法访问（播放器一直 connecting）；② 本工具<b>只处理 HTTP-FLV，不支持 m3u8</b>（HLS 另用 HLS 版工具）；③ 保存的 FLV 可用 VLC / PotPlayer / ffplay 播放；④ 服务端要求登录时，从浏览器开发者工具复制 Cookie/Referer 填入请求头。另有 SP.zip 与 mxha_雷池WAF挑战分析报告_20261017.zip 两个既有归档继续存于仓库（diff 中为 0+/0− 二进制条目）。</div>
+
+<div class="foot">信息图依据 diff_summary_20261023.json（TempFileTransfer 段）生成 · 提交 1de62de、README 全文、requirements、参数与命令行均来自原始 diff · 新增功能与使用方式 100% 对应 README 内容，未编造</div>
+</body>
+</html>

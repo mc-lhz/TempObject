@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#0d0b1a;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#ece9f7;padding:40px 44px}
+.badge{display:inline-block;font-size:13px;font-weight:700;color:#12081f;background:#a78bfa;padding:4px 12px;border-radius:4px}
+h1{font-size:26px;font-weight:800;color:#fff;margin:10px 0 5px;line-height:1.42}
+.sub{font-size:13.5px;color:#948fa8;margin-bottom:18px;line-height:1.85}
+.sub b{color:#cfc9e2}
+.oneline{background:#151228;border-left:4px solid #a78bfa;border-radius:8px;padding:13px 16px;font-size:14px;color:#ded8f0;margin-bottom:18px;line-height:1.78}
+.oneline b{color:#c4b5fd}
+.sec{font-size:16px;font-weight:700;color:#a78bfa;margin:20px 0 10px;padding-left:10px;border-left:4px solid #a78bfa}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#151228;border:1px solid #302a4a;border-radius:12px;padding:14px 16px}
+.card h3{font-size:14.5px;color:#c4b5fd;margin-bottom:8px;line-height:1.5}
+.card .repo{font-family:'JetBrains Mono',Consolas,monospace;font-size:11.5px;color:#8b83a6;margin-bottom:8px}
+.card p,.card li{font-size:12.4px;line-height:1.78;color:#c6c0d8}
+.card li{margin-left:16px;margin-bottom:3px}
+.card .tagline{font-size:11.5px;color:#8b83a6;margin-top:9px;line-height:1.72;border-top:1px dashed #302a4a;padding-top:8px}
+table{width:100%;border-collapse:collapse;font-size:12.4px}
+th{background:#1b1730;color:#c4b5fd;padding:7px 9px;text-align:left;border:1px solid #332c50;font-weight:700}
+td{padding:7px 9px;border:1px solid #332c50;vertical-align:top;color:#c6c0d8;line-height:1.7}
+.mono{font-family:'JetBrains Mono',Consolas,monospace;font-size:11.6px;color:#d5c9ff}
+.g{color:#6ee7b7;font-weight:700}
+.r{color:#fb7185;font-weight:700}
+.y{color:#fcd34d;font-weight:700}
+.note{background:#241206;border-left:4px solid #fb923c;border-radius:8px;padding:11px 15px;font-size:12.6px;color:#f4d6bb;line-height:1.8;margin-top:12px}
+.note b{color:#fdba74}
+.foot{margin-top:20px;font-size:11.4px;color:#7a7392;border-top:1px solid #332c50;padding-top:10px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="badge">GitHub · mc-lhz · 两条前端同构线的部署宿题</div>
+<h1>静态托管抽走了后端：一个补「假后端」，一个换「真宿主」</h1>
+<div class="sub"><b>XMYZStudentVue</b> 279cbee（5 文件 +112/−5，前端 mock 层）· <b>XmyzVolunteerCredit</b> da1345b + 612fd40（8 文件 +1118/−5，Cloudflare Wrangler 骨架 + Vercel 多服务配置）</div>
+<div class="oneline">两个仓库撞上同一堵墙：<b>GitHub Pages 是纯静态托管，没有进程、没有数据库、没有同源</b>。一个把「后端」用 mock adapter 假装出来，一个把「后端」搬到 Cloudflare Workers 上——前者换到可演示，后者换到可承载。分界线只有一条：<b>界面能跑 ≠ 数据可信</b>。</div>
+
+<div class="sec">一、路线 A · XMYZStudentVue：86 行做出一个「假后端」</div>
+<div class="two">
+  <div class="card">
+    <h3>问题根因：CORS，而不是「没数据」</h3>
+    <div class="repo">api.xmyzstudent.com ← 拒绝来自 mc-lhz.github.io 的跨域请求</div>
+    <li>真实后端存在且能用，但对 Pages 域返回拒绝；浏览器侧表现为「动态数据全空」</li>
+    <li>若只在页面里写死几条假数据，44 条路由里每条的字段结构都不一样，很快写崩</li>
+    <li>因此选择在 <b>axios 适配器层</b>拦截，而不是逐页改组件</li>
+    <div class="tagline">开关设计：本地 dev 不启用 mock（继续连真后端）；只有 Pages 构建 <span class="mono">--mode mock</span> 加载 <span class="mono">.env.mock</span> 才注入。</div>
+  </div>
+  <div class="card">
+    <h3>实现：一个 adapter 覆盖两种 axios 实例</h3>
+    <div class="repo">src/utils/mockAdapter.js (+86) · src/utils/http.js (+8)</div>
+    <li><span class="mono">MOCK_ENABLED = import.meta.env.VITE_ENABLE_MOCK === 'true'</span></li>
+    <li>启用时设 <span class="mono">axios.defaults.adapter = createMockAdapter()</span> —— 全局默认，<b>同时覆盖 http 实例与 debate.js 里独立 create() 出来的实例</b></li>
+    <li>响应约定严格照抄真实接口：<span class="mono">{code, message, data}</span>；列表 <span class="mono">{records, items, total}</span>；详情/统计返回对象；banner/categories 返回数组</li>
+    <li>按 URL 关键字匹配（<span class="mono">/banners</span> 等），而非按页面</li>
+    <div class="tagline">实测口径（部署说明自述）：mock 模式下全 44 条静态路由零运行时错误，/voices 正常渲染，无 CORS、无失败请求、无控制台错误。</div>
+  </div>
+</div>
+
+<div class="sec">二、路线 B · XmyzVolunteerCredit：先把配置落地，再承认代码不能跑</div>
+<div class="two">
+  <div class="card">
+    <h3>做完的部分：可构建、可 dry-run</h3>
+    <div class="repo">server/wrangler.jsonc (+34) · server/src/worker.ts (+12) · 部署脚本 5 条</div>
+    <li><span class="mono">name: xmyz-volunteer-credit</span>、<span class="mono">main: src/worker.ts</span>、<span class="mono">compatibility_flags: ["nodejs_compat"]</span></li>
+    <li>静态资源：<span class="mono">assets.directory ../web/dist</span> + binding <span class="mono">ASSETS</span> + <span class="mono">single-page-application</span> 回落</li>
+    <li>路由优先级：<span class="mono">run_worker_first: ["/api/*", "/health"]</span> —— 只让接口与健康检查走 Worker，其余直出静态文件</li>
+    <li>脚本：<span class="mono">cf:dev / cf:deploy / cf:d1:migrate:local / cf:d1:migrate:remote / cf:secret</span></li>
+    <li>依赖：wrangler 4.169.0、@cloudflare/workers-types 5.20261128.1（lock +776 行）</li>
+  </div>
+  <div class="card">
+    <h3>没做的部分：文档自己先说了</h3>
+    <div class="repo">docs/Cloudflare部署方案.md (+255)：状态「配置层已落地，业务代码改造待实施」</div>
+    <li>结论先行：<b>当前不能直接部署</b>，直接上会 <span class="r">API 500</span>，因为 <span class="mono">better-sqlite3</span> 是同步实现，Workers 里不可用（静态页仍可用）</li>
+    <li>改造清单 4.1–4.4：数据库按请求注入（D1 binding）、全量 async 化、事务改 batch、JWT 从 env 读取</li>
+    <li>worker.ts 注释同样写明「本入口先提供可构建骨架」，不假装跑通</li>
+    <li>同日还留了 <span class="mono">vercel.json</span>：services 拆 server(hono)/web(vite)、rewrites 合并 —— 两条部署链并存</li>
+  </div>
+</div>
+
+<div class="sec">三、同一份代码，三种宿主的真实约束</div>
+<table>
+<tr><th style="width:170px">维度</th><th>本地 Node 22（现状）</th><th>Vercel services</th><th>Cloudflare Workers</th></tr>
+<tr><td>数据库</td><td class="g">better-sqlite3 本地文件</td><td>需外置（Turso/D1/其它）</td><td class="y">D1（异步 API，非 SQLite 手柄）</td></tr>
+<tr><td>调用模型</td><td class="g">同步阻塞，事务直接 begin/commit</td><td>异步，但 Node 运行时仍可同步库</td><td class="r">必须全 async；事务只能 batch</td></tr>
+<tr><td>实例生命周期</td><td>常驻进程，全局单例 DB</td><td>无状态函数</td><td class="r">请求级隔离，全局单例不可用</td></tr>
+<tr><td>迁移成本</td><td>—</td><td class="y">中（换库地址即可）</td><td class="r">中偏大（改调用模型，约 4 类改动）</td></tr>
+<tr><td>当前状态</td><td class="g">可用：全部业务逻辑都建立在这套同步实现上</td><td class="y">配置已写，未验证</td><td class="y">骨架 + dry-run 通过，业务未改造</td></tr>
+</table>
+
+<div class="sec">四、上线之后现场复核（2026-11-30 实测）</div>
+<table>
+<tr><th style="width:330px">路径</th><th style="width:120px">状态</th><th>说明</th></tr>
+<tr><td class="mono">https://mc-lhz.github.io/XMYZStudentVue/</td><td class="g">200 · 748 B</td><td>Vite 应用外壳正常，标题「🎶第一是我的骄傲🎶」</td></tr>
+<tr><td class="mono">/XMYZStudentVue/assets/index-bojRUdGI.js</td><td class="g">200 · 274 KB</td><td>主包可下载，构建产物路径与 base 一致</td></tr>
+<tr><td class="mono">/XMYZStudentVue/__dev-auth.js</td><td class="y">200 · 38 KB</td><td>「本地走查用登录态注入脚本」：写 localStorage 会话使 isLoggedIn 为真、各 canManageXxx 为真，并拦截 401 过期事件 —— <b>它现在挂在公网 Production 站点上</b></td></tr>
+<tr><td class="mono">/XMYZStudentVue/voices</td><td class="r">404</td><td>深链刷新断（无 404→index 回落），与 index 同尺寸但状态码不对</td></tr>
+</table>
+
+<div class="note"><b>必须点明的风险</b>：mock 让「界面可看」和「登录可用」同时成立了，但两者都不是真的——数据是编的，身份是 <span class="mono">__dev-auth.js</span> 写进 localStorage 的。作为演示站没问题；一旦要接真实用户，先摘掉注入脚本、再关掉 mock 开关，两件事缺一不可。另外 Vercel 与 Wrangler 两套配置并存，域名、环境变量、D1 migration 会形成三处需要同步的清单，建议尽早选定单一主链。</div>
+
+<div class="foot">数据来源：两条提交的 patch 全文、仓库内部署文档正文、以及 2026-11-30 对 Pages 站点的 4 次 HTTP 实测（状态码与字节数为当场结果，具时效性）。mock 路由数量与「零错误」表述引自项目部署说明，非本次实测。</div>
+</body>
+</html>

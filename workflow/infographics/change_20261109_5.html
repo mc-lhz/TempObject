@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1500px;background:#0a0d16;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#e8edf7;padding:42px 46px}
+.badge{display:inline-block;font-size:13px;font-weight:700;color:#0a0d16;background:#22d3ee;padding:4px 12px;border-radius:4px}
+h1{font-size:26px;font-weight:800;color:#fff;margin:10px 0 4px}
+.sub{font-size:13.5px;color:#8c9bb5;margin-bottom:22px;line-height:1.9}
+.sub b{color:#dbe5f5}
+.sec{font-size:16px;font-weight:700;color:#22d3ee;margin:22px 0 10px;display:flex;align-items:center;gap:8px}
+.sec::before{content:'';width:4px;height:16px;background:#22d3ee;border-radius:2px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#101725;border:1px solid #223148;border-radius:12px;padding:16px 18px}
+.card h3{font-size:15px;color:#67e8f9;margin-bottom:10px}
+.card p,.card li{font-size:12.8px;line-height:1.8;color:#c3cfdf}
+code{font-family:'JetBrains Mono',Consolas,monospace;background:#162032;color:#93c5fd;padding:1px 5px;border-radius:3px;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{background:#131c2c;color:#22d3ee;padding:6px 9px;text-align:left;border:1px solid #27374f}
+td{padding:6px 9px;border:1px solid #27374f;vertical-align:top;color:#c3cfdf}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kbox{background:#101725;border:1px solid #223148;border-radius:10px;padding:14px 16px;text-align:center}
+.kbox .v{font-size:22px;font-weight:800;color:#22d3ee;line-height:1.3}
+.kbox .l{font-size:11.5px;color:#7f8fa8;margin-top:2px}
+.foot{margin-top:24px;font-size:11.5px;color:#5c6b83;border-top:1px solid #27374f;padding-top:10px;line-height:1.8}
+.fn{font-family:'JetBrains Mono',monospace;font-size:12.3px;color:#fde68a}
+.hl{color:#fbbf24;font-weight:700}
+.g{color:#86efac}
+</style>
+</head>
+<body>
+<div class="badge">新增仓库 · Gitee 交付产物</div>
+<h1>两个新上架：一个源码仓库，三个 exe</h1>
+<div class="sub">GitHub 新增 <b>mc-lhz/Eaglercraft-1.21.4-Sources</b>（fork，创建 2026-10-30 12:22 UTC）<br>
+Gitee <b>mc_lhz/TempFileTransfer</b> · <b>4c1d87f</b>「1」·LHZ · 4 文件（3 exe + 1 html）· +49/−0（11-08 10:04 UTC）</div>
+
+<div class="sec">① 新仓库档案：Eaglercraft-1.21.4-Sources</div>
+<div class="kpi">
+<div class="kbox"><div class="v">fork</div><div class="l">仓库类型</div></div>
+<div class="kbox"><div class="v">160,686 KB</div><div class="l">仓库体积（≈157 MB）</div></div>
+<div class="kbox"><div class="v">1.21.4</div><div class="l">目标 MC 版本</div></div>
+<div class="kbox"><div class="v">main</div><div class="l">默认分支</div></div>
+</div>
+<div class="card" style="margin-top:14px">
+<table>
+<tr><th style="width:22%;">字段</th><th>值</th></tr>
+<tr><td>全名</td><td class="fn">mc-lhz/Eaglercraft-1.21.4-Sources</td></tr>
+<tr><td>描述</td><td><b>构建源码级MCJS</b></td></tr>
+<tr><td>是否 fork</td><td>是（上游 pushed_at 停在 <code>2025-11-11T05:02:45Z</code>）</td></tr>
+<tr><td>创建时间</td><td>2026-10-30 12:22:22 UTC</td></tr>
+<tr><td>主要语言</td><td>未标注（GitHub 侧判定为空）→ 在平台语言分布中落入「其他」</td></tr>
+</table>
+<p style="margin-top:10px"><b>它在做什么</b>：Eaglercraft 是把 Minecraft Java 版编译成浏览器可执行 JS 的项目（TeaVM 路线），「1.21.4-Sources」表示这一支直接拿 1.21.4 的源码来构建。作者给它的描述只有六个字——「<b class="hl">构建源码级 MCJS</b>」——目标很明确：不是玩别人打包好的版本，而是<b>自己从源码构建</b>。这也是它体积达 157 MB、且以 fork 形式存在的原因：源码与构建产物都跟上游绑定，自建分支只承载本地改动。</p>
+</div>
+
+<div class="sec">② Gitee 交付产物：三个 exe + 一个页面，一次上架</div>
+<div class="card">
+<table>
+<tr><th style="width:42%;">文件</th><th style="width:18%;">类型</th><th>对应能力</th></tr>
+<tr><td class="fn">RemoteConnecterWin7.exe</td><td>二进制</td><td>RemoteConnecter 的 <b>Win7 分支产物</b>（该分支 <code>12c3902</code> 停在 v1.4.2、无终端模块）——给老系统用的兼容版</td></tr>
+<tr><td class="fn">XmyzAiClient-6091077.exe</td><td>二进制</td><td>新壹我 / 三站聚合的 AI 客户端，<b>带构建号</b>的定版产物</td></tr>
+<tr><td class="fn">XmyzAiClient-latest.exe</td><td>二进制</td><td>同名客户端的<b>滚动最新</b>版——「定版 + 最新」双轨，和 bilimusic 的命名思路一致</td></tr>
+<tr><td class="fn">闭形识别器.html</td><td>页面文件</td><td>Gitee 侧同批上传的第 4 个文件；本次 diff 未落 patch 内容，无代码可读</td></tr>
+</table>
+<p style="margin-top:10px"><b>为什么只有头部统计</b>：Gitee API 对二进制 / 大文件只返回文件头统计、不返回 patch 内容，diff 里三个文件全部是 <code>Binary files /dev/null and b/… differ</code>，没有一行可读代码。这是平台能力边界，不是抓取失败——本次如实标注「<b>仅头部统计（无 patch 内容）</b>」。</p>
+<p style="margin-top:8px"><b>仓库定位</b>：<code>TempFileTransfer</code> 从命名就能看出是「临时文件中转」——不在各自主仓库里堆 exe（避免仓库体积膨胀、也避免每次发版都让 git 历史背一个百兆级二进制），而是统一投到这个中转仓库，主仓库只保留源码与构建脚本。</p>
+</div>
+
+<div class="sec">③ 两者其实是同一件事的两端</div>
+<div class="cols">
+<div class="card"><h3>源码端</h3><p>Eaglercraft-1.21.4-Sources 代表「<b>从源码构建</b>」：体积大、跟上游、需要构建链。它出现在仓库列表里，说明作者不满足于下载现成发行版，而要能改、能编、能验证。</p></div>
+<div class="card"><h3>交付端</h3><p>TempFileTransfer 代表「<b>产物落地</b>」：三个 exe 分别是远程控制（含 Win7 兼容分支）与 AI 客户端的可执行形态。主仓库负责源码与版控，这里负责「双击就能跑」。</p></div>
+</div>
+<div class="card" style="margin-top:14px">
+<p><b>本次的平台口径说明（重要）</b>：本轮 GitHub 匿名 API 进入限流窗口，脚本走<b>直连网页降级档</b>，因此 Star / Fork / 语言等字段以网页卡片为准（Star 2 / Fork 0 / 主要语言 其他·Python·Java）。网页档对多数仓库拿不到 <code>pushed_at</code>，脚本用 <code>updated_at</code> 兜底比较，导致 38 项「元数据更新」被判定为变化——这些<b>不是真实推送</b>，已在本轮正文中统一排除，仅在此图中留档说明。</p>
+</div>
+
+<div class="foot">信息图数据取自 2026-11-09 落盘 diff（diffs/20261109_mc_lhz_TempFileTransfer.diff，Gitee 4 文件 +49/−0，无 patch）与 GitHub API 单仓库查询（mc-lhz/Eaglercraft-1.21.4-Sources：fork、size 160686、created 2026-10-30、pushed 2025-11-11）。</div>
+</body>
+</html>

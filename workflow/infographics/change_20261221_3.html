@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:1500px; background:#111418; color:#e7e5e4; padding:46px 54px 50px;
+         font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+         background-image:radial-gradient(860px 400px at 90% -8%, rgba(245,158,11,.16), transparent 70%),
+                          radial-gradient(700px 360px at 0% 104%, rgba(251,191,36,.10), transparent 72%); }
+  .tag { display:inline-block; font-size:13px; letter-spacing:.14em; color:#fbbf24;
+         border:1px solid rgba(251,191,36,.45); border-radius:999px; padding:5px 14px; }
+  h1 { font-size:44px; line-height:1.2; margin:16px 0 10px; }
+  h1 em { font-style:normal; color:#fbbf24; }
+  .sub { font-size:16.5px; color:#a8a29e; line-height:1.75; max-width:1180px; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:24px; }
+  .kpi { background:rgba(245,158,11,.06); border:1px solid rgba(245,158,11,.22); border-radius:14px; padding:18px 20px; }
+  .kpi .n { font-size:38px; font-weight:700; color:#fbbf24; letter-spacing:-.02em; }
+  .kpi .n small { font-size:15px; color:#a8a29e; font-weight:500; margin-left:4px; }
+  .kpi .l { font-size:13.5px; color:#a8a29e; margin-top:6px; }
+  .card { background:rgba(28,25,23,.72); border:1px solid rgba(245,158,11,.16); border-radius:16px; padding:20px 22px; }
+  .card h2 { font-size:19px; margin-bottom:14px; color:#fafaf9; }
+  .card h2 span { color:#fbbf24; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; }
+  th,td { text-align:left; padding:8px 8px; border-bottom:1px solid rgba(245,158,11,.13); vertical-align:top; }
+  th { font-size:12.5px; color:#fcd34d; letter-spacing:.04em; }
+  .mono { font-family:"SFMono-Regular",Menlo,monospace; font-size:12.5px; color:#d6d3d1; }
+  .cols { display:grid; grid-template-columns:1.05fr .95fr; gap:22px; margin-top:22px; }
+  .flow { display:flex; align-items:stretch; gap:10px; margin:4px 0 8px; }
+  .node { flex:1; background:rgba(245,158,11,.08); border:1px solid rgba(245,158,11,.28);
+          border-radius:12px; padding:12px 12px; font-size:12.8px; line-height:1.6; }
+  .node b { display:block; color:#fbbf24; font-size:13.2px; margin-bottom:4px; }
+  .arrow { align-self:center; color:#f59e0b; font-size:20px; }
+  .badge { display:inline-block; font-size:11.5px; padding:2px 8px; border-radius:999px;
+           background:rgba(245,158,11,.14); color:#fcd34d; border:1px solid rgba(245,158,11,.32); margin-left:6px; }
+  .alert { margin-top:20px; background:rgba(239,68,68,.09); border:1px solid rgba(239,68,68,.35);
+           border-radius:14px; padding:16px 18px; font-size:13.2px; line-height:1.8; color:#fecaca; }
+  .alert b { color:#fca5a5; }
+  .note { margin-top:14px; font-size:12.8px; color:#a8a29e; line-height:1.8;
+          border-left:3px solid rgba(245,158,11,.6); padding-left:13px; }
+  .foot { margin-top:18px; font-size:12.3px; color:#78716c; display:flex; justify-content:space-between; }
+</style>
+</head>
+<body>
+  <span class="tag">mc-lhz/WpsHelper · 逆向线 · 5 次提交</span>
+  <h1>先建索引，<em>再让原程序自己站起来</em></h1>
+  <p class="sub">目标仍是鸿合 HiteWPSHelper V8.3.3——那块挂在 WPS 里的白板笔。本周没有重写它，而是先给 229 个文件建账，
+     再用「本地服务替身 + 黑盒调起 + 工具栏渲染代理」把原程序原样拉起，最后补了一支 1,748 行的 Python 复刻版。</p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="n">5<small>次</small></div><div class="l">含 1 次合并提交（8769520）</div></div>
+    <div class="kpi"><div class="n">78<small>文件</small></div><div class="l">末次合并 +4,925 行</div></div>
+    <div class="kpi"><div class="n">58,950<small>条</small></div><div class="l">导出符号索引（exports.csv）</div></div>
+    <div class="kpi"><div class="n">1,748<small>行</small></div><div class="l">screenpen_py 纯 Python 实现</div></div>
+  </div>
+
+  <div class="cols">
+    <div class="card">
+      <h2>阶段 1：<span>把二进制拆成五张账</span>（b4e1d75）</h2>
+      <table>
+        <tr><th style="width:36%">产物</th><th style="width:22%">行数</th><th>用途</th></tr>
+        <tr><td class="mono">file_manifest.csv</td><td>229 + 表头</td><td>229 个文件的 SHA256 与体积</td></tr>
+        <tr><td class="mono">pe_inventory.csv</td><td>229 + 表头</td><td>其中 85 个 PE 的区段、入口、架构</td></tr>
+        <tr><td class="mono">exports.csv</td><td>58,950 + 表头</td><td>全部导出符号，按 DLL 归组</td></tr>
+        <tr><td class="mono">dotnet_metadata.csv</td><td>4,868 + 表头</td><td>.NET 程序集类型/方法元数据</td></tr>
+        <tr><td class="mono">string_evidence.csv</td><td>537 + 表头</td><td>关键字符串与证据编号</td></tr>
+        <tr><td colspan="3">合计 <b>+65,140 行</b>，把后续每一步都变成「查表 + 引用」而不是「凭印象回忆」</td></tr>
+      </table>
+      <div class="note">阶段 1 的产出直接决定了阶段 2 的边界：哪几个 DLL 必须用原件、哪几个可以用桩替代、哪些导出名必须逐字匹配。</div>
+    </div>
+
+    <div class="card">
+      <h2>阶段 2–7：<span>替身三件套</span>（667617c · 43 文件 +18,883）</h2>
+      <div class="flow">
+        <div class="node"><b>① 假 WPS 进程</b><span class="mono">fake_wps/wpp.exe</span> 造出同名进程与标题，骗过原 <span class="mono">WpsMonitor</span> 的轮询检测</div>
+        <div class="arrow">→</div>
+        <div class="node"><b>② VSTO 帧替身</b><span class="mono">FakeVstoServer.cs</span> 监听 <span class="mono">127.0.0.1:30000</span>，按原格式发 <span class="mono">SlideShowBegin/End</span></div>
+        <div class="arrow">→</div>
+        <div class="node"><b>③ 原程序自己画</b>原 <span class="mono">HiteAddIn.exe</span> 收到命令后创建覆盖层与左右工具栏，绘图逻辑零改动</div>
+      </div>
+      <table>
+        <tr><th style="width:34%">难点</th><th>处理方式</th></tr>
+        <tr><td>右侧工具栏在单屏上位于「虚拟第二屏」</td>
+            <td><span class="mono">PrintWindow</span> 抓原 HWND 渲染结果贴到屏幕右侧，鼠标消息回灌原窗口</td></tr>
+        <tr><td>Qt 单实例锁文件残留</td><td>启动器用隔离 <span class="mono">TEMP</span>，避免第二实例直接退出</td></tr>
+        <tr><td>不改原逻辑的硬约束</td><td>重绘、输入钩子、工具栏全部沿用原件，只写胶水</td></tr>
+      </table>
+      <div class="note">验收截图 <span class="mono">acceptance_two_side_toolbars.png</span>：左右两侧同时出现原版工具栏，右侧可打开原工具面板。</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:22px">
+    <h2>阶段 8：<span>Python 屏幕笔，按原版侧栏复刻</span>（666a36a · 94 文件）</h2>
+    <div class="cols" style="margin-top:6px">
+      <div>
+        <table>
+          <tr><th style="width:52%">模块</th><th style="width:16%">行数</th><th>职责</th></tr>
+          <tr><td class="mono">core/strokes.py</td><td><b>433</b></td><td>笔迹数据结构与绘制</td></tr>
+          <tr><td class="mono">ui/toolbar.py</td><td>225</td><td>工具栏（复刻原图标资源）</td></tr>
+          <tr><td class="mono">ui/sidebar.py</td><td>219</td><td>侧栏（复用 HHDocPlayer 原 QSS）</td></tr>
+          <tr><td class="mono">ui/canvas_window.py</td><td>214</td><td>全屏画布窗口</td></tr>
+          <tr><td class="mono">core/pressure.py</td><td>180</td><td>压感曲线（Win10+）</td></tr>
+          <tr><td class="mono">main.py</td><td>177</td><td>入口与生命周期</td></tr>
+          <tr><td class="mono">core/pressure_win7.py</td><td>168</td><td>Win7 压感分支</td></tr>
+          <tr><td class="mono">gui_verify*.py</td><td>132</td><td>界面自检</td></tr>
+        </table>
+      </div>
+      <div>
+        <table>
+          <tr><th style="width:44%">随包资源</th><th>说明</th></tr>
+          <tr><td>toolbar 图标 30+</td><td>粉笔、荧光笔、激光笔、橡皮、翻页、放大镜等，逐张从原程序提取</td></tr>
+          <tr><td>笔刷纹理</td><td class="mono">ID_HH_EDIT_STROKE_TEXTURE01.jpg</td></tr>
+          <tr><td>六篇文档</td><td>阶段报告、复刻路线、设置说明、来源追溯与声明</td></tr>
+          <tr><td colspan="2">另有一次独立提交 <span class="mono">fd28ec9</span>（+166/−127）：侧栏按钮直接复用
+              <span class="mono">HHDocPlayer.dll</span> 里提取的原版 QSS，连 hover/pressed 三态样式都不自己写</td></tr>
+        </table>
+        <div class="note">两条路线并行：一条让原程序继续活（二进制不动），一条给出可维护的 Python 等价物（代码可控）。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="alert">
+    <b>仓库内仍有一处需要处理的安全隐患</b>：<span class="mono">SSH_CONNECTION_NOTES.md</span> 记录了实验虚拟机地址、SSH 端口、用户名、
+    明文口令与私钥路径。建议删除该文件并轮换口令与密钥——只要推过，历史提交里仍然存在。本文与配图均不复述其内容。
+  </div>
+
+  <div class="foot">
+    <span>mc-lhz/WpsHelper：V8.3.3.20221130 · 全程静态只读，不装 WPS、不改 WPS</span>
+    <span>末次合并 8769520 · 2026-12-17T14:54:38Z</span>
+  </div>
+</body>
+</html>

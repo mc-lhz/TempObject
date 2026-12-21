@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif; background:#0f0f1a; color:#ecebf3; width:1500px; padding:44px 52px; }
+.top { display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+.badge { background:linear-gradient(135deg,#7c3aed,#a78bfa); color:#fff; font-size:15px; font-weight:800; padding:6px 16px; border-radius:20px; }
+.top h1 { font-size:31px; color:#fff; font-weight:800; }
+.sub { color:#a5a3b8; font-size:15.5px; margin:6px 0 22px; }
+.sub b { color:#c4b5fd; }
+.hero { background:linear-gradient(135deg,rgba(124,58,237,.16),rgba(167,139,250,.07)); border:1px solid rgba(167,139,250,.35); border-radius:16px; padding:20px 24px; margin-bottom:20px; }
+.hero h2 { color:#fff; font-size:21px; margin-bottom:8px; }
+.hero .d { color:#cfcdd9; font-size:14px; line-height:1.8; }
+.hero .d b { color:#c4b5fd; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.card { background:rgba(124,58,237,.09); border:1px solid rgba(167,139,250,.32); border-radius:14px; padding:18px 20px; }
+.card .tag { display:inline-block; background:#7c3aed; color:#fff; font-size:12.5px; font-weight:800; padding:3px 12px; border-radius:12px; margin-bottom:10px; }
+.card h3 { color:#fff; font-size:20px; margin-bottom:4px; }
+.card .ln { color:#a5a3b8; font-size:13px; margin-bottom:12px; }
+table { width:100%; border-collapse:collapse; font-size:13px; }
+th { background:rgba(124,58,237,.35); color:#fff; padding:7px 9px; border:1px solid rgba(255,255,255,.14); text-align:left; }
+td { padding:6px 9px; border:1px solid rgba(255,255,255,.1); color:#cfcdd9; }
+td b { color:#fff; }
+.sec-title { font-size:20px; font-weight:800; color:#a78bfa; margin:22px 0 10px; display:flex; align-items:center; gap:10px; }
+.sec-title .n { background:#7c3aed; color:#fff; width:29px; height:29px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; font-size:14px; }
+.ecosys { display:flex; align-items:stretch; gap:12px; margin-top:8px; }
+.enode { flex:1; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:12px; padding:14px 16px; text-align:center; }
+.enode .t { font-size:15px; font-weight:800; color:#fff; margin-bottom:4px; }
+.enode .s { font-size:12.5px; color:#a5a3b8; }
+.earrow { align-self:center; color:#a78bfa; font-size:20px; font-weight:800; }
+.foot { margin-top:20px; padding-top:14px; border-top:1px solid rgba(255,255,255,.08); color:#7a7890; font-size:13px; }
+.note { background:rgba(255,255,255,.04); border-left:4px solid #a78bfa; padding:11px 15px; border-radius:0 10px 10px 0; margin-top:12px; font-size:13px; color:#a5a3b8; }
+.note b { color:#e5e2f0; }
+.mono { font-family:"JetBrains Mono",Consolas,monospace; font-size:12.5px; color:#c4b5fd; }
+</style>
+</head>
+<body>
+<div class="top"><span class="badge">GitHub · 新增仓库 ×2</span><h1>RemoteConnecter 插件生态落地：远程办公 + 远程 VSCode</h1></div>
+<div class="sub">创建时间 <b>2026-10-23</b> · 语言 <b>JavaScript</b> · 均基于 <b>ranuts/document</b> 的 RemoteConnecter Plugin 机制 · 与 RemoteConnecter（远程终端管理）配套</div>
+
+<div class="hero">
+  <h2>🆕 一次新增两个生态插件仓库</h2>
+  <div class="d">10-23 同日创建 <b>RemoteOffice</b> 与 <b>RemoteVSCode</b> 两个新仓库，均为 RemoteConnecter 的<b>配套插件</b>，实现路径一致：基于 <b>ranuts/document</b> 的 RemoteConnecter Plugin 接口开发，语言同为 JavaScript。至此 RemoteConnecter 从「单仓远程终端」向「<b>插件化远程工作台</b>」演进：终端会话、办公文档、VSCode 编码三端打通，浏览器即可远程操作。</div>
+</div>
+
+<div class="sec-title"><span class="n">1</span>双仓并排速览</div>
+<div class="grid">
+  <div class="card">
+    <span class="tag">新增 · 2026-10-23</span>
+    <h3>RemoteOffice</h3>
+    <div class="ln">mc-lhz/RemoteOffice · JavaScript</div>
+    <table>
+      <tr><th style="width:34%;">维度</th><th>说明</th></tr>
+      <tr><td><b>定位</b></td><td>RemoteConnecter 配套插件，实现<b>远程办公</b></td></tr>
+      <tr><td><b>实现基础</b></td><td class="mono">ranuts/document</td></tr>
+      <tr><td><b>插件类型</b></td><td>RemoteConnecter Plugin（浏览器内远程使用）</td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <span class="tag">新增 · 2026-10-23</span>
+    <h3>RemoteVSCode</h3>
+    <div class="ln">mc-lhz/RemoteVSCode · JavaScript</div>
+    <table>
+      <tr><th style="width:34%;">维度</th><th>说明</th></tr>
+      <tr><td><b>定位</b></td><td>RemoteConnecter 插件，能在浏览器中<b>远程使用 VSCode</b></td></tr>
+      <tr><td><b>实现基础</b></td><td class="mono">ranuts/document</td></tr>
+      <tr><td><b>插件类型</b></td><td>RemoteConnecter Plugin（浏览器内远程使用）</td></tr>
+    </table>
+  </div>
+</div>
+
+<div class="sec-title"><span class="n">2</span>RemoteConnecter 插件生态定位</div>
+<div class="ecosys">
+  <div class="enode"><div class="t">RemoteConnecter</div><div class="s">主仓 · 远程终端/连接中枢<br>functions/term 等组件</div></div>
+  <div class="earrow">→</div>
+  <div class="enode"><div class="t">RemoteOffice</div><div class="s">远程办公插件<br>（文档处理）</div></div>
+  <div class="earrow">→</div>
+  <div class="enode"><div class="t">RemoteVSCode</div><div class="s">远程编码插件<br>（浏览器内 VSCode）</div></div>
+</div>
+
+<div class="sec-title"><span class="n">3</span>平台快照（2026-10-24，API 直连档）</div>
+<table>
+<tr><th>平台</th><th>仓库数</th><th>本次变化</th><th>Star/Fork</th></tr>
+<tr><td><b>GitHub</b>（mc-lhz）</td><td>44（+2）</td><td>新增 RemoteOffice、RemoteVSCode；推送 AutoXMYZ/StudyDbDatabase/StudyDbSkill</td><td>合计 9 / 4</td></tr>
+<tr><td><b>Gitee</b>（mc_lhz）</td><td>9</td><td>无变化</td><td>—</td></tr>
+</table>
+<div class="note"><b>说明</b>：两个新仓库为「新增」类变化，尚无提交/代码 diff，信息图基于仓库元数据（语言、定位、创建时间、实现基础）呈现，内容 100% 来自脚本 detail_items，未编造。反馈系统 feedback.mclhz.de5.net：<b style="color:#3fb950;">在线</b>。</div>
+
+<div class="foot">信息图依据 run_status.json detail_items 与 GitHub 仓库元数据生成 · 两仓库均为 2026-10-23 创建的 JavaScript 项目，基于 ranuts/document 的 RemoteConnecter Plugin 机制 · 文字与脚本检测结果一致</div>
+</body>
+</html>

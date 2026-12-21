@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif; background:#0a0e1a; color:#e2e8f0; width:1500px; padding:44px 52px; }
+.top { display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+.badge { background:linear-gradient(135deg,#2563eb,#06b6d4); color:#fff; font-size:15px; font-weight:700; padding:6px 16px; border-radius:20px; }
+.top h1 { font-size:34px; color:#fff; font-weight:800; }
+.sub { color:#94a3b8; font-size:16px; margin:6px 0 22px; }
+.sub b { color:#60a5fa; }
+.sec-title { font-size:21px; font-weight:800; color:#60a5fa; margin:24px 0 12px; display:flex; align-items:center; gap:10px; }
+.sec-title .n { background:#2563eb; color:#fff; width:30px; height:30px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center; font-size:15px; }
+.flow { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.step { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:12px; padding:16px 14px; }
+.step .no { width:28px; height:28px; border-radius:50%; background:#2563eb; color:#fff; font-weight:800; display:inline-flex; align-items:center; justify-content:center; margin-bottom:8px; }
+.step .t { font-size:15px; font-weight:700; color:#fff; margin-bottom:6px; }
+.step .d { font-size:12.5px; color:#94a3b8; line-height:1.7; }
+.duo { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.panel { background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.09); border-radius:14px; padding:18px 20px; }
+.panel h3 { font-size:17px; margin-bottom:10px; }
+.panel .d { font-size:13.5px; color:#94a3b8; line-height:1.85; }
+.panel .d b { color:#cbd5e1; }
+.ws { background:linear-gradient(135deg,rgba(37,99,235,.1),rgba(6,182,212,.08)); border:1px solid rgba(96,165,250,.3); border-radius:14px; padding:18px 20px; margin-top:18px; }
+.ws h3 { color:#60a5fa; font-size:17px; margin-bottom:10px; }
+.ws .d { color:#cbd5e1; font-size:14px; line-height:1.85; }
+.ws .d b { color:#93c5fd; }
+.ws table { border-collapse:collapse; width:100%; font-size:13px; margin-top:8px; }
+.ws th { background:rgba(37,99,235,.35); color:#dbeafe; padding:6px 8px; border:1px solid rgba(255,255,255,.12); text-align:left; }
+.ws td { padding:6px 8px; border:1px solid rgba(255,255,255,.12); color:#cbd5e1; }
+.foot { margin-top:18px; padding-top:14px; border-top:1px solid rgba(255,255,255,.08); color:#64748b; font-size:13.5px; }
+</style>
+</head>
+<body>
+<div class="top"><span class="badge">RemoteConnecter</span><h1>feat：新增多终端支持（多会话 + 断线重连）</h1></div>
+<div class="sub">提交 <b>3472731</b>「feat: 新增多终端支持，Merge临时分支」· 2026-10-17 · 8 文件 <b style="color:#f87171;">+977/−225</b>｜分支 feat/term-multi-reconnect（10-01 起，10-14 补刷新回放）</div>
+
+<div class="sec-title"><span class="n">1</span>核心架构：TermSession 会话对象 + 全局 sessionMap</div>
+<div class="flow">
+  <div class="step"><div class="no">1</div><div class="t">每会话一个 xterm</div><div class="d">前端 sessions 数组持有全部会话实例；仅<b>前台会话持有 WebSocket</b>，后台会话切换时断开 WS——服务端保活，进程不杀。</div></div>
+  <div class="step"><div class="no">2</div><div class="t">attach 复用进程</div><div class="d">WS 可选参数 session=&lt;id&gt;：命中存活会话则 <b>attach 复用同一进程</b>（断线重连），否则新开会话。</div></div>
+  <div class="step"><div class="no">3</div><div class="t">会话生命周期</div><div class="d">DETACH_TIMEOUT=7200s 无人附着宽限 → 超时杀进程回收；reaper 线程 10s 扫描；输出队列上限 20000 条、回放缓冲 512KB，超出丢最旧。</div></div>
+</div>
+
+<div class="sec-title"><span class="n">2</span>断线重连与刷新恢复</div>
+<div class="duo">
+  <div class="panel"><h3 style="color:#60a5fa;">🔄 心跳保活 + 退避重连</h3><div class="d">PING_INTERVAL <b>15s</b> 心跳保 NAT/中间设备链路；重连退避 <b>1s 起、30s 封顶</b>；会话列表接口 /terminal/api/sessions 供刷新后恢复终端列表（仅返回 alive 会话）。</div></div>
+  <div class="panel"><h3 style="color:#60a5fa;">🖥 刷新回放缓冲</h3><div class="d">刷新后新 xterm 丢失全部转义序列状态（历史输出/备用屏/鼠标模式 ?1000h）→ 画面空白 + 鼠标失效同源。修复：服务端按会话保留<b>转义序列回放缓冲</b>（REPLAY_MAX 512KB），重连时回放重建画面。</div></div>
+</div>
+
+<div class="ws"><h3>🔧 WebSocket "Invalid frame header" 修复（REPORT-term-ws.md 全记录）</h3><div class="d"><b>症状</b>：刷新/重连时浏览器报 ws 连接 failed: Invalid frame header。<b>根因链</b>：flask_sock 0.7.0 在 werkzeug 模式下，WSGI handler 正常返回（未抛异常）会走普通 200 响应——「同页抢占」场景旧连接失权退出属<b>正常 return</b>；浏览器此刻仍在读帧，ASCII 字节（如 H=0x48）被当 WebSocket 帧解析 → 帧头非法。首轮修复（threaded=True）方向错误，与真因并存。</div>
+<table>
+<tr><th>位置</th><th>改动</th><th>作用</th></tr>
+<tr><td>term_bp.py _sealSocketAfterClose</td><td>发送 close 帧后立即 sock.shutdown(SHUT_WR) 封锁写方向</td><td>浏览器收到 CLOSE+FIN 干净收尾</td></tr>
+<tr><td>term.js connectWs 守卫</td><td>同一会话 readyState &lt;= 2 时禁止重复建连</td><td>消除触发源：重复点击已激活会话 / 快速连点开出第二条 WS 挤掉旧连接</td></tr>
+</table>
+<div class="d" style="margin-top:6px;"><b>验证</b>：修复前受控复现（刷新 → onclose code=1006 wasClean=false）；修复后简单刷新 / 输出爆发期刷新 / 连续双刷新 / 同页连点 / 快速切换全部零报错，切换关闭 code=1005 wasClean=true。MEMORY.md 同步标记 ✅（10-01 多终端 + 10-14 刷新回放）。</div></div>
+
+<div class="foot">信息图依据 20261018_mc-lhz_RemoteConnecter.diff 与 diff_summary_20261018.json 生成 · 参数/修复/验证均来自 term_bp.py / term.js / REPORT-term-ws.md 变更行</div>
+</body>
+</html>

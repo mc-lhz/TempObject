@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1500px; background: #f6f8f6; color: #14312b; padding: 46px 54px 50px;
+         font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+         background-image: radial-gradient(820px 380px at 92% -6%, rgba(16,185,129,.16), transparent 70%),
+                           radial-gradient(700px 360px at -4% 100%, rgba(20,184,166,.12), transparent 72%); }
+  .tag { display:inline-block; font-size:13px; letter-spacing:.14em; color:#0f766e;
+         background:#e6f4f1; border:1px solid #b8ddd6; border-radius:999px; padding:5px 14px; }
+  h1 { font-size:44px; line-height:1.2; margin:16px 0 10px; color:#0b2e28; }
+  h1 em { font-style:normal; color:#0d9488; }
+  .sub { font-size:16.5px; color:#4b6b64; line-height:1.75; max-width:1180px; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:24px; }
+  .kpi { background:#fff; border:1px solid #dbe7e3; border-radius:14px; padding:18px 20px;
+         box-shadow:0 6px 18px rgba(13,148,136,.06); }
+  .kpi .n { font-size:38px; font-weight:700; color:#0f766e; letter-spacing:-.02em; }
+  .kpi .n small { font-size:15px; color:#5b7a73; font-weight:500; margin-left:4px; }
+  .kpi .l { font-size:13.5px; color:#5b7a73; margin-top:6px; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:22px; }
+  .card { background:#fff; border:1px solid #dbe7e3; border-radius:16px; padding:20px 22px;
+          box-shadow:0 6px 18px rgba(13,148,136,.05); }
+  .card h2 { font-size:19px; color:#0b2e28; margin-bottom:14px; }
+  .card h2 span { color:#0d9488; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; }
+  th,td { text-align:left; padding:9px 8px; border-bottom:1px solid #e8f0ed; vertical-align:top; }
+  th { font-size:12.5px; color:#0f766e; letter-spacing:.04em; background:#f2f8f6; }
+  .mono { font-family:"SFMono-Regular",Menlo,monospace; font-size:12.5px; color:#215b52; }
+  .bar { height:22px; border-radius:6px; background:linear-gradient(90deg,#34d399,#0d9488); }
+  .barnum { font-weight:700; color:#0f766e; }
+  .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:6px; }
+  .step { background:#f2f8f6; border:1px dashed #b8ddd6; border-radius:12px; padding:13px 14px; }
+  .step .t { font-size:13px; font-weight:700; color:#0f766e; }
+  .step .d { font-size:12.5px; color:#4b6b64; line-height:1.65; margin-top:5px; }
+  .note { margin-top:18px; font-size:12.8px; color:#4b6b64; line-height:1.8;
+          border-left:3px solid #0d9488; padding-left:13px; }
+  .foot { margin-top:18px; font-size:12.3px; color:#7b998f; display:flex; justify-content:space-between; }
+</style>
+</head>
+<body>
+  <span class="tag">mc-lhz/XMYZ · 校园线 · 4 次提交</span>
+  <h1>把一所中学，<em>装进 857 行 HTML</em></h1>
+  <p class="sub">同一周里跑了两代实现：先是一份 3,685 行的手写「img2threejs 实景卫星高精度复刻」，
+     再重构成由数据驱动的 <span class="mono">xmyz-campus-3d</span>——单文件页面内联样式、脚本与场景数据，
+     只依赖 three.js r160，双击就能走。</p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="n">4<small>次提交</small></div><div class="l">12-19 → 12-20（UTC）</div></div>
+    <div class="kpi"><div class="n">25<small>文件</small></div><div class="l">末次提交 +10,328 行 / −0</div></div>
+    <div class="kpi"><div class="n">95<small>栋</small></div><div class="l">建筑轮廓（另 19 栋周边来自 OSM）</div></div>
+    <div class="kpi"><div class="n">35/35<small>测试</small></div><div class="l">Playwright 全绿，耗时 214.6 s</div></div>
+  </div>
+
+  <div class="cols">
+    <div class="card">
+      <h2>两代实现：<span>从手写到生成</span></h2>
+      <table>
+        <tr><th style="width:34%">维度</th><th>① 手写版</th><th>② 数据驱动版</th></tr>
+        <tr><td>入口文件</td><td class="mono">xmyz_campus_3d_map.html<br>3,685 行</td>
+            <td class="mono">xmyz-campus-3d/index.html<br>857 行 / 135,664 字节</td></tr>
+        <tr><td>依赖</td><td>three.js r128 + Tailwind CDN</td><td>仅 three.js r160（单文件内联）</td></tr>
+        <tr><td>场景来源</td><td>代码里逐步摆位</td><td class="mono">data/campus.json</td></tr>
+        <tr><td>构建方式</td><td>手工维护</td><td class="mono">tools/build_html.py<br>源码 + 数据 → 成品</td></tr>
+        <tr><td>地表</td><td>程序化地表</td><td>调色卫星贴图 3584×2816</td></tr>
+        <tr><td>验证</td><td>人工目测</td><td>Playwright 35 项 + report.json</td></tr>
+      </table>
+      <div class="note">周的两次提交记录了这个转向：<span class="mono">2eae87f</span>（+3,685，手写版 + 一份
+        <span class="mono">.litematic</span> 球场比例投影）→ <span class="mono">eb1aca3</span>（+10,328，生成式单文件）。</div>
+    </div>
+
+    <div class="card">
+      <h2>场景数据：<span>campus.json 里到底有什么</span></h2>
+      <table>
+        <tr><th style="width:40%">要素</th><th style="width:43%">相对规模</th><th>数量</th></tr>
+        <tr><td>建筑轮廓</td><td><div class="bar" style="width:100%"></div></td><td class="barnum">95 栋</td></tr>
+        <tr><td>周边建筑（OSM）</td><td><div class="bar" style="width:20%"></div></td><td class="barnum">19 栋</td></tr>
+        <tr><td>道路</td><td><div class="bar" style="width:78%"></div></td><td class="barnum">75 条</td></tr>
+        <tr><td>树木</td><td><div class="bar" style="width:100%;background:linear-gradient(90deg,#6ee7b7,#059669)"></div></td><td class="barnum">2,221 株</td></tr>
+        <tr><td>校区要素</td><td><div class="bar" style="width:22%"></div></td><td class="barnum">21 项</td></tr>
+        <tr><td>标注 / 视点</td><td><div class="bar" style="width:17%"></div></td><td class="barnum">16 / 9</td></tr>
+      </table>
+      <div class="note">建筑轮廓由 z19 卫星影像人工判读描摹，楼高为估值；周边来自
+        © OpenStreetMap contributors（ODbL）。东北侧地块在影像中仍处于施工期，页面自述「不作测绘依据」。</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:22px">
+    <h2>35 项自动化测试：<span>连「贴图挂了怎么办」都测了</span></h2>
+    <div class="steps">
+      <div class="step"><div class="t">加载</div><div class="d">遮罩 6.1 s 消失；加载阶段零脚本错误；WebGL 画布 960×600 与窗口一致</div></div>
+      <div class="step"><div class="t">贴图</div><div class="d">地表卫星贴图 3584×2816 正常载入；失效时回退程序化地表</div></div>
+      <div class="step"><div class="t">交互</div><div class="d">9 个视点、鼠标拖拽 / 滚轮 / 双击、键盘 WASD+QE、触屏单指双指</div></div>
+      <div class="step"><div class="t">画面</div><div class="d">鸟瞰非空（亮度标准差 33.3、颜色数 18,213），标题与机位符合预期</div></div>
+    </div>
+    <table style="margin-top:14px">
+      <tr><th style="width:16%">同日其它提交</th><th style="width:20%">规模</th><th>内容</th></tr>
+      <tr><td class="mono">17ed57c</td><td>48 文件 +409/−246</td>
+          <td>Minecraft 世界存档：<span class="mono">region/entities/poi/*.mca</span>、<span class="mono">level.dat</span>、
+              <span class="mono">playerdata</span>、<span class="mono">advancements</span>、<span class="mono">raids.dat</span></td></tr>
+      <tr><td class="mono">2eae87f</td><td>2 文件 +3,685</td>
+          <td>手写三维地图页 + <span class="mono">xmyz_jiezhong_library_courts.litematic</span>（图书馆球场比例投影）</td></tr>
+      <tr><td class="mono">8c31500</td><td>补丁过大未取到</td>
+          <td>说明为「2026-12-3 周末 + 2026-12-7 社团课成果：捷中图书馆推进」，其内容由后续提交承接</td></tr>
+    </table>
+  </div>
+
+  <div class="foot">
+    <span>mc-lhz/XMYZ：Minecraft 世界存档 + 校园三维可视化两条线并行</span>
+    <span>末次提交 eb1aca3 · 2026-12-20T02:12:17Z</span>
+  </div>
+</body>
+</html>
