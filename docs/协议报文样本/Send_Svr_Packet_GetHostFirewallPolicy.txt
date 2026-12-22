@@ -1,0 +1,514 @@
+# Send Svr Packet / GetHostFirewallPolicy   samples=3317
+
+--- <TIMESTAMP> <IPV6>.129 [[管理模块]] type=AgtReqstSvr serial=50884 len=251
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.301 [[管理模块]] type=AgtReqstSvr serial=51056 len=251
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.178 [[管理模块]] type=AgtReqstSvr serial=54931 len=251
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.972 [[管理模块]] type=AgtReqstSvr serial=142428 len=251
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.443 [[管理模块]] type=AgtReqstSvr serial=158897 len=251
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.511 [[管理模块]] type=AgtReqstSvr serial=161975 len=251
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.684 [[管理模块]] type=AgtReqstSvr serial=162131 len=251
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.886 [[管理模块]] type=AgtReqstSvr serial=250631 len=291
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>5986</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.994 [[管理模块]] type=AgtReqstSvr serial=260725 len=291
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>5986</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.415 [[管理模块]] type=AgtReqstSvr serial=372131 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.549 [[管理模块]] type=AgtReqstSvr serial=455272 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.733 [[管理模块]] type=AgtReqstSvr serial=456459 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.993 [[管理模块]] type=AgtReqstSvr serial=457709 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.417 [[管理模块]] type=AgtReqstSvr serial=31237 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.658 [[管理模块]] type=AgtReqstSvr serial=31472 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.982 [[管理模块]] type=AgtReqstSvr serial=31784 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.329 [[管理模块]] type=AgtReqstSvr serial=30256 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.516 [[管理模块]] type=AgtReqstSvr serial=30459 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.232 [[管理模块]] type=AgtReqstSvr serial=174193 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.967 [[管理模块]] type=AgtReqstSvr serial=1974912 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.364 [[管理模块]] type=AgtReqstSvr serial=3637318 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.406 [[管理模块]] type=AgtReqstSvr serial=5438350 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.449 [[管理模块]] type=AgtReqstSvr serial=7235397 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.544 [[管理模块]] type=AgtReqstSvr serial=21231 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.040 [[管理模块]] type=AgtReqstSvr serial=29731 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.940 [[管理模块]] type=AgtReqstSvr serial=173637 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.705 [[管理模块]] type=AgtReqstSvr serial=1974403 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.040 [[管理模块]] type=AgtReqstSvr serial=3636731 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.735 [[管理模块]] type=AgtReqstSvr serial=5437434 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.936 [[管理模块]] type=AgtReqstSvr serial=7233621 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.399 [[管理模块]] type=AgtReqstSvr serial=7585106 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.660 [[管理模块]] type=AgtReqstSvr serial=7587371 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.746 [[管理模块]] type=AgtReqstSvr serial=28953 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.204 [[管理模块]] type=AgtReqstSvr serial=30407 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.964 [[管理模块]] type=AgtReqstSvr serial=170172 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.749 [[管理模块]] type=AgtReqstSvr serial=181953 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.578 [[管理模块]] type=AgtReqstSvr serial=1982782 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.044 [[管理模块]] type=AgtReqstSvr serial=3636235 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.713 [[管理模块]] type=AgtReqstSvr serial=5436922 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.719 [[管理模块]] type=AgtReqstSvr serial=27542 len=261
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>

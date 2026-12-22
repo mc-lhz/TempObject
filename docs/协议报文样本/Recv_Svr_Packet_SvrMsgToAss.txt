@@ -1,0 +1,276 @@
+# Recv Svr Packet / SvrMsgToAss   samples=27
+
+--- <TIMESTAMP> <IPV6>.001 [[管理模块]] type=CslReqstAgt serial=58303985 len=142
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>TokenRecovery</WhatToDo>
+	<Msg></Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.001 [[管理模块]] type=CslReqstAgt serial=58303985 len=142
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>TokenRecovery</WhatToDo>
+	<Msg></Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.144 [[管理模块]] type=CslReqstAgt serial=27678950 len=142
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>TokenRecovery</WhatToDo>
+	<Msg></Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.195 [[管理模块]] type=CslReqstAgt serial=27678955 len=223
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.195 [[管理模块]] type=CslReqstAgt serial=27678955 len=223
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.195 [[管理模块]] type=CslReqstAgt serial=27678955 len=236
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.195 [[管理模块]] type=CslReqstAgt serial=27678955 len=236
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.257 [[管理模块]] type=CslReqstAgt serial=27678955 len=217
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.257 [[管理模块]] type=CslReqstAgt serial=27678955 len=217
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.111 [[管理模块]] type=CslReqstAgt serial=36537104 len=142
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>TokenRecovery</WhatToDo>
+	<Msg></Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.111 [[管理模块]] type=CslReqstAgt serial=36537104 len=142
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>TokenRecovery</WhatToDo>
+	<Msg></Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.694 [[管理模块]] type=CslReqstAgt serial=34951352 len=223
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.694 [[管理模块]] type=CslReqstAgt serial=34951352 len=223
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.757 [[管理模块]] type=CslReqstAgt serial=34951352 len=236
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.757 [[管理模块]] type=CslReqstAgt serial=34951352 len=236
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.757 [[管理模块]] type=CslReqstAgt serial=34951352 len=217
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.757 [[管理模块]] type=CslReqstAgt serial=34951352 len=217
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>设备[<IP>]已在其他电脑[<IP>]被下线,您的电脑稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.905 [[管理模块]] type=CslReqstAgt serial=38688663 len=239
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>用户[<PHONE>]将您的终端[<IP>,<IP>,<IP>]注销登录,您的终端稍后将会断网！</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.969 [[管理模块]] type=CslReqstAgt serial=38688663 len=227
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>用户[<PHONE>]将您的终端[<IP>,<IP>,<IP>]注销登录,您的终端稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.969 [[管理模块]] type=CslReqstAgt serial=38688663 len=221
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>用户[<PHONE>]将您的终端[<IP>,<IP>,<IP>]注销登录,您的终端稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.915 [[管理模块]] type=CslReqstAgt serial=38829619 len=229
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<AgentID>78709</AgentID>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>OfflineNotice</WhatToDo>
+	<Title>断网提醒</Title>
+	<Msg>您的计算机已失去网络访问权限!</Msg>
+	<TimeOut>300</TimeOut>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.915 [[管理模块]] type=CslReqstAgt serial=38829619 len=229
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<AgentID>78709</AgentID>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>OfflineNotice</WhatToDo>
+	<Title>断网提醒</Title>
+	<Msg>您的计算机已失去网络访问权限!</Msg>
+	<TimeOut>300</TimeOut>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.726 [[管理模块]] type=CslReqstAgt serial=16258305 len=220
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShowUserOneMsg</WhatToDo>
+	<Msg>用户[1[安全软件]6006285]将您的终端[<IP>]注销登录,您的终端稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+]]
+TRA <TIMESTAMP> <IPV6>.726 6344(7192) [[管理模块]] IsaNetwork.c(SvrReqstAgtThread:1348) Get CslReqstAgt Packet, TradeCode: SvrMsgToAss Serial: 16258305
+TRA <TIMESTAMP> <IPV6>.726 7492(13456) [[管理模块]] IsaNetwork.c(SvrReqstAgtThread:1348) Get CslReqstAgt Packet, TradeCode: SvrMsgToAss Serial: 16258305
+DBG <TIMESTAMP> <IPV6>.726 7492(13456) [[代理组件]] [模块]AssAutoCheck.cpp(PacketRecvCallBack:2072) 收到管理员消息: 用户[1[安全软件]6006285]将您的终端[<IP>]注销登录,您的终端稍后将会断网！
+DBG <TIMESTAMP> <IPV6>.726 7492(13456) [[管理模块]] If_Common.c(IsiIsDisturb:1051) 启动免打扰模式 [1]
+DBG <TIMESTAMP> <IPV6>.726 7492(13456) [[管理模块]] If_Tray.c(IsiShowBalloonMsgEx:643) 免打扰模式，不弹出气泡式消息: [提示] [用户[1[安全软件]6006285]将您的终端[<IP>]注销登录,您的终端稍后将会断网！]
+
+--- <TIMESTAMP> <IPV6>.789 [[管理模块]] type=CslReqstAgt serial=16258305 len=214
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>用户[1[安全软件]6006285]将您的终端[<IP>]注销登录,您的终端稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.789 [[管理模块]] type=CslReqstAgt serial=16258305 len=214
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>IpRenew</WhatToDo>
+	<Msg>用户[1[安全软件]6006285]将您的终端[<IP>]注销登录,您的终端稍后将会断网！</Msg>
+	<EnMsg></EnMsg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.789 [[管理模块]] type=CslReqstAgt serial=16258305 len=233
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>用户[1[安全软件]6006285]将您的终端[<IP>]注销登录,您的终端稍后将会断网！</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.790 [[管理模块]] type=CslReqstAgt serial=16258305 len=233
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrMsgToAss</TradeCode>
+	<WhatToDo>ShutdownNetwork</WhatToDo>
+	<ShutdownType>ForceShutdown</ShutdownType>
+	<Msg>用户[1[安全软件]6006285]将您的终端[<IP>]注销登录,您的终端稍后将会断网！</Msg>
+</[准入客户端]>

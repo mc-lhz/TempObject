@@ -1,0 +1,158 @@
+# Send Svr Packet / ControlInstallSetting   samples=12
+
+--- <TIMESTAMP> <IPV6>.886 [[管理模块]] type=AgtReqstSvr serial=252399 len=288
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>5986</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.772 [[管理模块]] type=AgtReqstSvr serial=6834117 len=288
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44674</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.483 [[管理模块]] type=AgtReqstSvr serial=2939887 len=288
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>48263</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.133 [[管理模块]] type=AgtReqstSvr serial=990344 len=287
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>5986</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.553 [[管理模块]] type=AgtReqstSvr serial=232554 len=289
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.693 [[管理模块]] type=AgtReqstSvr serial=302287 len=288
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>189397</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>39</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.307 [[管理模块]] type=AgtReqstSvr serial=482456 len=288
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.742 [[管理模块]] type=AgtReqstSvr serial=5304557 len=288
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.884 [[管理模块]] type=AgtReqstSvr serial=6399682 len=288
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>48201</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.747 [[管理模块]] type=AgtReqstSvr serial=21679241 len=288
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>48201</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.283 [[管理模块]] type=AgtReqstSvr serial=[安全软件]316 len=289
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>48201</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+]]
+
+--- <TIMESTAMP> <IPV6>.134 [[管理模块]] type=AgtReqstSvr serial=437512 len=287
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>48201</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>

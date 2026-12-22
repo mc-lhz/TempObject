@@ -1,0 +1,321 @@
+# Recv Svr Packet / ReportSoftInstalled   samples=40
+
+--- <TIMESTAMP> <IPV6>.982 [[管理模块]] type=SvrReplyAgt serial=91318 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.277 [[管理模块]] type=SvrReplyAgt serial=131723 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.190 [[管理模块]] type=SvrReplyAgt serial=4067537 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.886 [[管理模块]] type=SvrReplyAgt serial=226496 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.894 [[管理模块]] type=SvrReplyAgt serial=108824 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.818 [[管理模块]] type=SvrReplyAgt serial=3044063 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.204 [[管理模块]] type=SvrReplyAgt serial=521946 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.521 [[管理模块]] type=SvrReplyAgt serial=130350 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.830 [[管理模块]] type=SvrReplyAgt serial=108786 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.442 [[管理模块]] type=SvrReplyAgt serial=13233270 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.862 [[管理模块]] type=SvrReplyAgt serial=6453349 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.693 [[管理模块]] type=SvrReplyAgt serial=128265 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.610 [[管理模块]] type=SvrReplyAgt serial=10368499 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.903 [[管理模块]] type=SvrReplyAgt serial=130759 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.083 [[管理模块]] type=SvrReplyAgt serial=129663 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.355 [[管理模块]] type=SvrReplyAgt serial=8331081 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.626 [[管理模块]] type=SvrReplyAgt serial=129341 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.861 [[管理模块]] type=SvrReplyAgt serial=127444 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.986 [[管理模块]] type=SvrReplyAgt serial=130293 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.789 [[管理模块]] type=SvrReplyAgt serial=113653 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.418 [[管理模块]] type=SvrReplyAgt serial=10305160 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.583 [[管理模块]] type=SvrReplyAgt serial=108655 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.359 [[管理模块]] type=SvrReplyAgt serial=11384921 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.155 [[管理模块]] type=SvrReplyAgt serial=128287 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.363 [[管理模块]] type=SvrReplyAgt serial=121225 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.965 [[管理模块]] type=SvrReplyAgt serial=128170 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.473 [[管理模块]] type=SvrReplyAgt serial=2862522 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.827 [[管理模块]] type=SvrReplyAgt serial=124097 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.418 [[管理模块]] type=SvrReplyAgt serial=124660 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.429 [[管理模块]] type=SvrReplyAgt serial=2144115 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.243 [[管理模块]] type=SvrReplyAgt serial=154088 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.655 [[管理模块]] type=SvrReplyAgt serial=40390 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.450 [[管理模块]] type=SvrReplyAgt serial=114963 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.361 [[管理模块]] type=SvrReplyAgt serial=121079 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.396 [[管理模块]] type=SvrReplyAgt serial=49980 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.889 [[管理模块]] type=SvrReplyAgt serial=590281 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.671 [[管理模块]] type=SvrReplyAgt serial=112881 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.852 [[管理模块]] type=SvrReplyAgt serial=10551973 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.858 [[管理模块]] type=SvrReplyAgt serial=3003327 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.125 [[管理模块]] type=SvrReplyAgt serial=129247 len=171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportSoftInstalled</TradeCode>
+	<AgentID>78709</AgentID>
+</[准入客户端]>

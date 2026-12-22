@@ -1,0 +1,1161 @@
+# Recv Svr Packet / GetIdentityAuthPolicy   samples=329
+
+--- <TIMESTAMP> <IPV6>.442 [[管理模块]] type=SvrReplyAgt serial=53243 len=455
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>1</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.295 [[管理模块]] type=SvrReplyAgt serial=39699 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.473 [[管理模块]] type=SvrReplyAgt serial=36562 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.892 [[管理模块]] type=SvrReplyAgt serial=36524 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.736 [[管理模块]] type=SvrReplyAgt serial=35578 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.221 [[管理模块]] type=SvrReplyAgt serial=35212 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.155 [[管理模块]] type=SvrReplyAgt serial=35542 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.173 [[管理模块]] type=SvrReplyAgt serial=35250 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.417 [[管理模块]] type=SvrReplyAgt serial=30088 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.979 [[管理模块]] type=SvrReplyAgt serial=35915 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.820 [[管理模块]] type=SvrReplyAgt serial=37493 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.639 [[管理模块]] type=SvrReplyAgt serial=36546 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.561 [[管理模块]] type=SvrReplyAgt serial=37605 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.067 [[管理模块]] type=SvrReplyAgt serial=36349 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.475 [[管理模块]] type=SvrReplyAgt serial=38019 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.920 [[管理模块]] type=SvrReplyAgt serial=36676 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.618 [[管理模块]] type=SvrReplyAgt serial=37750 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.809 [[管理模块]] type=SvrReplyAgt serial=40503 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.322 [[管理模块]] type=SvrReplyAgt serial=37135 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.611 [[管理模块]] type=SvrReplyAgt serial=38463 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.474 [[管理模块]] type=SvrReplyAgt serial=36314 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.154 [[管理模块]] type=SvrReplyAgt serial=35810 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.656 [[管理模块]] type=SvrReplyAgt serial=35542 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.998 [[管理模块]] type=SvrReplyAgt serial=35869 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.209 [[管理模块]] type=SvrReplyAgt serial=36965 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.157 [[管理模块]] type=SvrReplyAgt serial=36914 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.189 [[管理模块]] type=SvrReplyAgt serial=36781 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.417 [[管理模块]] type=SvrReplyAgt serial=36344 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.535 [[管理模块]] type=SvrReplyAgt serial=28401 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.272 [[管理模块]] type=SvrReplyAgt serial=34411 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.504 [[管理模块]] type=SvrReplyAgt serial=35989 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.635 [[管理模块]] type=SvrReplyAgt serial=36538 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.280 [[管理模块]] type=SvrReplyAgt serial=37324 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.993 [[管理模块]] type=SvrReplyAgt serial=36810 len=456
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>0</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.462 [[管理模块]] type=SvrReplyAgt serial=36646 len=455
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>1</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.745 [[管理模块]] type=SvrReplyAgt serial=34775 len=455
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>1</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.166 [[管理模块]] type=SvrReplyAgt serial=33161 len=455
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>1</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.029 [[管理模块]] type=SvrReplyAgt serial=35721 len=455
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>1</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.337 [[管理模块]] type=SvrReplyAgt serial=37201 len=455
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>1</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.365 [[管理模块]] type=SvrReplyAgt serial=35308 len=455
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetIdentityAuthPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Updated</PolicyState>
+	<CurrentEnforceType>rbridge</CurrentEnforceType>
+	<IdentityAuthPolicy>
+		<CheckAgent>0</CheckAgent>
+		<HowLongNotInsert>9999999999999</HowLongNotInsert>
+		<DefaultAuthType>User</DefaultAuthType>
+		<AllowAuthType>User|Guest</AllowAuthType>
+		<IsAuthInterval></IsAuthInterval>
+		<AuthInterval>10</AuthInterval>
+		<IsAutoRepair>1</IsAutoRepair>
+		<SupportNat>1</SupportNat>
+		<SuportDSM>0</SuportDSM>
+		<IsRegistered>1</IsRegistered>
+		<IsForbid>0</IsForbid>
+		<IsNeedAuth>1</IsNeedAuth>
+		<IsCanGetGuestCode>1</IsCanGetGuestCode>
+		<PswChgUrl>/a/changePass.php</PswChgUrl>
+		<SceneID>29</SceneID>
+		<SceneName></SceneName>
+		<PolicyID>5</PolicyID>
+	</IdentityAuthPolicy>
+</[准入客户端]>

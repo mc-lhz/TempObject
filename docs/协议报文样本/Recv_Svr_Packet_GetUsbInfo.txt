@@ -1,0 +1,361 @@
+# Recv Svr Packet / GetUsbInfo   samples=243
+
+--- <TIMESTAMP> <IPV6>.386 [[管理模块]] type=SvrReplyAgt serial=11816220 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.574 [[管理模块]] type=SvrReplyAgt serial=11816377 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.829 [[管理模块]] type=SvrReplyAgt serial=11816610 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.015 [[管理模块]] type=SvrReplyAgt serial=11816798 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.478 [[管理模块]] type=SvrReplyAgt serial=11819374 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.429 [[管理模块]] type=SvrReplyAgt serial=8918663 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.550 [[管理模块]] type=SvrReplyAgt serial=8918819 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.738 [[管理模块]] type=SvrReplyAgt serial=8923983 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.924 [[管理模块]] type=SvrReplyAgt serial=8924124 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.506 [[管理模块]] type=SvrReplyAgt serial=8921389 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.191 [[管理模块]] type=SvrReplyAgt serial=3053580 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.379 [[管理模块]] type=SvrReplyAgt serial=3053721 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.631 [[管理模块]] type=SvrReplyAgt serial=3051811 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.819 [[管理模块]] type=SvrReplyAgt serial=3052015 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.235 [[管理模块]] type=SvrReplyAgt serial=3056547 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.703 [[管理模块]] type=SvrReplyAgt serial=3638000 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.965 [[管理模块]] type=SvrReplyAgt serial=6731626 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.134 [[管理模块]] type=SvrReplyAgt serial=6731767 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.366 [[管理模块]] type=SvrReplyAgt serial=6740493 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.551 [[管理模块]] type=SvrReplyAgt serial=6740681 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.973 [[管理模块]] type=SvrReplyAgt serial=6742858 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.621 [[管理模块]] type=SvrReplyAgt serial=7243483 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.000 [[管理模块]] type=SvrReplyAgt serial=9006277 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.180 [[管理模块]] type=SvrReplyAgt serial=9006418 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.372 [[管理模块]] type=SvrReplyAgt serial=9002357 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.556 [[管理模块]] type=SvrReplyAgt serial=9002513 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.956 [[管理模块]] type=SvrReplyAgt serial=9010318 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.472 [[管理模块]] type=SvrReplyAgt serial=10836803 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.990 [[管理模块]] type=SvrReplyAgt serial=3443174 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.177 [[管理模块]] type=SvrReplyAgt serial=3443330 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.367 [[管理模块]] type=SvrReplyAgt serial=3441904 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.556 [[管理模块]] type=SvrReplyAgt serial=3442045 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.968 [[管理模块]] type=SvrReplyAgt serial=3447306 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.129 [[管理模块]] type=SvrReplyAgt serial=3636478 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.028 [[管理模块]] type=SvrReplyAgt serial=31728 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.349 [[管理模块]] type=SvrReplyAgt serial=12626465 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.536 [[管理模块]] type=SvrReplyAgt serial=12626637 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.789 [[管理模块]] type=SvrReplyAgt serial=12629807 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.979 [[管理模块]] type=SvrReplyAgt serial=12629995 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.565 [[管理模块]] type=SvrReplyAgt serial=12629651 len=176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>

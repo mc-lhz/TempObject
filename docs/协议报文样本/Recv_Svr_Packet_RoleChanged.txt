@@ -1,0 +1,361 @@
+# Recv Svr Packet / RoleChanged   samples=49
+
+--- <TIMESTAMP> <IPV6>.989 [[管理模块]] type=SvrReqstAgt serial=939246 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.989 [[管理模块]] type=SvrReqstAgt serial=939246 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.018 [[管理模块]] type=SvrReqstAgt serial=519262 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.232 [[管理模块]] type=SvrReqstAgt serial=514920 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.232 [[管理模块]] type=SvrReqstAgt serial=514920 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.578 [[管理模块]] type=SvrReqstAgt serial=212509 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.578 [[管理模块]] type=SvrReqstAgt serial=212509 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.209 [[管理模块]] type=SvrReqstAgt serial=29874 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.195 [[管理模块]] type=SvrReqstAgt serial=26192 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.195 [[管理模块]] type=SvrReqstAgt serial=26192 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.915 [[管理模块]] type=SvrReqstAgt serial=278718 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.915 [[管理模块]] type=SvrReqstAgt serial=278718 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.533 [[管理模块]] type=SvrReqstAgt serial=810742 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.890 [[管理模块]] type=SvrReqstAgt serial=518711 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.890 [[管理模块]] type=SvrReqstAgt serial=518711 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.510 [[管理模块]] type=SvrReqstAgt serial=37425 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.541 [[管理模块]] type=SvrReqstAgt serial=37425 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.099 [[管理模块]] type=SvrReqstAgt serial=378039 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.115 [[管理模块]] type=SvrReqstAgt serial=378039 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.694 [[管理模块]] type=SvrReqstAgt serial=55637 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.694 [[管理模块]] type=SvrReqstAgt serial=55637 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.350 [[管理模块]] type=SvrReqstAgt serial=693776 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.460 [[管理模块]] type=SvrReqstAgt serial=71470 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.460 [[管理模块]] type=SvrReqstAgt serial=71470 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.415 [[管理模块]] type=SvrReqstAgt serial=155721 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.415 [[管理模块]] type=SvrReqstAgt serial=155721 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.007 [[管理模块]] type=SvrReqstAgt serial=550900 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.851 [[管理模块]] type=SvrReqstAgt serial=201371 len=172
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>2</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.851 [[管理模块]] type=SvrReqstAgt serial=201371 len=172
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>2</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.924 [[管理模块]] type=SvrReqstAgt serial=133866 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.924 [[管理模块]] type=SvrReqstAgt serial=133866 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.788 [[管理模块]] type=SvrReqstAgt serial=80280 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.804 [[管理模块]] type=SvrReqstAgt serial=80280 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.794 [[管理模块]] type=SvrReqstAgt serial=129519 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.841 [[管理模块]] type=SvrReqstAgt serial=129519 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.531 [[管理模块]] type=SvrReqstAgt serial=842018 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.547 [[管理模块]] type=SvrReqstAgt serial=842018 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.898 [[管理模块]] type=SvrReqstAgt serial=870171 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.914 [[管理模块]] type=SvrReqstAgt serial=870171 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.336 [[管理模块]] type=SvrReqstAgt serial=732007 len=173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>RoleChanged</TradeCode>
+	<AgentID>78709</AgentID>
+	<RoleID>28</RoleID>
+</[准入客户端]>

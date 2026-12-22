@@ -1,0 +1,853 @@
+# Recv Svr Packet / GetSecurityCheckPolicy   samples=12
+
+--- <TIMESTAMP> <IPV6>.986 [[管理模块]] type=SvrReplyAgt serial=259304 len=972
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult></LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck></FastCheck>
+			<SafetyMonitor></SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>19</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.065 [[管理模块]] type=SvrReplyAgt serial=6835909 len=974
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult>success</LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck>0</FastCheck>
+			<SafetyMonitor>0</SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>1</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.865 [[管理模块]] type=SvrReplyAgt serial=2938581 len=971
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult></LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck>0</FastCheck>
+			<SafetyMonitor>0</SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>1</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.836 [[管理模块]] type=SvrReplyAgt serial=999485 len=969
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult></LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck>0</FastCheck>
+			<SafetyMonitor>0</SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>1</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.428 [[管理模块]] type=SvrReplyAgt serial=9963416 len=968
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult>success</LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck>0</FastCheck>
+			<SafetyMonitor>0</SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>1</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.070 [[管理模块]] type=SvrReplyAgt serial=236440 len=965
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult></LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck>0</FastCheck>
+			<SafetyMonitor>0</SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>1</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.010 [[管理模块]] type=SvrReplyAgt serial=477474 len=964
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult></LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck>0</FastCheck>
+			<SafetyMonitor>0</SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>1</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.914 [[管理模块]] type=SvrReplyAgt serial=4587596 len=973
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult>success</LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck>0</FastCheck>
+			<SafetyMonitor>0</SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>1</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.461 [[管理模块]] type=SvrReplyAgt serial=5304031 len=969
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult></LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck>0</FastCheck>
+			<SafetyMonitor>0</SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>1</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.846 [[管理模块]] type=SvrReplyAgt serial=6399740 len=974
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult>success</LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck>0</FastCheck>
+			<SafetyMonitor>0</SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>1</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.936 [[管理模块]] type=SvrReplyAgt serial=361162 len=973
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult>success</LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck>0</FastCheck>
+			<SafetyMonitor>0</SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>1</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.098 [[管理模块]] type=SvrReplyAgt serial=437136 len=967
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<PolicyState>Update</PolicyState>
+	<PolicyID>5</PolicyID>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<LastFaultTime><TIMESTAMP> <IPV6></LastFaultTime>
+	<LastCheckTime><TIMESTAMP> <IPV6></LastCheckTime>
+	<LastCheckResult>success</LastCheckResult>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<SecurityCheckPolicy>
+		<CheckParam>
+			<CheckIntervalDay>365</CheckIntervalDay>
+			<IsSafeCheck>1</IsSafeCheck>
+			<IsAutoRepair>1</IsAutoRepair>
+			<NoPassCutNet>0</NoPassCutNet>
+			<ClientCheckTitle>0</ClientCheckTitle>
+			<InstallAssistant>0</InstallAssistant>
+			<DeskLinkName></DeskLinkName>
+			<AboutTitle>[准入客户端][客户端组件]</AboutTitle>
+			<AboutMessage>[准入客户端][客户端组件]  版权所有 {CopyrightTime}  Company 保留所有权利。</AboutMessage>
+			<HideMenu>补丁检查与修复,申请远程协助</HideMenu>
+			<IsChangePassword>0</IsChangePassword>
+			<HideAssistant>0</HideAssistant>
+			<ReCheck>0</ReCheck>
+			<ReCheckTime>30</ReCheckTime>
+			<Disturb>1</Disturb>
+			<DelDevice>1</DelDevice>
+			<Navigation>
+				<IsShow></IsShow>
+				<Item>
+					<Name></Name>
+					<Url></Url>
+				</Item>
+			</Navigation>
+			<AssExitBtnShow>0</AssExitBtnShow>
+			<AuthInterval>600</AuthInterval>
+			<IsUseMiniAuthWnd>0</IsUseMiniAuthWnd>
+			<IsOpenNetworkBeforeLogon>0</IsOpenNetworkBeforeLogon>
+			<IsAuthorizedAccess></IsAuthorizedAccess>
+			<FastCheck>0</FastCheck>
+			<SafetyMonitor>0</SafetyMonitor>
+		</CheckParam>
+		<CheckItems>
+			<Item>
+				<ItemID>68</ItemID>
+				<InsideName>CheckAntiVirusSoft</InsideName>
+				<IsAutoRepair>1</IsAutoRepair>
+				<Key>Yes</Key>
+				<ItemIndexOf>1</ItemIndexOf>
+				<CheckPeriod>43200</CheckPeriod>
+			</Item>
+		</CheckItems>
+		<ReCheckActions>
+			<OpenReCheckAction>0</OpenReCheckAction>
+			<AfterReboot>0</AfterReboot>
+			<ScreensaversRecovery>0</ScreensaversRecovery>
+			<SleepRecovery>0</SleepRecovery>
+			<UnLock>0</UnLock>
+			<SwitchUser>0</SwitchUser>
+			<Logout>0</Logout>
+			<NoOperation>0</NoOperation>
+			<NoOperation_Time>0</NoOperation_Time>
+		</ReCheckActions>
+		<RepairConf>7</RepairConf>
+	</SecurityCheckPolicy>
+</[准入客户端]>

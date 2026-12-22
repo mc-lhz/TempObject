@@ -1,0 +1,290 @@
+# Recv Svr Packet / SvrNoticeToAgent   samples=24
+
+--- <TIMESTAMP> <IPV6>.334 [[管理模块]] type=SvrReqstAgt serial=266045 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.334 [[管理模块]] type=SvrReqstAgt serial=266045 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.798 [[管理模块]] type=SvrReqstAgt serial=588081 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.798 [[管理模块]] type=SvrReqstAgt serial=588081 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.912 [[管理模块]] type=SvrReqstAgt serial=683269 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.912 [[管理模块]] type=SvrReqstAgt serial=683269 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.821 [[管理模块]] type=SvrReqstAgt serial=283941 len=270
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NotifyWebProtocolConfigChanged</WhatToDo>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<Msg>重定向URL配置发生变更！</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.837 [[管理模块]] type=SvrReqstAgt serial=283941 len=270
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NotifyWebProtocolConfigChanged</WhatToDo>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<Msg>重定向URL配置发生变更！</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.512 [[管理模块]] type=SvrReqstAgt serial=962978 len=270
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NotifyWebProtocolConfigChanged</WhatToDo>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<Msg>重定向URL配置发生变更！</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.528 [[管理模块]] type=SvrReqstAgt serial=962978 len=270
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NotifyWebProtocolConfigChanged</WhatToDo>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<Msg>重定向URL配置发生变更！</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.696 [[管理模块]] type=SvrReqstAgt serial=328695 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.696 [[管理模块]] type=SvrReqstAgt serial=328695 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.680 [[管理模块]] type=SvrReqstAgt serial=324592 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.680 [[管理模块]] type=SvrReqstAgt serial=324592 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.743 [[管理模块]] type=SvrReqstAgt serial=369378 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.743 [[管理模块]] type=SvrReqstAgt serial=369378 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.153 [[管理模块]] type=SvrReqstAgt serial=855848 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.153 [[管理模块]] type=SvrReqstAgt serial=855848 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.753 [[管理模块]] type=SvrReqstAgt serial=469948 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.753 [[管理模块]] type=SvrReqstAgt serial=469948 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.178 [[管理模块]] type=SvrReqstAgt serial=755955 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.178 [[管理模块]] type=SvrReqstAgt serial=755955 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.946 [[管理模块]] type=SvrReqstAgt serial=536943 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.039 [[管理模块]] type=SvrReqstAgt serial=641956 len=264
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>SvrNoticeToAgent</TradeCode>
+	<AgentID>78709</AgentID>
+	<WhatToDo>NoticeNetStateChanged</WhatToDo>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<Msg>您的网络受限，请认证安检</Msg>
+</[准入客户端]>
+]]
+TRA <TIMESTAMP> <IPV6>.040 6344(3156) [[管理模块]] IsaNetwork.c(SvrReqstAgtThread:1348) Get SvrReqstAgt Packet, TradeCode: SvrNoticeToAgent Serial: 641956
+TRA <TIMESTAMP> <IPV6>.040 7492(6268) [[管理模块]] IsaNetwork.c(SvrReqstAgtThread:1348) Get SvrReqstAgt Packet, TradeCode: SvrNoticeToAgent Serial: 641956
+DBG <TIMESTAMP> <IPV6>.040 7492(6268) [[代理组件]] [模块]AssAutoCheck.cpp(PacketRecvNoticeFrom[模块]Svr:2522) 收到终端网络状态变更通知
+DBG <TIMESTAMP> <IPV6>.041 7492(6268) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <Head><WaitTime>0</WaitTime><WhatToDo>CallOneFunc</WhatToDo><WhereIsModule>[模块]SoftAccessControlGateway.dll</WhereIsModule><WhatFuncToCall>UpdateSoftGatewayPolicy</WhatFuncToCall><NeedReply>1</NeedReply><SystemMode>0</SystemMode></Head> 
+ pRequest: 
+DBG <TIMESTAMP> <IPV6>.041 7492(6268) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <Head><WaitTime>0</WaitTime><WhatToDo>CallOneFunc</WhatToDo><WhereIsModule>[模块]HostFirewall.dll</WhereIsModule><WhatFuncToCall>UpdateHostfirewallConfig</WhatFuncToCall><NeedReply>1</NeedReply><SystemMode>0</SystemMode></Head> 
+ pRequest: 
+DBG <TIMESTAMP> <IPV6>.041 7492(9828) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：[模块]SoftAccessControlGateway.dll 
+函数名：UpdateSoftGatewayPolicy 
+参数：
+DBG <TIMESTAMP> <IPV6>.041 7492(6268) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <Head><WaitTime>0</WaitTime><WhatToDo>CallOneFunc</WhatToDo><WhereIsModule>[模块]CriticalResourceProtect.dll</WhereIsModule><WhatFuncToCall>UpdateCriticalResProtectPolicy</WhatFuncToCall><NeedReply>1</NeedReply><SystemMode>0</SystemMode></Head> 
+ pRequest: 
+DBG <TIMESTAMP> <IPV6>.042 7492(5980) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：[模块]HostFirewall.dll 
+函数名：UpdateHostfirewallConfig 
+参数：

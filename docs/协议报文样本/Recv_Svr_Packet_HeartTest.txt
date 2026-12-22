@@ -1,0 +1,515 @@
+# Recv Svr Packet / HeartTest   samples=99992
+
+--- <TIMESTAMP> <IPV6>.686 [[管理模块]] type=SvrReplyAgt serial=45294 len=239
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.855 [[管理模块]] type=SvrReplyAgt serial=75497 len=239
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.984 [[管理模块]] type=SvrReplyAgt serial=105653 len=239
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.582 [[管理模块]] type=SvrReplyAgt serial=203020 len=239
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.711 [[管理模块]] type=SvrReplyAgt serial=233161 len=239
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.732 [[管理模块]] type=SvrReplyAgt serial=172911 len=239
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.928 [[管理模块]] type=SvrReplyAgt serial=263302 len=281
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>5986</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.095 [[管理模块]] type=SvrReplyAgt serial=293505 len=281
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>5986</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.259 [[管理模块]] type=SvrReplyAgt serial=323677 len=281
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>5986</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.472 [[管理模块]] type=SvrReplyAgt serial=353848 len=281
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>5986</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.602 [[管理模块]] type=SvrReplyAgt serial=384052 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.751 [[管理模块]] type=SvrReplyAgt serial=414177 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.893 [[管理模块]] type=SvrReplyAgt serial=444317 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.401 [[管理模块]] type=SvrReplyAgt serial=35077 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.545 [[管理模块]] type=SvrReplyAgt serial=65264 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.689 [[管理模块]] type=SvrReplyAgt serial=95420 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.869 [[管理模块]] type=SvrReplyAgt serial=125561 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.022 [[管理模块]] type=SvrReplyAgt serial=155749 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.180 [[管理模块]] type=SvrReplyAgt serial=185889 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.331 [[管理模块]] type=SvrReplyAgt serial=216061 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.474 [[管理模块]] type=SvrReplyAgt serial=246202 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.625 [[管理模块]] type=SvrReplyAgt serial=276342 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.772 [[管理模块]] type=SvrReplyAgt serial=306499 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.954 [[管理模块]] type=SvrReplyAgt serial=336639 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.100 [[管理模块]] type=SvrReplyAgt serial=366827 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.299 [[管理模块]] type=SvrReplyAgt serial=396983 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.470 [[管理模块]] type=SvrReplyAgt serial=427170 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.650 [[管理模块]] type=SvrReplyAgt serial=457342 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.780 [[管理模块]] type=SvrReplyAgt serial=487514 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.970 [[管理模块]] type=SvrReplyAgt serial=517639 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.164 [[管理模块]] type=SvrReplyAgt serial=547842 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.358 [[管理模块]] type=SvrReplyAgt serial=578030 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.550 [[管理模块]] type=SvrReplyAgt serial=608233 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.733 [[管理模块]] type=SvrReplyAgt serial=638420 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.924 [[管理模块]] type=SvrReplyAgt serial=668608 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.113 [[管理模块]] type=SvrReplyAgt serial=698811 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.570 [[管理模块]] type=SvrReplyAgt serial=28527 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.720 [[管理模块]] type=SvrReplyAgt serial=58652 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.904 [[管理模块]] type=SvrReplyAgt serial=88808 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.048 [[管理模块]] type=SvrReplyAgt serial=118980 len=249
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>HeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>

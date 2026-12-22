@@ -1,0 +1,11 @@
+# Recv Svr Packet / Hea   samples=1
+
+--- <TIMESTAMP> <IPV6>.834 [[管理模块]] type=None serial=None len=None
+TRA <TIMESTAMP> <IPV6>.834 5200(8468) [[管理模块]] If_PolicyMgr.c(GetAgentPolicyList:1038) [PolicyMgr] Update PolicyList completeeartTest</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>48201</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>

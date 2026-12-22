@@ -1,0 +1,181 @@
+# Send Svr Packet / GetSecurityCheckPolicy   samples=12
+
+--- <TIMESTAMP> <IPV6>.860 [[管理模块]] type=AgtReqstSvr serial=259304 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.941 [[管理模块]] type=AgtReqstSvr serial=6835909 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.739 [[管理模块]] type=AgtReqstSvr serial=2938581 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.738 [[管理模块]] type=AgtReqstSvr serial=999485 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.320 [[管理模块]] type=AgtReqstSvr serial=9963416 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.960 [[管理模块]] type=AgtReqstSvr serial=236440 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.893 [[管理模块]] type=AgtReqstSvr serial=477474 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.792 [[管理模块]] type=AgtReqstSvr serial=4587596 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.336 [[管理模块]] type=AgtReqstSvr serial=5304031 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.800 [[管理模块]] type=AgtReqstSvr serial=6399740 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.571 [[管理模块]] type=AgtReqstSvr serial=361162 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.977 [[管理模块]] type=AgtReqstSvr serial=437136 len=283
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckPolicy</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RoleID>28</RoleID>
+	<PolicyID>5</PolicyID>
+</[准入客户端]>

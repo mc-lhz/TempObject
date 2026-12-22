@@ -1,0 +1,600 @@
+# Send Svr Packet / ReportCheckResult   samples=14
+
+--- <TIMESTAMP> <IPV6>.154 [[管理模块]] type=AgtReqstSvr serial=259433 len=987
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>5986</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.5200</SoftVersion>
+				<DatabaseVersion>20250804</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.989 [[管理模块]] type=AgtReqstSvr serial=6836859 len=987
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44674</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.5221</SoftVersion>
+				<DatabaseVersion>20251211</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.726 [[管理模块]] type=AgtReqstSvr serial=2940654 len=988
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>48263</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.7586</SoftVersion>
+				<DatabaseVersion>20260108</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.343 [[管理模块]] type=AgtReqstSvr serial=995835 len=987
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>5986</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.7586</SoftVersion>
+				<DatabaseVersion>20260108</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.989 [[管理模块]] type=AgtReqstSvr serial=9965543 len=987
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.7586</SoftVersion>
+				<DatabaseVersion>20260716</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.803 [[管理模块]] type=AgtReqstSvr serial=235776 len=988
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.7586</SoftVersion>
+				<DatabaseVersion>20260903</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.067 [[管理模块]] type=AgtReqstSvr serial=304098 len=400
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>189397</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>39</SceneID>
+	<CheckResult>success</CheckResult>
+	<CheckScore>100</CheckScore>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<IsSafeCheck>0</IsSafeCheck>
+	<PolicyId>7</PolicyId>
+	<AuthType>Guest</AuthType>
+	<AuthTime></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.622 [[管理模块]] type=AgtReqstSvr serial=482004 len=986
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.7586</SoftVersion>
+				<DatabaseVersion>20260903</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.477 [[管理模块]] type=AgtReqstSvr serial=4590408 len=989
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.7586</SoftVersion>
+				<DatabaseVersion>20260924</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.054 [[管理模块]] type=AgtReqstSvr serial=5294894 len=990
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.7586</SoftVersion>
+				<DatabaseVersion>20261010</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.275 [[管理模块]] type=AgtReqstSvr serial=6392437 len=987
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>48201</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.7586</SoftVersion>
+				<DatabaseVersion>20261022</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.056 [[管理模块]] type=AgtReqstSvr serial=21683226 len=457
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>48201</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.547 [[管理模块]] type=AgtReqstSvr serial=356842 len=990
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>48201</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.7586</SoftVersion>
+				<DatabaseVersion>20261112</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.580 [[管理模块]] type=AgtReqstSvr serial=438785 len=985
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportCheckResult</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>48201</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<Result>
+		<ItemID>68</ItemID>
+		<Key>Yes</Key>
+		<IsAutoRepair>1</IsAutoRepair>
+		<Rate>20</Rate>
+		<DllVersion>5, 2, 0, 1</DllVersion>
+		<CheckType>
+			<InsideName>CheckAntiVirusSoft</InsideName>
+			<OutsideName>杀毒软件检查</OutsideName>
+			<Desc>防病毒软件有助于保护您的计算机免受大多数病毒、蠕虫、特洛伊木马以及其他进行恶意破坏的入侵者的攻击。 它们可以删除文件、访问个人数据或使用您的计算机攻击其他计算机。通用杀毒软件：指Windows操作系统能识别的任何一款杀毒软件，该选项支持Windows XP SP2及以上版本的操作系统</Desc>
+			<Result>Yes</Result>
+			<Message>杀毒软件检查符合管理员要求</Message>
+			<Info>
+				<AntiVirusName>[安全软件]</AntiVirusName>
+				<SoftVersion>10.0.0.7586</SoftVersion>
+				<DatabaseVersion>20261112</DatabaseVersion>
+				<IsRuning>Yes</IsRuning>
+				<IsOpenActiveDefense>Yes</IsOpenActiveDefense>
+			</Info>
+		</CheckType>
+	</Result>
+	<RemainRepairDays>7</RemainRepairDays>
+	<CheckResult>success</CheckResult>
+	<UpdateFaultTime>now</UpdateFaultTime>
+	<CheckScore>100</CheckScore>
+	<IsSafeCheck>1</IsSafeCheck>
+	<Recheck>0</Recheck>
+	<AuditStatus>0</AuditStatus>
+	<PolicyId>5</PolicyId>
+	<AuthType>WebAuth</AuthType>
+	<AuthTime><TIMESTAMP> <IPV6></AuthTime>
+	<UserName>[用户]</UserName>
+	<IsResultChanged>1</IsResultChanged>
+</[准入客户端]>

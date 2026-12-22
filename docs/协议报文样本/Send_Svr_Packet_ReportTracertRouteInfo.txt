@@ -1,0 +1,678 @@
+# Send Svr Packet / ReportTracertRouteInfo   samples=994
+
+--- <TIMESTAMP> <IPV6>.442 [[管理模块]] type=AgtReqstSvr serial=50637 len=331
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.851 [[管理模块]] type=AgtReqstSvr serial=56043 len=331
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.998 [[管理模块]] type=AgtReqstSvr serial=172652 len=331
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.892 [[管理模块]] type=AgtReqstSvr serial=36650 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.374 [[管理模块]] type=AgtReqstSvr serial=41119 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.673 [[管理模块]] type=AgtReqstSvr serial=31659 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.505 [[管理模块]] type=AgtReqstSvr serial=37503 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.541 [[管理模块]] type=AgtReqstSvr serial=170534 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.478 [[管理模块]] type=AgtReqstSvr serial=32584 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.161 [[管理模块]] type=AgtReqstSvr serial=38256 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.217 [[管理模块]] type=AgtReqstSvr serial=171334 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.745 [[管理模块]] type=AgtReqstSvr serial=31506 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.134 [[管理模块]] type=AgtReqstSvr serial=37928 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.342 [[管理模块]] type=AgtReqstSvr serial=167115 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.059 [[管理模块]] type=AgtReqstSvr serial=178818 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.344 [[管理模块]] type=AgtReqstSvr serial=23691 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.563 [[管理模块]] type=AgtReqstSvr serial=28910 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.068 [[管理模块]] type=AgtReqstSvr serial=209426 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.237 [[管理模块]] type=AgtReqstSvr serial=10747597 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.752 [[管理模块]] type=AgtReqstSvr serial=33289 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.466 [[管理模块]] type=AgtReqstSvr serial=38008 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.208 [[管理模块]] type=AgtReqstSvr serial=169758 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.767 [[管理模块]] type=AgtReqstSvr serial=31273 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.496 [[管理模块]] type=AgtReqstSvr serial=35007 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.509 [[管理模块]] type=AgtReqstSvr serial=171039 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.079 [[管理模块]] type=AgtReqstSvr serial=31378 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.414 [[管理模块]] type=AgtReqstSvr serial=36737 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.372 [[管理模块]] type=AgtReqstSvr serial=123690 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.070 [[管理模块]] type=AgtReqstSvr serial=135394 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.058 [[管理模块]] type=AgtReqstSvr serial=33682 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.261 [[管理模块]] type=AgtReqstSvr serial=36885 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.822 [[管理模块]] type=AgtReqstSvr serial=90448 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.996 [[管理模块]] type=AgtReqstSvr serial=101619 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.013 [[管理模块]] type=AgtReqstSvr serial=34163 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.009 [[管理模块]] type=AgtReqstSvr serial=39163 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.703 [[管理模块]] type=AgtReqstSvr serial=170866 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.113 [[管理模块]] type=AgtReqstSvr serial=33280 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.917 [[管理模块]] type=AgtReqstSvr serial=38077 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.832 [[管理模块]] type=AgtReqstSvr serial=169999 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.108 [[管理模块]] type=AgtReqstSvr serial=34381 len=342
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<SSID></SSID>
+	<TracertRoute><IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<IP>,<CONTROLLER_IP></TracertRoute>
+</[准入客户端]>

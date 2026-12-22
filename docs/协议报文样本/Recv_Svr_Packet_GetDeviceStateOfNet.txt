@@ -1,0 +1,481 @@
+# Recv Svr Packet / GetDeviceStateOfNet   samples=460
+
+--- <TIMESTAMP> <IPV6>.169 [[管理模块]] type=SvrReplyAgt serial=176965 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.862 [[管理模块]] type=SvrReplyAgt serial=176933 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.902 [[管理模块]] type=SvrReplyAgt serial=174192 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.687 [[管理模块]] type=SvrReplyAgt serial=185989 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.698 [[管理模块]] type=SvrReplyAgt serial=223456 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.899 [[管理模块]] type=SvrReplyAgt serial=10761628 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.823 [[管理模块]] type=SvrReplyAgt serial=175369 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.019 [[管理模块]] type=SvrReplyAgt serial=9439060 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.920 [[管理模块]] type=SvrReplyAgt serial=177747 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.029 [[管理模块]] type=SvrReplyAgt serial=130301 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.707 [[管理模块]] type=SvrReplyAgt serial=142020 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.008 [[管理模块]] type=SvrReplyAgt serial=96570 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.681 [[管理模块]] type=SvrReplyAgt serial=108242 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.859 [[管理模块]] type=SvrReplyAgt serial=175997 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.500 [[管理模块]] type=SvrReplyAgt serial=176182 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.680 [[管理模块]] type=SvrReplyAgt serial=176329 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.737 [[管理模块]] type=SvrReplyAgt serial=133088 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.406 [[管理模块]] type=SvrReplyAgt serial=144744 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.643 [[管理模块]] type=SvrReplyAgt serial=69927 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.006 [[管理模块]] type=SvrReplyAgt serial=126333 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.376 [[管理模块]] type=SvrReplyAgt serial=130621 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.222 [[管理模块]] type=SvrReplyAgt serial=142480 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.759 [[管理模块]] type=SvrReplyAgt serial=176103 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.825 [[管理模块]] type=SvrReplyAgt serial=95042 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>NormalAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.383 [[管理模块]] type=SvrReplyAgt serial=347697 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.118 [[管理模块]] type=SvrReplyAgt serial=129750 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.014 [[管理模块]] type=SvrReplyAgt serial=141625 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.608 [[管理模块]] type=SvrReplyAgt serial=133859 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.281 [[管理模块]] type=SvrReplyAgt serial=145499 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.030 [[管理模块]] type=SvrReplyAgt serial=175341 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.179 [[管理模块]] type=SvrReplyAgt serial=95965 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>NormalAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.352 [[管理模块]] type=SvrReplyAgt serial=158168 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.751 [[管理模块]] type=SvrReplyAgt serial=177051 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.807 [[管理模块]] type=SvrReplyAgt serial=133522 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.494 [[管理模块]] type=SvrReplyAgt serial=145162 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.743 [[管理模块]] type=SvrReplyAgt serial=130988 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.470 [[管理模块]] type=SvrReplyAgt serial=142707 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.928 [[管理模块]] type=SvrReplyAgt serial=94295 len=253
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>NormalAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.090 [[管理模块]] type=SvrReplyAgt serial=186436 len=254
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.498 [[管理模块]] type=SvrReplyAgt serial=176822 len=255
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceStateOfNet</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<StateOfNet>LimitedAccessNet</StateOfNet>
+	<StateOfMode>NORMAL</StateOfMode>
+</[准入客户端]>

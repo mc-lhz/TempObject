@@ -1,0 +1,2679 @@
+# Send Svr Packet / UpdateAgentInfo   samples=714
+
+--- <TIMESTAMP> <IPV6>.775 [[管理模块]] type=AgtReqstSvr serial=37680 len=1165
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.671 [[管理模块]] type=AgtReqstSvr serial=57099 len=1167
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.527 [[管理模块]] type=AgtReqstSvr serial=172755 len=1164
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<LAB_IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><LAB_IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.182 [[管理模块]] type=AgtReqstSvr serial=30135 len=1173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.904 [[管理模块]] type=AgtReqstSvr serial=38442 len=1177
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.006 [[管理模块]] type=AgtReqstSvr serial=27231 len=1172
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.864 [[管理模块]] type=AgtReqstSvr serial=33810 len=1175
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.087 [[管理模块]] type=AgtReqstSvr serial=27485 len=1173
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.688 [[管理模块]] type=AgtReqstSvr serial=35115 len=1176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.152 [[管理模块]] type=AgtReqstSvr serial=27276 len=1170
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.079 [[管理模块]] type=AgtReqstSvr serial=31934 len=1174
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.516 [[管理模块]] type=AgtReqstSvr serial=26927 len=1170
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.299 [[管理模块]] type=AgtReqstSvr serial=32384 len=1174
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.023 [[管理模块]] type=AgtReqstSvr serial=27095 len=1171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.186 [[管理模块]] type=AgtReqstSvr serial=34087 len=1174
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.299 [[管理模块]] type=AgtReqstSvr serial=27804 len=1171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.236 [[管理模块]] type=AgtReqstSvr serial=34518 len=1174
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.985 [[管理模块]] type=AgtReqstSvr serial=27520 len=1172
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.128 [[管理模块]] type=AgtReqstSvr serial=33824 len=1176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.003 [[管理模块]] type=AgtReqstSvr serial=28311 len=1172
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.620 [[管理模块]] type=AgtReqstSvr serial=36348 len=1175
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.305 [[管理模块]] type=AgtReqstSvr serial=5213312 len=1183
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<LAB_IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><LAB_IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<ProxyServer></ProxyServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.737 [[管理模块]] type=AgtReqstSvr serial=29185 len=1174
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.975 [[管理模块]] type=AgtReqstSvr serial=31996 len=1174
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.762 [[管理模块]] type=AgtReqstSvr serial=28349 len=1172
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.576 [[管理模块]] type=AgtReqstSvr serial=34562 len=1176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.575 [[管理模块]] type=AgtReqstSvr serial=30058 len=1172
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.952 [[管理模块]] type=AgtReqstSvr serial=37241 len=1176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.503 [[管理模块]] type=AgtReqstSvr serial=28147 len=1172
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.459 [[管理模块]] type=AgtReqstSvr serial=34164 len=1176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.559 [[管理模块]] type=AgtReqstSvr serial=29034 len=1172
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.265 [[管理模块]] type=AgtReqstSvr serial=32737 len=1176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.005 [[管理模块]] type=AgtReqstSvr serial=28695 len=1172
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.119 [[管理模块]] type=AgtReqstSvr serial=34544 len=1175
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.803 [[管理模块]] type=AgtReqstSvr serial=29316 len=1172
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.130 [[管理模块]] type=AgtReqstSvr serial=35280 len=1176
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.579 [[管理模块]] type=AgtReqstSvr serial=30014 len=1171
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser></CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.719 [[管理模块]] type=AgtReqstSvr serial=36918 len=1174
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.934 [[管理模块]] type=AgtReqstSvr serial=29149 len=1174
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.857 [[管理模块]] type=AgtReqstSvr serial=29159 len=1174
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>UpdateAgentInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<ServerID>[服务器标识]</ServerID>
+	<AgentVersion>V6.0.6039.3746.LTS02</AgentVersion>
+	<SubType>windows</SubType>
+	<[模块]Device>0</[模块]Device>
+	<IP>[地址]</IP>
+	<MAC>[MAC]</MAC>
+	<GateWay><IP></GateWay>
+	<Mask><IP></Mask>
+	<IPs><IP>,<IP></IPs>
+	<Macs><MAC>,<MAC></Macs>
+	<IPs_IPv6><IPV6>,<IPV6></IPs_IPv6>
+	<Hards>SMBIOS:<GUID></Hards>
+	<SMBIOS>[设备标识]</SMBIOS>
+	<CPUID>[设备标识]</CPUID>
+	<RealDiskId>[设备标识]</RealDiskId>
+	<IPv6Addrs>
+		<IPv6Addr>
+			<Desc>Realtek PCIe GbE Family Controller</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>1</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<IPv6Addr>
+			<Desc>Realtek USB FE Family Controller #15</Desc>
+			<MAC>[MAC]</MAC>
+			<USE>0</USE>
+			<IPv4><IP></IPv4>
+			<IPv6><IPV6></IPv6>
+		</IPv6Addr>
+		<uptade_source>client_agent_soft</uptade_source>
+		<DelOldIPv6Addr>1</DelOldIPv6Addr>
+	</IPv6Addrs>
+	<CPU>11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz</CPU>
+	<DiskSize>500</DiskSize>
+	<Memory>16256</Memory>
+	<ComputerName>WORKGROUP\HITEVISION</ComputerName>
+	<OSName>Microsoft Windows 10 Professional Edition 64-bit</OSName>
+	<SPNumber></SPNumber>
+	<OSLanguage>CH</OSLanguage>
+	<OSVersion>19044</OSVersion>
+	<OSInstallTime><TIMESTAMP> <IPV6></OSInstallTime>
+	<IEVersion>IE11.789.19041.0</IEVersion>
+	<SysInstallDate><TIMESTAMP></SysInstallDate>
+	<Users>
+		<AdminUsers>Administrator(禁用),[终端厂商](启用)</AdminUsers>
+		<OtherUsers>DefaultAccount(禁用),Guest(禁用),WDAGUtilityAccount(禁用)</OtherUsers>
+		<IsAdminUsed>1</IsAdminUsed>
+		<CurrentUser>[终端厂商]</CurrentUser>
+	</Users>
+	<IsInNAT>0</IsInNAT>
+	<IPv4ConnectToServer><IP></IPv4ConnectToServer>
+	<DevBootTime><TIMESTAMP> <IPV6></DevBootTime>
+	<PhysicalMac><MAC>,<MAC></PhysicalMac>
+</[准入客户端]>

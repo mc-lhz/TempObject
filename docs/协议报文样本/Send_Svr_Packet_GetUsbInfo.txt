@@ -1,0 +1,561 @@
+# Send Svr Packet / GetUsbInfo   samples=247
+
+--- <TIMESTAMP> <IPV6>.293 [[管理模块]] type=AgtReqstSvr serial=11816220 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.450 [[管理模块]] type=AgtReqstSvr serial=11816377 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.701 [[管理模块]] type=AgtReqstSvr serial=11816610 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.890 [[管理模块]] type=AgtReqstSvr serial=11816798 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.385 [[管理模块]] type=AgtReqstSvr serial=11819374 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.333 [[管理模块]] type=AgtReqstSvr serial=8918663 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.489 [[管理模块]] type=AgtReqstSvr serial=8918819 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.662 [[管理模块]] type=AgtReqstSvr serial=8923983 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.801 [[管理模块]] type=AgtReqstSvr serial=8924124 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.421 [[管理模块]] type=AgtReqstSvr serial=8921389 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.640 [[管理模块]] type=AgtReqstSvr serial=8981428 len=272
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.113 [[管理模块]] type=AgtReqstSvr serial=3053580 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.252 [[管理模块]] type=AgtReqstSvr serial=3053721 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.504 [[管理模块]] type=AgtReqstSvr serial=3051811 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.694 [[管理模块]] type=AgtReqstSvr serial=3052015 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.158 [[管理模块]] type=AgtReqstSvr serial=3056547 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.624 [[管理模块]] type=AgtReqstSvr serial=3638000 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>45031</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.880 [[管理模块]] type=AgtReqstSvr serial=6731626 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.027 [[管理模块]] type=AgtReqstSvr serial=6731767 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.250 [[管理模块]] type=AgtReqstSvr serial=6740493 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.429 [[管理模块]] type=AgtReqstSvr serial=6740681 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.889 [[管理模块]] type=AgtReqstSvr serial=6742858 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.512 [[管理模块]] type=AgtReqstSvr serial=7243483 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.920 [[管理模块]] type=AgtReqstSvr serial=9006277 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.060 [[管理模块]] type=AgtReqstSvr serial=9006418 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.290 [[管理模块]] type=AgtReqstSvr serial=9002357 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.431 [[管理模块]] type=AgtReqstSvr serial=9002513 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.863 [[管理模块]] type=AgtReqstSvr serial=9010318 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.350 [[管理模块]] type=AgtReqstSvr serial=10836803 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.896 [[管理模块]] type=AgtReqstSvr serial=3443174 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.053 [[管理模块]] type=AgtReqstSvr serial=3443330 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.288 [[管理模块]] type=AgtReqstSvr serial=3441904 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.430 [[管理模块]] type=AgtReqstSvr serial=3442045 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.890 [[管理模块]] type=AgtReqstSvr serial=3447306 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.068 [[管理模块]] type=AgtReqstSvr serial=3636478 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.981 [[管理模块]] type=AgtReqstSvr serial=31728 len=272
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.238 [[管理模块]] type=AgtReqstSvr serial=12626465 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.413 [[管理模块]] type=AgtReqstSvr serial=12626637 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.663 [[管理模块]] type=AgtReqstSvr serial=12629807 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.853 [[管理模块]] type=AgtReqstSvr serial=12629995 len=301
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetUsbInfo</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID>44576</UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+	<UsbID>62491DE49F6AAEF0</UsbID>
+</[准入客户端]>

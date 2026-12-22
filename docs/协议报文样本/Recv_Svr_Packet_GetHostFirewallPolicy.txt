@@ -1,0 +1,546 @@
+# Recv Svr Packet / GetHostFirewallPolicy   samples=3424
+
+--- <TIMESTAMP> <IPV6>.239 [[管理模块]] type=SvrReplyAgt serial=50884 len=1403
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate></IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.426 [[管理模块]] type=SvrReplyAgt serial=51056 len=1403
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate></IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.490 [[管理模块]] type=SvrReplyAgt serial=54931 len=1403
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate></IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.099 [[管理模块]] type=SvrReplyAgt serial=142428 len=1437
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate></IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.047 [[管理模块]] type=SvrReplyAgt serial=158897 len=1437
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate></IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.606 [[管理模块]] type=SvrReplyAgt serial=161975 len=1437
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate></IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.733 [[管理模块]] type=SvrReplyAgt serial=162131 len=1437
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate></IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.010 [[管理模块]] type=SvrReplyAgt serial=250631 len=1406
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate>0</IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.093 [[管理模块]] type=SvrReplyAgt serial=260725 len=1406
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate>0</IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.522 [[管理模块]] type=SvrReplyAgt serial=372131 len=1424
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate>0</IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.658 [[管理模块]] type=SvrReplyAgt serial=455272 len=1505
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate>0</IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.839 [[管理模块]] type=SvrReplyAgt serial=456459 len=1505
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate>0</IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.086 [[管理模块]] type=SvrReplyAgt serial=457709 len=1505
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>[访问域列表]</NewAccessDomains>
+	</SecurityDomain>
+	<IsOpenIsolate>0</IsOpenIsolate>
+	<AccessLan></AccessLan>
+	<AccessWan></AccessWan>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.517 [[管理模块]] type=SvrReplyAgt serial=31237 len=1858
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-117.
+
+--- <TIMESTAMP> <IPV6>.767 [[管理模块]] type=SvrReplyAgt serial=31472 len=1858
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-117.
+
+--- <TIMESTAMP> <IPV6>.076 [[管理模块]] type=SvrReplyAgt serial=31784 len=1858
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-117.
+
+--- <TIMESTAMP> <IPV6>.407 [[管理模块]] type=SvrReplyAgt serial=30256 len=1866
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-115.231.2
+
+--- <TIMESTAMP> <IPV6>.595 [[管理模块]] type=SvrReplyAgt serial=30459 len=1866
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-115.231.2
+
+--- <TIMESTAMP> <IPV6>.286 [[管理模块]] type=SvrReplyAgt serial=32147 len=1866
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-115.231.2
+
+--- <TIMESTAMP> <IPV6>.357 [[管理模块]] type=SvrReplyAgt serial=174193 len=2011
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv
+
+--- <TIMESTAMP> <IPV6>.076 [[管理模块]] type=SvrReplyAgt serial=1974912 len=1999
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-12
+
+--- <TIMESTAMP> <IPV6>.476 [[管理模块]] type=SvrReplyAgt serial=3637318 len=2055
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#I
+
+--- <TIMESTAMP> <IPV6>.500 [[管理模块]] type=SvrReplyAgt serial=5438350 len=2078
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|
+
+--- <TIMESTAMP> <IPV6>.545 [[管理模块]] type=SvrReplyAgt serial=7235397 len=2071
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-39.175
+
+--- <TIMESTAMP> <IPV6>.644 [[管理模块]] type=SvrReplyAgt serial=21231 len=2071
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|115.231.29
+
+--- <TIMESTAMP> <IPV6>.165 [[管理模块]] type=SvrReplyAgt serial=29731 len=2071
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|115.231.29
+
+--- <TIMESTAMP> <IPV6>.719 [[管理模块]] type=SvrReplyAgt serial=31293 len=2071
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|115.231.29
+
+--- <TIMESTAMP> <IPV6>.050 [[管理模块]] type=SvrReplyAgt serial=173637 len=2034
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|36.25.
+
+--- <TIMESTAMP> <IPV6>.830 [[管理模块]] type=SvrReplyAgt serial=1974403 len=1903
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|27.
+
+--- <TIMESTAMP> <IPV6>.133 [[管理模块]] type=SvrReplyAgt serial=3636731 len=2003
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-222.218.18
+
+--- <TIMESTAMP> <IPV6>.860 [[管理模块]] type=SvrReplyAgt serial=5437434 len=2031
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|22
+
+--- <TIMESTAMP> <IPV6>.049 [[管理模块]] type=SvrReplyAgt serial=7233621 len=2075
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|115.231.27
+
+--- <TIMESTAMP> <IPV6>.524 [[管理模块]] type=SvrReplyAgt serial=7585106 len=1733
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<BUSINESS_IP_2>-<BUSINESS_IP_2>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|1
+
+--- <TIMESTAMP> <IPV6>.769 [[管理模块]] type=SvrReplyAgt serial=7587371 len=1733
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<BUSINESS_IP_2>-<BUSINESS_IP_2>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|1
+
+--- <TIMESTAMP> <IPV6>.902 [[管理模块]] type=SvrReplyAgt serial=28953 len=2010
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|222.218.188.
+
+--- <TIMESTAMP> <IPV6>.089 [[管理模块]] type=SvrReplyAgt serial=29188 len=2010
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|222.218.188.
+
+--- <TIMESTAMP> <IPV6>.407 [[管理模块]] type=SvrReplyAgt serial=30407 len=2010
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|222.218.188.
+
+--- <TIMESTAMP> <IPV6>.089 [[管理模块]] type=SvrReplyAgt serial=170172 len=1961
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|222.218
+
+--- <TIMESTAMP> <IPV6>.874 [[管理模块]] type=SvrReplyAgt serial=181953 len=1961
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|222.218
+
+--- <TIMESTAMP> <IPV6>.672 [[管理模块]] type=SvrReplyAgt serial=1982782 len=1865
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetHostFirewallPolicy</TradeCode>
+	<AgentID>78709</AgentID>
+	<IsOpen>0</IsOpen>
+	<IsOfflineOpen>0</IsOfflineOpen>
+	<SecurityDomain>
+		<AccessDomains>[访问域列表]</AccessDomains>
+		<NewAccessDomains>|<IP>-<IP>#*#IPv4|::-::#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|115.227

@@ -1,0 +1,325 @@
+# Recv Web Packet / None   samples=2
+
+--- <TIMESTAMP> <IPV6>.373 [[管理模块]] type=AuiReqstAgt serial=500011404 len=532
+ Head:[
+{"Head":{"TradeCode":"CallDllFun","WaitTime
+DBG <TIMESTAMP> <IPV6>.373 10420(12216) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <?xml version="1.0" encoding="gbk"?>
+<Head>
+	<TradeCode>CallDllFun</TradeCode>
+	<WaitTime>-1</WaitTime>
+	<PacketType>AuiReqstAgt</PacketType>
+	<Serial>200011404</Serial>
+	<Base64>0</Base64>
+	<NeedRequest>1</NeedRequest>
+	<RequestBodyLength>0</RequestBodyLength>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[界面组件]PluginBase.dll</WhereIsModule>
+	<WhatFuncToCall>WebCall_GetClientBaseInfo</WhatFuncToCall>
+	<CallOneFuncMode>New</CallOneFuncMode>
+</Head> 
+ pRequest: <?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<id>200011404</id>
+</[准入客户端]>
+TRA <TIMESTAMP> <IPV6>.373 10420(12208) [[管理模块]] IsaNetwork.c(WebReqstAgtThread:1151) [WebReqstAgtThread] IsiWebCall 
+Head:
+{"Head":{"TradeCode":"CallDllFun","WaitTime":"-1","PacketType":"AuiReqstAgt","Serial":"300011404","Base64":"0","NeedRequest":"1","RequestBodyLength":"0","WebCallBackFun":[],"WhatToDo":"CallOneFunc","WhereIsModule":"[界面组件]PluginBase.dll","WhatFuncToCall":"WebCall_CallOneFunc","ClassName":[],"CallOneFuncMode":"New"}}
+Request:
+{"[准入客户端]":{"WhatToDo":"CallOneFunc","WhereIsModule":"[模块]FileApi.dll","WhatFuncToCall":"GetDir","RequestParam":"[准入客户端]","id":"300011404"}}
+TRA <TIMESTAMP> <IPV6>.373 10420(12204) [[管理模块]] IsaNetwork.c(WebReqstAgtThread:1151) [WebReqstAgtThread] IsiWebCall 
+Head:
+{"Head":{"TradeCode":"CallDllFun","WaitTime":"-1","PacketType":"AuiReqstAgt","Serial":"400011404","Base64":"0","NeedRequest":"1","RequestBodyLength":"0","WebCallBackFun":[],"WhatToDo":"CallOneFunc","WhereIsModule":"[界面组件]PluginTools.dll","WhatFuncToCall":"WebCall_GetThirdLinkageMenu","ClassName":[],"CallOneFuncMode":"New"}}
+Request:
+{"[准入客户端]":{"id":"400011404"}}
+TRA <TIMESTAMP> <IPV6>.373 10420(12200) [[管理模块]] IsaNetwork.c(WebReqstAgtThread:1151) [WebReqstAgtThread] IsiWebCall 
+Head:
+{"Head":{"TradeCode":"CallDllFun","WaitTime":"-1","PacketType":"AuiReqstAgt","Serial":"500011404","Base64":"0","NeedRequest":"1","RequestBodyLength":"0","WebCallBackFun":[],"WhatToDo":"CallOneFunc","WhereIsModule":"[界面组件]PluginZTPModule.dll","WhatFuncToCall":"WebCall_SPAToAuthServer","ClassName":[],"CallOneFuncMode":"New"}}
+Request:
+{"[准入客户端]":{"SPAType":"Test","ServerIP":"","AuthData":"","DevData":"","id":"500011404"}}
+DBG <TIMESTAMP> <IPV6>.373 10420(11036) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：[界面组件]PluginBase.dll 
+函数名：WebCall_GetClientBaseInfo 
+参数：<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<id>200011404</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.373 10420(12208) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <?xml version="1.0" encoding="gbk"?>
+<Head>
+	<TradeCode>CallDllFun</TradeCode>
+	<WaitTime>-1</WaitTime>
+	<PacketType>AuiReqstAgt</PacketType>
+	<Serial>300011404</Serial>
+	<Base64>0</Base64>
+	<NeedRequest>1</NeedRequest>
+	<RequestBodyLength>0</RequestBodyLength>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[界面组件]PluginBase.dll</WhereIsModule>
+	<WhatFuncToCall>WebCall_CallOneFunc</WhatFuncToCall>
+	<CallOneFuncMode>New</CallOneFuncMode>
+</Head> 
+ pRequest: <?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[模块]FileApi.dll</WhereIsModule>
+	<WhatFuncToCall>GetDir</WhatFuncToCall>
+	<RequestParam>[准入客户端]</RequestParam>
+	<id>300011404</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.373 10420(12204) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <?xml version="1.0" encoding="gbk"?>
+<Head>
+	<TradeCode>CallDllFun</TradeCode>
+	<WaitTime>-1</WaitTime>
+	<PacketType>AuiReqstAgt</PacketType>
+	<Serial>400011404</Serial>
+	<Base64>0</Base64>
+	<NeedRequest>1</NeedRequest>
+	<RequestBodyLength>0</RequestBodyLength>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[界面组件]PluginTools.dll</WhereIsModule>
+	<WhatFuncToCall>WebCall_GetThirdLinkageMenu</WhatFuncToCall>
+	<CallOneFuncMode>New</CallOneFuncMode>
+</Head> 
+ pRequest: <?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<id>400011404</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.373 10420(12200) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <?xml version="1.0" encoding="gbk"?>
+<Head>
+	<TradeCode>CallDllFun</TradeCode>
+	<WaitTime>-1</WaitTime>
+	<PacketType>AuiReqstAgt</PacketType>
+	<Serial>500011404</Serial>
+	<Base64>0</Base64>
+	<NeedRequest>1</NeedRequest>
+	<RequestBodyLength>0</RequestBodyLength>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[界面组件]PluginZTPModule.dll</WhereIsModule>
+	<WhatFuncToCall>WebCall_SPAToAuthServer</WhatFuncToCall>
+	<CallOneFuncMode>New</CallOneFuncMode>
+</Head> 
+ pRequest: <?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<SPAType>Test</SPAType>
+	<ServerIP></ServerIP>
+	<AuthData></AuthData>
+	<DevData></DevData>
+	<id>500011404</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.374 10420(10972) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：[界面组件]PluginBase.dll 
+函数名：WebCall_CallOneFunc 
+参数：<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[模块]FileApi.dll</WhereIsModule>
+	<WhatFuncToCall>GetDir</WhatFuncToCall>
+	<RequestParam>[准入客户端]</RequestParam>
+	<id>300011404</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.374 10420(11004) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：[界面组件]PluginTools.dll 
+函数名：WebCall_GetThirdLinkageMenu 
+参数：<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<id>400011404</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.374 10420(11092) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：[界面组件]PluginZTPModule.dll 
+函数名：WebCall_SPAToAuthServer 
+参数：<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<SPAType>Test</SPAType>
+	<ServerIP></ServerIP>
+	<AuthData></AuthData>
+	<DevData></DevData>
+	<id>500011404</id>
+</[准入客户端]>
+TRA <TIMESTAMP> <IPV6>.376 10420(12212) [[代理组件]] [模块]Common.cpp(GetDeviceInfo:84) ----------GetDeviceInfo Enter----------
+DBG <TIMESTAMP> <IPV6>.376 10420(12212) [[代理组件]] [模块]Common.cpp(GetDeviceInfo:89) [模块]Common.dll Version:[5, 2, 0, 103]
+DBG <TIMESTAMP> <IPV6>.376 10420(12212) [[代理组件]] [模块]Common.cpp(GetDeviceInfo:90) GetDeviceInfo param:<MSAC><ServerIp><CONTROLLER_IP></ServerIp><Port>80</Port></MSAC>
+TRA <TIMESTAMP> <IPV6>.376 10420(11004) [ThirdLinkageModule.dll] UserWork.cpp(GetThirdLinkageMenu:230) ------GetThirdLinkageMenu Enter------
+DBG <TIMESTAMP> <IPV6>.377 10420(11092) [[模块]ModuleFunc.dll] [模块]SPAFunc.cpp(PostSPAToServer:419) PostSPAToServer-----29125 Enter
+ERR <TIMESTAMP> <IPV6>.377 10420(11004) [ThirdLinkageModule.dll] UserWork.cpp(GetThirdLinkageMenu:266) [ASM与第三方客户端联动] GetThirdLinkageMenuFromPolicy 失败
+DBG <TIMESTAMP> <IPV6>.377 10420(11092) [[模块]ModuleFunc.dll] [模块]SPAFunc.cpp(PostSPAToServer:431) 请求参数<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<SPAType>Test</SPAType>
+	<ServerIP></ServerIP>
+	<AuthData></AuthData>
+	<DevData></DevData>
+	<id>500011404</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.377 10420(12204) [[管理模块]] If_WebCall.c(IsiWebCall:770) IsiWebCall返回：
+Result: 0
+Reply: <[准入客户端]><IsShowMenu>0</IsShowMenu><ErrCode>0</ErrCode></[准入客户端]> 
+ERR <TIMESTAMP> <IPV6>.378 10420(12204) [[管理模块]] IsaNetwork.c(WebReqstAgtThread:1191) [WebReqstAgtThread] IsiWebCall is called failed
+
+--- <TIMESTAMP> <IPV6>.911 [[管理模块]] type=AuiReqstAgt serial=600010300 len=532
+ Head:[
+{"Head":{"TradeCode":"CallDllFun","WaitTime":"-1","PacketType":"AuiReqstAgt","Serial":"600010300","Base64":"0","NeedRequest":"1","RequestBodyLength":"0","WebCallBackFun":[],"WhatToDo":"CallOneFunc","WhereIsModule":"[界面组件]PluginZTPModule.dll","WhatFuncToCall":"WebCall_SPAToAuthServer","ClassName":[],"CallOneFuncM
+DBG <TIMESTAMP> <IPV6>.911 10276(12108) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <?xml version="1.0" encoding="gbk"?>
+<Head>
+	<TradeCode>CallDllFun</TradeCode>
+	<WaitTime>-1</WaitTime>
+	<PacketType>AuiReqstAgt</PacketType>
+	<Serial>300010300</Serial>
+	<Base64>0</Base64>
+	<NeedRequest>1</NeedRequest>
+	<RequestBodyLength>0</RequestBodyLength>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[界面组件]PluginBase.dll</WhereIsModule>
+	<WhatFuncToCall>WebCall_CallOneFunc</WhatFuncToCall>
+	<CallOneFuncMode>New</CallOneFuncMode>
+</Head> 
+ pRequest: <?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[模块]FileApi.dll</WhereIsModule>
+	<WhatFuncToCall>GetDir</WhatFuncToCall>
+	<RequestParam>[准入客户端]</RequestParam>
+	<id>300010300</id>
+</[准入客户端]>
+TRA <TIMESTAMP> <IPV6>.911 10276(12116) [[管理模块]] IsaNetwork.c(WebReqstAgtThread:1151) [WebReqstAgtThread] IsiWebCall 
+Head:
+{"Head":{"TradeCode":"CallDllFun","WaitTime":"-1","PacketType":"AuiReqstAgt","Serial":"500010300","Base64":"0","NeedRequest":"1","RequestBodyLength":"0","WebCallBackFun":[],"WhatToDo":"CallOneFunc","WhereIsModule":"[界面组件]PluginWebProxy.dll","WhatFuncToCall":"WebCall_HTTPRequest","ClassName":[],"CallOneFuncMode":"New"}}
+Request:
+{"[准入客户端]":{"strMethod":"get","strURL":"/access/1.0/windows/json/server/lang?local_lguage_set=zh&cache=1793166948869","strTimeOut":"30","strBody":{"Argument":[]},"id":"500010300","strHead":{"Argument":[{"Name":"Session-Num","Value":"<HASH_OR_TOKEN>"}]}}}
+DBG <TIMESTAMP> <IPV6>.911 10276(12112) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <?xml version="1.0" encoding="gbk"?>
+<Head>
+	<TradeCode>CallDllFun</TradeCode>
+	<WaitTime>-1</WaitTime>
+	<PacketType>AuiReqstAgt</PacketType>
+	<Serial>400010300</Serial>
+	<Base64>0</Base64>
+	<NeedRequest>1</NeedRequest>
+	<RequestBodyLength>0</RequestBodyLength>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[界面组件]PluginTools.dll</WhereIsModule>
+	<WhatFuncToCall>WebCall_GetThirdLinkageMenu</WhatFuncToCall>
+	<CallOneFuncMode>New</CallOneFuncMode>
+</Head> 
+ pRequest: <?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<id>400010300</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.911 10276(12116) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <?xml version="1.0" encoding="gbk"?>
+<Head>
+	<TradeCode>CallDllFun</TradeCode>
+	<WaitTime>-1</WaitTime>
+	<PacketType>AuiReqstAgt</PacketType>
+	<Serial>500010300</Serial>
+	<Base64>0</Base64>
+	<NeedRequest>1</NeedRequest>
+	<RequestBodyLength>0</RequestBodyLength>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[界面组件]PluginWebProxy.dll</WhereIsModule>
+	<WhatFuncToCall>WebCall_HTTPRequest</WhatFuncToCall>
+	<CallOneFuncMode>New</CallOneFuncMode>
+</Head> 
+ pRequest: <?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<strMethod>get</strMethod>
+	<strURL>/access/1.0/windows/json/server/lang?local_lguage_set=zh&amp;cache=1793166948869</strURL>
+	<strTimeOut>30</strTimeOut>
+	<strBody></strBody>
+	<id>500010300</id>
+	<strHead>
+		<Argument>
+			<Name>Session-Num</Name>
+			<Value><HASH_OR_TOKEN></Value>
+		</Argument>
+	</strHead>
+</[准入客户端]>
+TRA <TIMESTAMP> <IPV6>.911 10276(12120) [[管理模块]] IsaNetwork.c(WebReqstAgtThread:1151) [WebReqstAgtThread] IsiWebCall 
+Head:
+{"Head":{"TradeCode":"CallDllFun","WaitTime":"-1","PacketType":"AuiReqstAgt","Serial":"600010300","Base64":"0","NeedRequest":"1","RequestBodyLength":"0","WebCallBackFun":[],"WhatToDo":"CallOneFunc","WhereIsModule":"[界面组件]PluginZTPModule.dll","WhatFuncToCall":"WebCall_SPAToAuthServer","ClassName":[],"CallOneFuncMode":"New"}}
+Request:
+{"[准入客户端]":{"SPAType":"Test","ServerIP":"","AuthData":"","DevData":"","id":"600010300"}}
+DBG <TIMESTAMP> <IPV6>.911 10276(12128) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：[界面组件]PluginBase.dll 
+函数名：WebCall_CallOneFunc 
+参数：<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[模块]FileApi.dll</WhereIsModule>
+	<WhatFuncToCall>GetDir</WhatFuncToCall>
+	<RequestParam>[准入客户端]</RequestParam>
+	<id>300010300</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.911 10276(12124) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：[界面组件]PluginBase.dll 
+函数名：WebCall_GetClientBaseInfo 
+参数：<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<id>200010300</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.911 10276(12120) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <?xml version="1.0" encoding="gbk"?>
+<Head>
+	<TradeCode>CallDllFun</TradeCode>
+	<WaitTime>-1</WaitTime>
+	<PacketType>AuiReqstAgt</PacketType>
+	<Serial>600010300</Serial>
+	<Base64>0</Base64>
+	<NeedRequest>1</NeedRequest>
+	<RequestBodyLength>0</RequestBodyLength>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[界面组件]PluginZTPModule.dll</WhereIsModule>
+	<WhatFuncToCall>WebCall_SPAToAuthServer</WhatFuncToCall>
+	<CallOneFuncMode>New</CallOneFuncMode>
+</Head> 
+ pRequest: <?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<SPAType>Test</SPAType>
+	<ServerIP></ServerIP>
+	<AuthData></AuthData>
+	<DevData></DevData>
+	<id>600010300</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.911 10276(12132) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：[界面组件]PluginTools.dll 
+函数名：WebCall_GetThirdLinkageMenu 
+参数：<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<id>400010300</id>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.911 10276(12136) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：[界面组件]PluginWebProxy.dll 
+函数名：WebCall_HTTPRequest 
+参数：<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<strMethod>get</strMethod>
+	<strURL>/access/1.0/windows/json/server/lang?local_lguage_set=zh&amp;cache=1793166948869</strURL>
+	<strTimeOut>30</strTimeOut>
+	<strBody></strBody>
+	<id>500010300</id>
+	<strHead>
+		<Argument>
+			<Name>Session-Num</Name>
+			<Value><HASH_OR_TOKEN></Value>
+		</Argument>
+	</strHead>
+</[准入客户端]>
+DBG <TIMESTAMP> <IPV6>.911 10276(12140) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：[界面组件]PluginZTPModule.dll 
+函数名：WebCall_SPAToAuthServer 
+参数：<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<SPAType>Test</SPAType>
+	<ServerIP></ServerIP>
+	<AuthData></AuthData>
+	<DevData></DevData>
+	<id>600010300</id>
+</[准入客户端]>
+TRA <TIMESTAMP> <IPV6>.911 10276(12132) [ThirdLinkageModule.dll] UserWork.cpp(GetThirdLinkageMenu:230) ------GetThirdLinkageMenu Enter------
+ERR <TIMESTAMP> <IPV6>.911 10276(12132) [ThirdLinkageModule.dll] UserWork.cpp(GetThirdLinkageMenu:266) [ASM与第三方客户端联动] GetThirdLinkageMenuFromPolicy 失败
+DBG <TIMESTAMP> <IPV6>.911 10276(12112) [[管理模块]] If_WebCall.c(IsiWebCall:770) IsiWebCall返回：
+Result: 0
+Reply: <[准入客户端]><IsShowMenu>0</IsShowMenu><ErrCode>0</ErrCode></[准入客户端]> 
+ERR <TIMESTAMP> <IPV6>.911 10276(12112) [[管理模块]] IsaNetwork.c(WebReqstAgtThread:1191) [WebReqstAgtThread] IsiWebCall is called failed

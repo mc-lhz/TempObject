@@ -1,0 +1,1681 @@
+# Recv Svr Packet / GetDeviceProperty   samples=422
+
+--- <TIMESTAMP> <IPV6>.942 [[管理模块]] type=SvrReplyAgt serial=51506 len=571
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.346 [[管理模块]] type=SvrReplyAgt serial=465347 len=570
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.608 [[管理模块]] type=SvrReplyAgt serial=464501 len=570
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.774 [[管理模块]] type=SvrReplyAgt serial=467136 len=570
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.673 [[管理模块]] type=SvrReplyAgt serial=37566 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.661 [[管理模块]] type=SvrReplyAgt serial=34315 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.625 [[管理模块]] type=SvrReplyAgt serial=7597103 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.203 [[管理模块]] type=SvrReplyAgt serial=34201 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.133 [[管理模块]] type=SvrReplyAgt serial=7586411 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.426 [[管理模块]] type=SvrReplyAgt serial=7589584 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.046 [[管理模块]] type=SvrReplyAgt serial=34206 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.717 [[管理模块]] type=SvrReplyAgt serial=33297 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.471 [[管理模块]] type=SvrReplyAgt serial=33810 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.300 [[管理模块]] type=SvrReplyAgt serial=14897431 len=567
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.672 [[管理模块]] type=SvrReplyAgt serial=14890458 len=567
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.123 [[管理模块]] type=SvrReplyAgt serial=14901963 len=567
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.673 [[管理模块]] type=SvrReplyAgt serial=33361 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.675 [[管理模块]] type=SvrReplyAgt serial=33834 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.646 [[管理模块]] type=SvrReplyAgt serial=749498 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.483 [[管理模块]] type=SvrReplyAgt serial=33994 len=567
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.919 [[管理模块]] type=SvrReplyAgt serial=6340648 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.318 [[管理模块]] type=SvrReplyAgt serial=35346 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.434 [[管理模块]] type=SvrReplyAgt serial=9085719 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.139 [[管理模块]] type=SvrReplyAgt serial=34742 len=567
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.582 [[管理模块]] type=SvrReplyAgt serial=15311343 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.991 [[管理模块]] type=SvrReplyAgt serial=35503 len=567
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.978 [[管理模块]] type=SvrReplyAgt serial=1444158 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.568 [[管理模块]] type=SvrReplyAgt serial=34872 len=565
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.139 [[管理模块]] type=SvrReplyAgt serial=5970067 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.105 [[管理模块]] type=SvrReplyAgt serial=5976608 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.924 [[管理模块]] type=SvrReplyAgt serial=36124 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.915 [[管理模块]] type=SvrReplyAgt serial=8436780 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.291 [[管理模块]] type=SvrReplyAgt serial=34443 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.106 [[管理模块]] type=SvrReplyAgt serial=13235411 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.484 [[管理模块]] type=SvrReplyAgt serial=13243030 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.853 [[管理模块]] type=SvrReplyAgt serial=13246421 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.927 [[管理模块]] type=SvrReplyAgt serial=36156 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.321 [[管理模块]] type=SvrReplyAgt serial=38458 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.813 [[管理模块]] type=SvrReplyAgt serial=1218855 len=569
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.639 [[管理模块]] type=SvrReplyAgt serial=35926 len=568
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetDeviceProperty</TradeCode>
+	<AgentID>78709</AgentID>
+	<ServerCurrentTime><TIMESTAMP> <IPV6></ServerCurrentTime>
+	<Result>0</Result>
+	<Device>
+		<DevName>HITEVISION</DevName>
+		<SwitchIp></SwitchIp>
+		<Type>101</Type>
+		<UserName>[用户]</UserName>
+		<Tel></Tel>
+		<EMail></EMail>
+		<locationId>0</locationId>
+		<DepartId>22</DepartId>
+		<RunTime></RunTime>
+		<AuditFlag>0</AuditFlag>
+	</Device>
+	<TComputer>
+		<Registered>1</Registered>
+		<RegTime><TIMESTAMP> <IPV6></RegTime>
+		<ReRegReason></ReRegReason>
+		<AuditUserName></AuditUserName>
+		<VerifyUserName></VerifyUserName>
+		<AuditTime></AuditTime>
+		<VerifyTime></VerifyTime>
+		<IsAuth>0</IsAuth>
+		<AuditStopTime>9999-12-31 <IPV6></AuditStopTime>
+		<CutOffStopTime>1970-01-01 <IPV6></CutOffStopTime>
+		<CheckResult>success</CheckResult>
+	</TComputer>
+	<SecurityCheckResult>
+		<PolicyID></PolicyID>
+		<CheckResult></CheckResult>
+		<CheckScore></CheckScore>
+		<ActivexCabVersion></ActivexCabVersion>
+		<RoleID></RoleID>
+	</SecurityCheckResult>
+</[准入客户端]>

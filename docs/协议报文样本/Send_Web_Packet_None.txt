@@ -1,0 +1,511 @@
+# Send Web Packet / None   samples=18
+
+--- <TIMESTAMP> <IPV6>.993 [[管理模块]] type=AgtReplyAui serial=120009712 len=13292
+ Data:[
+LENGTH:0000013292;VERSION:01;CRYPT:00;SERIAL:0120009712;TYPE:AgtReplyAui;
+[<HEAD>]<?xml version="1.0" encoding="gbk"?>
+<Head>
+	<TradeCode>CallDllFun</TradeCode>
+	<WaitTime>-1</WaitTime>
+	<PacketType>AgtReplyAui</PacketType>
+	<Serial>120009712</Serial>
+	<Base64>0</Base64>
+	<NeedRequest>1</NeedRequest>
+	<RequestBodyLength>0</RequestBodyLength>
+	<WebCallBackFun></WebCallBackFun>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[模块]AssInterface.dll</WhereIsModule>
+	<WhatFuncToCall>HttpGet</WhatFuncToCall>
+	<ClassName></ClassName>
+	<CallOneFuncMode>New</CallOneFuncMode>
+	<Result>Yes</Result>
+</Head>[</HEAD>]
+[<REQUEST>]<[准入客户端]><id>120009712</id><strBody><Argument/></strBody><strHead><Argument><Name>Session-Num</Name><Value><HASH_OR_TOKEN></Value></Argument></strHead><strMethod>get</strMethod><strTimeOut>30</strTimeOut><strURL>/access/1.0/windows/json/server/parameter?local_lguage_set=zh&amp;cache=1766382928919</strURL></[准入客户端]>[</REQUEST>]
+[<REPLY>]{"errcode":"0","errmsg":"ok","data":{"en":{"NotifyMessage":"<p> &nbsp; Hello!<\/p><p> &nbsp; Your network is temporarily restricted. Please click the button below to install a small assistant, conduct a security check and pass the check before you can use the network normally.<\/p>","sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install the network controls the security check, security check and after checking through to normal use network.<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install, use the network to work properly after installation.<\/span><\/span><\/p>","oWelcome":{"length":6,"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;Welcome\uff01<br \/>&nbsp;Your network access may be temporarily restricted ! Please click the button below to enter the network !<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp; Your network access may be temporarily restricted, Please click the button below to enter the network !<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">Your registration information does not meet the requirements of network management practices , the administrator does not allow you to access the network temporarily , please re-fill !<br \/>Reason\uff1a<\/span><\/span><\/p>","AuditStop":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp; <\/span><\/span><span style=\"font-family: \"><span style=\"font-size: \">Welcome\uff01<br \/>&nbsp;&nbsp;Your device has exceeded the period of use, the need to access the network administrator to re-examine !<\/span><\/span><\/p>","WaitAudit":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your device to access the network after administrator approval is required !<\/span><\/span><\/p>","CutOff":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp; Welcome\uff01<br \/>&nbsp;&nbsp;Your device has been quarantined , please contact the administrator !<\/span><\/span><\/p>","Web_OnAccesss":"<p>Hello, your device is prohibited from accessing the network.<\/p>","mobile_Web_VPN":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Please click [<span>download app<\/span>] to use the client to access the network or use VPN dial-up connection to access the network.","mobile_Web_CutOff":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device has been isolated, please contact the administrator!","mobile_Web_WaitAudit":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device needs to be approved by the administrator before accessing the network!","mobile_Web_AuditStop":"Dear {username}: <br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device has exceeded the service life. <br\/>&nbsp; &nbsp; &nbsp;You need to be re approved by the administrator to access the network!","mobile_Web_OnAccesss":"<p>Hello, mobile terminals are banned from the internet!<\/p>","mobile_Web_GoWeb":"<p> <span style=\"font-size:medium\"><span style=\"font-family:\u5b8b\u4f53\">Your device is fully compliant and ready to use the network.<\/span><\/span><\/p>"},"forbid":"<p>Sorry, you have no right to access the network resources!<\/p> <p class=\"font-type2\">If you need access, please contact the network administrator. <\/p> <p class=\"font-type2\"> or other authentication accounts have access to this resource, please<a href=\"#\">switch authentication accounts<\/a><\/p>"},"zh":{"NotifyMessage":"<p> &nbsp;\u60a8\u597d\uff01<br \/> &nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u5b89\u88c5\u5c0f\u52a9\u624b\uff0c\u8fdb\u884c\u5b89\u5168\u68c0\u67e5\u5e76\u68c0\u67e5\u901a\u8fc7\u540e\uff0c\u624d\u80fd\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u3002<\/p>","sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp;&nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u5b89\u88c5\u5165\u7f51\u5b89\u5168\u68c0\u67e5\u63a7\u4ef6\uff0c\u8fdb\u884c\u5b89\u5168\u68c0\u67e5\u5e76\u68c0\u67e5\u901a\u8fc7\u540e\uff0c\u624d\u80fd\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u3002<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp;&nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u8fdb\u884c\u4e0b\u8f7d\uff0c\u4e0b\u8f7d\u5b8c\u6210\u540e\u8bf7\u8fd0\u884c\u5b89\u88c5\u7a0b\u5e8f\u3002<\/span><\/span><\/p>","oWelcome":{"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;\u4f60\u597d\uff01<br \/>&nbsp;\u60a8\u7684\u7f51\u7edc\u8bbf\u95ee\u53ef\u80fd\u6682\u65f6\u53d7\u5230\u9650\
+
+--- <TIMESTAMP> <IPV6>.264 [[管理模块]] type=AgtReplyAui serial=120009864 len=13382
+ Data:[
+LENGTH:0000013382;VERSION:01;CRYPT:00;SERIAL:0120009864;TYPE:AgtReplyAui;
+[<HEAD>]<?xml version="1.0" encoding="gbk"?>
+<Head>
+	<TradeCode>CallDllFun</TradeCode>
+	<WaitTime>-1</WaitTime>
+	<PacketType>AgtReplyAui</PacketType>
+	<Serial>120009864</Serial>
+	<Base64>0</Base64>
+	<NeedRequest>1</NeedRequest>
+	<RequestBodyLength>0</RequestBodyLength>
+	<WebCallBackFun></WebCallBackFun>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[模块]AssInterface.dll</WhereIsModule>
+	<WhatFuncToCall>HttpGet</WhatFuncToCall>
+	<ClassName></ClassName>
+	<CallOneFuncMode>New</CallOneFuncMode>
+	<Result>Yes</Result>
+</Head>[</HEAD>]
+[<REQUEST>]<[准入客户端]><id>120009864</id><strBody><Argument/></strBody><strHead><Argument><Name>Session-Num</Name><Value><HASH_OR_TOKEN></Value></Argument><Argument><Name>Web-Token</Name><Value><HASH_OR_TOKEN></Value></Argument></strHead><strMethod>get</strMethod><strTimeOut>30</strTimeOut><strURL>/access/1.0/windows/json/server/parameter?local_lguage_set=zh&amp;cache=1768370107193</strURL></[准入客户端]>[</REQUEST>]
+[<REPLY>]{"errcode":"0","errmsg":"ok","data":{"en":{"NotifyMessage":"<p> &nbsp; Hello!<\/p><p> &nbsp; Your network is temporarily restricted. Please click the button below to install a small assistant, conduct a security check and pass the check before you can use the network normally.<\/p>","sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install the network controls the security check, security check and after checking through to normal use network.<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install, use the network to work properly after installation.<\/span><\/span><\/p>","oWelcome":{"length":6,"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;Welcome\uff01<br \/>&nbsp;Your network access may be temporarily restricted ! Please click the button below to enter the network !<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp; Your network access may be temporarily restricted, Please click the button below to enter the network !<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">Your registration information does not meet the requirements of network management practices , the administrator does not allow you to access the network temporarily , please re-fill !<br \/>Reason\uff1a<\/span><\/span><\/p>","AuditStop":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp; <\/span><\/span><span style=\"font-family: \"><span style=\"font-size: \">Welcome\uff01<br \/>&nbsp;&nbsp;Your device has exceeded the period of use, the need to access the network administrator to re-examine !<\/span><\/span><\/p>","WaitAudit":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your device to access the network after administrator approval is required !<\/span><\/span><\/p>","CutOff":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp; Welcome\uff01<br \/>&nbsp;&nbsp;Your device has been quarantined , please contact the administrator !<\/span><\/span><\/p>","Web_OnAccesss":"<p>Hello, your device is prohibited from accessing the network.<\/p>","mobile_Web_VPN":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Please click [<span>download app<\/span>] to use the client to access the network or use VPN dial-up connection to access the network.","mobile_Web_CutOff":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device has been isolated, please contact the administrator!","mobile_Web_WaitAudit":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device needs to be approved by the administrator before accessing the network!","mobile_Web_AuditStop":"Dear {username}: <br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device has exceeded the service life. <br\/>&nbsp; &nbsp; &nbsp;You need to be re approved by the administrator to access the network!","mobile_Web_OnAccesss":"<p>Hello, mobile terminals are banned from the internet!<\/p>","mobile_Web_GoWeb":"<p> <span style=\"font-size:medium\"><span style=\"font-family:\u5b8b\u4f53\">Your device is fully compliant and ready to use the network.<\/span><\/span><\/p>"},"forbid":"<p>Sorry, you have no right to access the network resources!<\/p> <p class=\"font-type2\">If you need access, please contact the network administrator. <\/p> <p class=\"font-type2\"> or other authentication accounts have access to this resource, please<a href=\"#\">switch authentication accounts<\/a><\/p>"},"zh":{"NotifyMessage":"<p> &nbsp;\u60a8\u597d\uff01<br \/> &nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u5b89\u88c5\u5c0f\u52a9\u624b\uff0c\u8fdb\u884c\u5b89\u5168\u68c0\u67e5\u5e76\u68c0\u67e5\u901a\u8fc7\u540e\uff0c\u624d\u80fd\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u3002<\/p>","sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp;&nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u5b89\u88c5\u5165\u7f51\u5b89\u5168\u68c0\u67e5\u63a7\u4ef6\uff0c\u8fdb\u884c\u5b89\u5168\u68c0\u67e5\u5e76\u68c0\u67e5\u901a\u8fc7\u540e\uff0c\u624d\u80fd\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u3002<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp;&nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u8fdb\u884c\u4e0b\u8f7d\uff0c\u4e0b\u8f7d\u5b8c\u6210\u540e\u8bf7\u8fd0\u884c\u5b89\u88c5\u7a0b\u5e8f\u3002<\/span><\/span><\/p>","oWelcome":{"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;\u4f60\u597d\uff01<
+
+--- <TIMESTAMP> <IPV6>.401 [[管理模块]] type=AgtReplyAui serial=150009348 len=18261
+ Data:[
+LENGTH:0000018261;VERSION:01;CRYPT:00;SERIAL:0150009348;TYPE:AgtReplyAui;
+[<HEAD>]<?xml version="1.0" encoding="gbk"?>
+<Head>
+	<TradeCode>CallDllFun</TradeCode>
+	<WaitTime>-1</WaitTime>
+	<PacketType>AgtReplyAui</PacketType>
+	<Serial>150009348</Serial>
+	<Base64>0</Base64>
+	<NeedRequest>1</NeedRequest>
+	<RequestBodyLength>0</RequestBodyLength>
+	<WebCallBackFun></WebCallBackFun>
+	<WhatToDo>CallOneFunc</WhatToDo>
+	<WhereIsModule>[模块]AssInterface.dll</WhereIsModule>
+	<WhatFuncToCall>HttpGet</WhatFuncToCall>
+	<ClassName></ClassName>
+	<CallOneFuncMode>New</CallOneFuncMode>
+	<Result>Yes</Result>
+</Head>[</HEAD>]
+[<REQUEST>]<[准入客户端]><id>150009348</id><strBody><Argument/></strBody><strHead><Argument><Name>Session-Num</Name><Value><HASH_OR_TOKEN></Value></Argument><Argument><Name>Web-Token</Name><Value><HASH_OR_TOKEN></Value></Argument></strHead><strMethod>get</strMethod><strTimeOut>30</strTimeOut><strURL>/access/1.0/windows/json/server/info?basIP=&amp;firsturl=&amp;version=6039.3746&amp;local_lguage_set=zh&amp;cache=1768434901329</strURL></[准入客户端]>[</REQUEST>]
+[<REPLY>]{"errcode":"0","errmsg":"ok","data":{"USER":"","GRPC_ENABLE_FORK_SUPPORT":"1","GRPC_POLL_STRATEGY":"epoll1","HTTP_REFERER":"","HTTP_SIGN":"","HTTP_WEB_TOKEN":"","HTTP_SESSION_NUM":"","HTTP_ACCEPT":"","HTTP_USER_AGENT":"","HTTP_HOST":"","REDIRECT_STATUS":"200","SERVER_NAME":"","SERVER_PORT":"","SERVER_ADDR":"","REMOTE_PORT":"1249","REMOTE_ADDR":"<IP>","SERVER_SOFTWARE":"","GATEWAY_INTERFACE":"CGI\/1.1","SERVER_PROTOCOL":"","DOCUMENT_URI":"","SCRIPT_NAME":"","CONTENT_LENGTH":"","CONTENT_TYPE":"","REQUEST_METHOD":"GET","FCGI_ROLE":"RESPONDER","PHP_SELF":"","REQUEST_TIME_FLOAT":1768434690.168234,"REQUEST_TIME":1768434690,"SERVERIP":"<CONTROLLER_IP>_fc00-0-0-1011--20","SERVERPORT":80,"CLIENTCHECK":{"DeviceRegAudit":"0","AutoCheck":"0","IsAuth":"1","ShowScore":"1","AutoRepair":"0","DeviceAutoReg":"0","MobileAuth":"1","RequireTel":"0|\u8054\u7cfb\u7535\u8bdd|\u8bf7\u586b\u5199\u6b63\u786e\u7684\u7535\u8bdd\u53f7\u7801|Tel","RequirePos":"2|\u8bbe\u5907\u4f4d\u7f6e|\u8bbe\u5907\u6240\u5728\u4f4d\u7f6e|","RequireDep":"1|\u6240\u5c5e\u90e8\u95e8|\u8bf7\u70b9\u51fb\u8f93\u5165\u6216\u9009\u62e9\u90e8\u95e8|||","RequireUser":"1|\u4f7f\u7528\u4eba|\u8bf7\u586b\u771f\u5b9e\u59d3\u540d\uff0c16\u4e2a\u5b57\u7b26|Default","RequireRem":"2|\u5907\u6ce8||Default","FastAuth":"0","HttpsSwitch":"1","AuditIP":"","NoAuditIP":"","AuditDesc":"\u5168\u7f51","NoAuditDesc":"\u5168\u7f51","ControlType":"1","exceptionip":"","ClientSavePass":"0","ClientSaveName":"1","ClientHunt":"0","RequireMail":"2|\u7535\u5b50\u90ae\u7bb1|\u90ae\u7bb1\u5730\u5740|Email","RequireDevType":"2|\u8bbe\u5907\u7c7b\u578b|\u8bbe\u5907\u7c7b\u578b||on,","RequireExpand_1":"0|\u5b66\u6821\u540d\u79f0|text||\u4f8b\u5982\uff0c\u96c6\u7f8e\u4e2d\u5b66|Default","RequireExpand_2":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_3":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_4":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_5":"3|\u65b0\u589e\u4fe1\u606f","ControlPostion":"0","MobileAudit":"0","RegisterAudit":"1","VerBeforeAudit":"0","PromptWords1":"\u60a8\u7684\u8bbe\u5907\u5b8c\u5168\u7b26\u5408\u68c0\u67e5\u89c4\u5219\uff0c\u53ef\u4ee5\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u4e86\uff01","PromptWords2":"\u7531\u4e8e\u60a8\u7684\u8bbe\u5907\u662f\u53ef\u4fe1\u8bbe\u5907\uff0c\u6240\u4ee5\u60a8\u53ef\u4ee5\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u3002\u7ecf\u68c0\u6d4b\u60a8\u7684\u8bbe\u5907\u53ef\u80fd\u5b58\u5728\u4e25\u91cd\u7684\u5b89\u5168\u95ee\u9898\uff0c\u4e3a\u4e86\u4fdd\u8bc1\u60a8\u7684\u8bbe\u5907\u5b89\u5168\u8bf7\u60a8\u53ca\u65f6\u8fdb\u884c\u4fee\u590d\uff01","PromptWords3":"\u60a8\u7684\u8bbe\u5907\u5b58\u5728\u4e25\u91cd\u7684\u5b89\u5168\u95ee\u9898\uff0c\u6839\u636e\u6211\u5355\u4f4d\u7684\u5b89\u5168\u7ba1\u7406\u89c4\u8303\uff0c\u5df2\u7ecf\u9650\u5236\u60a8\u4f7f\u7528\u7f51\u7edc\uff0c\u8bf7\u7acb\u5373\u8fdb\u884c\u4fee\u590d\u4ee5\u4fbf\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\uff01","PromptWords4":"\u60a8\u7684\u8bbe\u5907\u4e0d\u7b26\u5408\u7ba1\u7406\u5458\u7684\u68c0\u67e5\u8981\u6c42\u5e76\u5df2\u7ecf\u8d85\u8fc7\u4fee\u590d\u671f\u9650\uff0c\u7cfb\u7edf\u5df2\u4e0d\u5141\u8bb8\u60a8\u518d\u4f7f\u7528\u7f51\u7edc,\u8bf7\u7acb\u5373\u8fdb\u884c\u4fee\u590d\uff01","PromptWords5":"\u60a8\u7684\u8bbe\u5907\u73b0\u5728\u53ef\u4ee5\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\uff0c\u4f46\u5b58\u5728\u5b89\u5168\u9690\u60a3\uff0c\u8bf7\u53ca\u65f6\u8fdb\u884c\u4fee\u590d\uff01","PromptWords6":"\u8bf7\u7b49\u5f85\u7ba1\u7406\u5458\u5ba1\u6838\uff0c\u5ba1\u6838\u901a\u8fc7\u540e\u624d\u80fd\u63a5\u5165\u7f51\u7edc\uff01","ClientSkin":"default","IsAuditCall":"1","AuditCallDay":"3","AuditCallContent":"\u60a8\u7684\u8ba1\u7b97\u673a\u5ba1\u6838\u5373\u5c06\u5230\u671f\uff0c\u8bf7\u53ca\u65f6\u8054\u7cfb\u7ba1\u7406\u5458\u3002","Cust_RepairItem":"","PromptWords1_en":"Your device is fully meet the rules and can be used nomally now.","PromptWords2_en":"Since your device is a trusted device, so you can use the network normally.There may be a serious security issue has been tested on your device, please fix it in order to ensure your comouter security.","PromptWords3_en":"According to our safty regulations ,there are serious security problems on your device.you are restricted to login, please restoring the network to reuse.","PromptWords4_en":"Your device does not meet the inspection requirements of administrator and it is too late to restore.the system has banned your net, please fix immediately.","PromptWords5_en":"Your device now can use the network normally,but there are still security risks, please fix.","PromptWords6_en":"Please wait for administrator audit\uff0c in order to access the network after finishing audit.","RequireUser_en":"1|user|Please fill in your real name, 16 characters|Default","RequireDep_en":"1|department|Please select Department|Subordinate department||Please select Subordinate department|0","RequireTel_en":"0|Tel|Please fill in the correct number.|Tel","RequireMail_en":"0|email|email address|Email","RequirePos_en":"0|device location|device location|Default","RequireDevType_en":"2|device type|device type|0","RequireRem_en":"0|remarks|remarks|Default","RequireExpand_1_en":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_2_en":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_3_en":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_4_en":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_5_en":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_6_en":"3|custome6|text||","RequireExpand_7_en":"3|custome7|text||","RequireExpand_8_en":"3|custome8|text||","RequireExpand_9_en":"3|custome9|text||","RequireExpand_10_en":"3|custome10|text||","AuditCallContent_en":"Your computer audit is about to expire, please contact the administrator.","RequireExpand_6":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_7":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_8":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_9":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_10":"3|\u65b0\u589e\u4fe1\u606f","resultpage_staytime":"10","reAudit":"0","entrance_version":"a","web_bgcolor":"default","mobile_Web_GoWeb":"<p> <span style=\"font-size:medium\"><span style=\"font-family:\u5b8b\u4f53\">\u60a8\u7684\u8bbe\u5907\u5b8c\u5168\u7b26\u5408\u68c0\u67e5\u89c4\u5219\uff0c\u53ef\u4ee5\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u4e86\uff01<\/span><\/span><\/p>","mobile_Web_GoWeb_en":"<p> <span style=\"font-size:medium\"><span style=\"font-family:\u5b8b\u4f53\">Your device is fully compliant and ready to use the network.<\/span><\/span><\/p>","IsGuestAuth":"","GuestRequireUser":"2|\u6765\u5bbe\u59d3\u540d|\u8bf7\u586b\u5199\u60a8\u7684\u59d3\u540d|Default","GuestRequireUnit":"2|\u6765\u5bbe\u5355\u4f4d|\u8bf7\u586b\u5199\u60a8\u7684\u5355\u4f4d\u540d\u79f0|Default","GuestRequireTel":"2|\u6765\u5bbe\u7535\u8bdd|\u8bf7\u586b\u5199\u60a8\u7684\u7535\u8bdd|Tel","GuestRequireReason":"2|\u6765\u8bbf\u4e8b\u7531|\u8bf7\u586b\u5199\u60a8\u7684\u6765\u8bbf\u539f\u56e0|Default","GuestRequireUser_en":"1|name|Plea
+
+--- <TIMESTAMP> <IPV6>.292 [[管理模块]] type=AgtReplyAui serial=120011020 len=13131
+ Data:[
+LENGTH:0000013131;VERSION:01;CRYPT:00;SERIAL:0120011020;TYPE:AgtReplyAui;
+[<HEAD>]{
+	"Head":	{
+		"TradeCode":	"CallDllFun",
+		"WaitTime":	"-1",
+		"PacketType":	"AgtReplyAui",
+		"Serial":	"120011020",
+		"Base64":	"0",
+		"NeedRequest":	"1",
+		"RequestBodyLength":	"0",
+		"WhatToDo":	"CallOneFunc",
+		"WhereIsModule":	"[界面组件]PluginWebProxy.dll",
+		"WhatFuncToCall":	"WebCall_HTTPRequest",
+		"CallOneFuncMode":	"New",
+		"Result":	"Yes"
+	}
+}[</HEAD>]
+[<REQUEST>]{"[准入客户端]":{"strMethod":"get","strURL":"/access/1.0/windows/json/server/parameter?local_lguage_set=zh&cache=1788846849223","strTimeOut":"30","strBody":{"Argument":[]},"id":"120011020","strHead":{"Argument":[{"Name":"Session-Num","Value":"<HASH_OR_TOKEN>"},{"Name":"Web-Token","Value":"<HASH_OR_TOKEN>"}]}}}[</REQUEST>]
+[<REPLY>]{"result":{"errcode":"0","errmsg":"ok","data":{"en":{"NotifyMessage":"<p> &nbsp; Hello!<\/p><p> &nbsp; Your network is temporarily restricted. Please click the button below to install a small assistant, conduct a security check and pass the check before you can use the network normally.<\/p>","sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install the network controls the security check, security check and after checking through to normal use network.<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install, use the network to work properly after installation.<\/span><\/span><\/p>","oWelcome":{"length":6,"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;Welcome\uff01<br \/>&nbsp;Your network access may be temporarily restricted ! Please click the button below to enter the network !<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp; Your network access may be temporarily restricted, Please click the button below to enter the network !<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">Your registration information does not meet the requirements of network management practices , the administrator does not allow you to access the network temporarily , please re-fill !<br \/>Reason\uff1a<\/span><\/span><\/p>","AuditStop":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp; <\/span><\/span><span style=\"font-family: \"><span style=\"font-size: \">Welcome\uff01<br \/>&nbsp;&nbsp;Your device has exceeded the period of use, the need to access the network administrator to re-examine !<\/span><\/span><\/p>","WaitAudit":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your device
+
+--- <TIMESTAMP> <IPV6>.604 [[管理模块]] type=AgtReplyAui serial=110010960 len=18106
+ Data:[
+LENGTH:0000018106;VERSION:01;CRYPT:00;SERIAL:0110010960;TYPE:AgtReplyAui;
+[<HEAD>]{
+	"Head":	{
+		"TradeCode":	"CallDllFun",
+		"WaitTime":	"-1",
+		"PacketType":	"AgtReplyAui",
+		"Serial":	"110010960",
+		"Base64":	"0",
+		"NeedRequest":	"1",
+		"RequestBodyLength":	"0",
+		"WhatToDo":	"CallOneFunc",
+		"WhereIsModule":	"[界面组件]PluginWebProxy.dll",
+		"WhatFuncToCall":	"WebCall_HTTPRequest",
+		"CallOneFuncMode":	"New",
+		"Result":	"Yes"
+	}
+}[</HEAD>]
+[<REQUEST>]{"[准入客户端]":{"strMethod":"get","strURL":"/access/1.0/windows/json/server/info?basIP=&firsturl=&version=6039.3746&local_lguage_set=zh&cache=1789970255499","strTimeOut":"30","strBody":{"Argument":[]},"id":"110010960","strHead":{"Argument":[{"Name":"Session-Num","Value":"<HASH_OR_TOKEN>"},{"Name":"Web-Token","Value":"<HASH_OR_TOKEN>"}]}}}[</REQUEST>]
+[<REPLY>]{"result":{"errcode":"0","errmsg":"ok","data":{"USER":"","GRPC_ENABLE_FORK_SUPPORT":"1","GRPC_POLL_STRATEGY":"epoll1","HTTP_REFERER":"","HTTP_SIGN":"","HTTP_WEB_TOKEN":"","HTTP_SESSION_NUM":"","HTTP_ACCEPT":"","HTTP_USER_AGENT":"","HTTP_HOST":"","REDIRECT_STATUS":"200","SERVER_NAME":"","SERVER_PORT":"","SERVER_ADDR":"","REMOTE_PORT":"1125","REMOTE_ADDR":"<IP>","SERVER_SOFTWARE":"","GATEWAY_INTERFACE":"CGI\/1.1","SERVER_PROTOCOL":"","DOCUMENT_URI":"","SCRIPT_NAME":"","CONTENT_LENGTH":"","CONTENT_TYPE":"","REQUEST_METHOD":"GET","FCGI_ROLE":"RESPONDER","PHP_SELF":"","REQUEST_TIME_FLOAT":1789970202.472464,"REQUEST_TIME":1789970202,"SERVERIP":"<CONTROLLER_IP>_fc00-0-0-1011--20","SERVERPORT":80,"CLIENTCHECK":{"DeviceRegAudit":"0","AutoCheck":"0","IsAuth":"1","ShowScore":"1","AutoRepair":"0","DeviceAutoReg":"0","MobileAuth":"1","RequireTel":"0|\u8054\u7cfb\u7535\u8bdd|\u8bf7\u586b\u5199\u6b63\u786e\u7684\u7535\u8bdd\u53f7\u7801|Tel","RequirePos":"2|\u8bbe\u5907\u4f4d\u7f6e|\u8bbe\u5907\u6240\u5728\u4f4d\u7f6e|","RequireDep":"1|\u6240\u5c5e\u90e8\u95e8|\u8bf7\u70b9\u51fb\u8f93\u5165\u6216\u9009\u62e9\u90e8\u95e8|||","RequireUser":"1|\u4f7f\u7528\u4eba|\u8bf7\u586b\u771f\u5b9e\u59d3\u540d\uff0c16\u4e2a\u5b57\u7b26|Default","RequireRem":"2|\u5907\u6ce8||Default","FastAuth":"0","HttpsSwitch":"1","AuditIP":"","NoAuditIP":"","AuditDesc":"\u5168\u7f51","NoAuditDesc":"\u5168\u7f51","ControlType":"1","exceptionip":"","ClientSavePass":"0","ClientSaveName":"1","ClientHunt":"0","RequireMail":"2|\u7535\u5b50\u90ae\u7bb1|\u90ae\u7bb1\u5730\u5740|Email","RequireDevType":"2|\u8bbe\u5907\u7c7b\u578b|\u8bbe\u5907\u7c7b\u578b||on,","RequireExpand_1":"0|\u5b66\u6821\u540d\u79f0|text||\u4f8b\u5982\uff0c\u96c6\u7f8e\u4e2d\u5b66|Default","RequireExpand_2":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_3":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_4":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_5":"3|\u65b0\u589e\u4fe1\u606f","ControlPostion":"0","MobileAudit":"0","RegisterAudit":"1","VerBeforeAudit":"0","PromptWords1":"\u60a8\u7684\u8bbe\u5907\u5b8c\u5168\u7b26\u5408\u68c0\u67e5\u89c4\u5219\uff0c\u53ef\u4ee5\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u4e86\uff01","PromptWords2":"\u7531\u4e8e\u60a8\u7684\u8bbe\u5907\u662f\u53ef\u4fe1\u8bbe\u5907\uff0c\u6240\u4ee5\u60a8\u53ef\u4ee5\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u3002\u7ecf\u68c0\u6d4b\u60a8\u7684\u8bbe\u5907\u53ef\u80fd\u5b58\u5728\u4e25\u91cd\u7684\u5b89\u5168\u95ee\u9898\uff0c\u4e3a\u4e86\u4fdd\u8bc1\u60a8\u7684\u8bbe\u5907\u5b89\u5168\u8bf7\u60a8\u53ca\u65f6\u8fdb\u884c\u4fee\u590d\uff01","PromptWords3":"\u60a8\u7684\u8bbe\u5907\u5b58\u5728\u4e25\u91cd\u7684\u5b89\u5168\u95ee\u9898\uff0c\u6839\u636e\u6211\u5355\u4f4d\u7684\u5b89\u5168\u7ba1\u7406\u89c4\u8303\uff0c\u5df2\u7ecf\u9650\u5236\u60a8\u4f7f\u7528\u7f51\u7edc\uff0c\u8bf7\u7acb\u5373\u8fdb\u884c\u4fee\u590d\u4ee5\u4fbf\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\uff01","PromptWords4":"\u60a8\u7684\u8bbe\u5907\u4e0d\u7b26\u5408\u7ba1\u7406\u5458\u7684\u68c0\u67e5\u8981\u6c42\u5e76\u5df2\u7ecf\u8d85\u8fc7\u4fee\u590d\u671f\u9650\uff0c\u7cfb
+
+--- <TIMESTAMP> <IPV6>.062 [[管理模块]] type=AgtReplyAui serial=140009620 len=12548
+ Data:[
+LENGTH:0000012548;VERSION:01;CRYPT:00;SERIAL:0140009620;TYPE:AgtReplyAui;
+[<HEAD>]{
+	"Head":	{
+		"TradeCode":	"CallDllFun",
+		"WaitTime":	"-1",
+		"PacketType":	"AgtReplyAui",
+		"Serial":	"140009620",
+		"Base64":	"0",
+		"NeedRequest":	"1",
+		"RequestBodyLength":	"0",
+		"WhatToDo":	"CallOneFunc",
+		"WhereIsModule":	"[界面组件]PluginWebProxy.dll",
+		"WhatFuncToCall":	"WebCall_HTTPRequest",
+		"CallOneFuncMode":	"New",
+		"Result":	"Yes"
+	}
+}[</HEAD>]
+[<REQUEST>]{"[准入客户端]":{"strMethod":"get","strURL":"/access/1.0/windows/json/server/parameter?local_lguage_set=zh&cache=1790638982952","strTimeOut":"30","strBody":{"Argument":[]},"id":"140009620","strHead":{"Argument":[{"Name":"Session-Num","Value":"<HASH_OR_TOKEN>"},{"Name":"Web-Token","Value":"<HASH_OR_TOKEN>"}]}}}[</REQUEST>]
+[<REPLY>]{"result":{"errcode":"0","errmsg":"ok","data":{"en":{"sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install the network controls the security check, security check and after checking through to normal use network.<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install, use the network to work properly after installation.<\/span><\/span><\/p>","oWelcome":{"length":6,"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;Welcome\uff01<br \/>&nbsp;Your network access may be temporarily restricted ! Please click the button below to enter the network !<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp; Your network access may be temporarily restricted, Please click the button below to enter the network !<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">Your registration information does not meet the requirements of network management practices , the administrator does not allow you to access the network temporarily , please re-fill !<br \/>Reason\uff1a<\/span><\/span><\/p>","AuditStop":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp; <\/span><\/span><span style=\"font-family: \"><span style=\"font-size: \">Welcome\uff01<br \/>&nbsp;&nbsp;Your device has exceeded the period of use, the need to access the network administrator to re-examine !<\/span><\/span><\/p>","WaitAudit":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your device to access the network after administrator approval is required !<\/span><\/span><\/p>","CutOff":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp; Welcome\uff01<br \/>&nbsp;&nbsp;Your device has been quarantined , please contact the administrator !<\/span><\/span><\/p>","Web_OnAccesss":"<p>Hello, your device is prohibited from accessing the network.<\/p>","mobile_Web_VPN":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Please click [<span>download app<\/span>] to use the client to access the network or use VPN dial-up connection to access the network.","mobile_Web_CutOff":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device has been isolated, please contact the administrator!","mobile_Web_WaitAudit":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device needs to be approved by the administrator before accessing the network!","mobile_Web_AuditStop":"Dear {username}: <br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device has exceeded the service life. <br\/>&nbsp; &nbsp; &nbsp;You need to be re approved by the administrator to access the network!","mobile_Web_OnAccesss":"<p>Hello, mobile terminals are banned from the internet!<\/p>","mobile_Web_GoWeb":"<p> <span style=\"font-size:medium\"><span style=\"font-family:\u5b8b\u4f53\">Your device is fully compliant and ready to use the network.<\/span><\/span><\/p>"},"forbid":"<p>Sorry, you have no right to access the network resources!<\/p> <p class=\"font-type2\">If you need access, please contact the network administrator. <\/p> <p class=\"font-type2\"> or other authentication accounts have access to this resource, please<a href=\"#\">switch authentication accounts<\/a><\/p>"},"zh":{"sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp;&nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u5b89\u88c5\u5165\u7f51\u5b89\u5168\u68c0\u67e5\u63a7\u4ef6\uff0c\u8fdb\u884c\u5b89\u5168\u68c0\u67e5\u5e76\u68c0\u67e5\u901a\u8fc7\u540e\uff0c\u624d\u80fd\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u3002<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp;&nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u8fdb\u884c\u4e0b\u8f7d\uff0c\u4e0b\u8f7d\u5b8c\u6210\u540e\u8bf7\u8fd0\u884c\u5b89\u88c5\u7a0b\u5e8f\u3002<\/span><\/span><\/p>","oWelcome":{"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;\u4f60\u597d\uff01<br \/>&nbsp;\u60a8\u7684\u7f51\u7edc\u8bbf\u95ee\u53ef\u80fd\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u8fdb\u884c\u5165\u7f51\uff01<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp; \u60a8\u7684\u7f51\u7edc\u8bbf\u95ee\u53ef\u80fd\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u8fdb\u884c\u5165\u7f51\uff01<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">\u60a8\u7684\u6ce8\u518c\u4fe1\u606f\u4e0d\u7b26\u5408\u5165\u7f51\u7ba1\u7406\u89c4\u8303\u8981\u6c42\uff0c\u7ba1\u7406\u5458\u6682\u65f6\u4e0d\u5
+
+--- <TIMESTAMP> <IPV6>.936 [[管理模块]] type=AgtReplyAui serial=990007840 len=21490
+ Data:[
+LENGTH:0000021490;VERSION:01;CRYPT:00;SERIAL:0990007840;TYPE:AgtReplyAui;
+[<HEAD>]{
+	"Head":	{
+		"TradeCode":	"CallDllFun",
+		"WaitTime":	"-1",
+		"PacketType":	"AgtReplyAui",
+		"Serial":	"990007840",
+		"Base64":	"0",
+		"NeedRequest":	"1",
+		"RequestBodyLength":	"0",
+		"WhatToDo":	"CallOneFunc",
+		"WhereIsModule":	"[界面组件]PluginWebProxy.dll",
+		"WhatFuncToCall":	"WebCall_HTTPRequest",
+		"CallOneFuncMode":	"New",
+		"Result":	"Yes"
+	}
+}[</HEAD>]
+[<REQUEST>]{"[准入客户端]":{"strMethod":"get","strURL":"/access/1.0/windows/json/server/info?basIP=&firsturl=&version=6039.3746&local_lguage_set=zh&cache=1791899462831","strTimeOut":"30","strBody":{"Argument":[]},"id":"990007840","strHead":{"Argument":[{"Name":"Session-Num","Value":"<HASH_OR_TOKEN>"},{"Name":"Web-Token","Value":"<HASH_OR_TOKEN>"}]}}}[</REQUEST>]
+[<REPLY>]{"result":{"errcode":"0","errmsg":"ok","data":{"USER":"","GRPC_ENABLE_FORK_SUPPORT":"1","GRPC_POLL_STRATEGY":"epoll1","HTTP_REFERER":"","HTTP_SIGN":"","HTTP_WEB_TOKEN":"","HTTP_SESSION_NUM":"","HTTP_ACCEPT":"","HTTP_USER_AGENT":"","HTTP_HOST":"","REDIRECT_STATUS":"200","SERVER_NAME":"","SERVER_PORT":"","SERVER_ADDR":"","REMOTE_PORT":"4309","REMOTE_ADDR":"<IP>","SERVER_SOFTWARE":"","GATEWAY_INTERFACE":"CGI\/1.1","SERVER_PROTOCOL":"","DOCUMENT_URI":"","SCRIPT_NAME":"","CONTENT_LENGTH":"","CONTENT_TYPE":"","REQUEST_METHOD":"GET","FCGI_ROLE":"RESPONDER","PHP_SELF":"","REQUEST_TIME_FLOAT":1791899381.340314,"REQUEST_TIME":1791899381,"SERVERIP":"<CONTROLLER_IP>_fc00-0-0-1011--20","SERVERPORT":80,"CLIENTCHECK":{"DeviceRegAudit":"0","AutoCheck":"0","IsAuth":"1","ShowScore":"1","AutoRepair":"0","DeviceAutoReg":"0","MobileAuth":"1","RequireTel":"0|\u8054\u7cfb\u7535\u8bdd|\u8bf7\u586b\u5199\u6b63\u786e\u7684\u7535\u8bdd\u53f7\u7801|Tel","RequirePos":"2|\u8bbe\u5907\u4f4d\u7f6e|\u8bbe\u5907\u6240\u5728\u4f4d\u7f6e|","RequireDep":"1|\u6240\u5c5e\u90e8\u95e8|\u8bf7\u70b9\u51fb\u8f93\u5165\u6216\u9009\u62e9\u90e8\u95e8|||","RequireUser":"1|\u4f7f\u7528\u4eba|\u8bf7\u586b\u771f\u5b9e\u59d3\u540d\uff0c16\u4e2a\u5b57\u7b26|Default","RequireRem":"2|\u5907\u6ce8||Default","FastAuth":"0","HttpsSwitch":"1","AuditIP":"","NoAuditIP":"","AuditDesc":"\u5168\u7f51","NoAuditDesc":"\u5168\u7f51","ControlType":"1","exceptionip":"","ClientSavePass":"0","ClientSaveName":"1","ClientHunt":"0","RequireMail":"2|\u7535\u5b50\u90ae\u7bb1|\u90ae\u7bb1\u5730\u5740|Email","RequireDevType":"2|\u8bbe\u5907\u7c7b\u578b|\u8bbe\u5907\u7c7b\u578b||on,","RequireExpand_1":"0|\u5b66\u6821\u540d\u79f0|text||\u4f8b\u5982\uff0c\u96c6\u7f8e\u4e2d\u5b66|Default","RequireExpand_2":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_3":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_4":"3|\u65b0\u589e\u4fe1\u606f","RequireExpand_5":"3|\u65b0\u589e\u4fe1\u606f","ControlPostion":"0","MobileAudit":"0","RegisterAudit":"1","VerBeforeAudit":"0","PromptWords1":"\u60a8\u7684\u8bbe\u5907\u5b8c\u5168\u7b26\u5408\u68c0\u67e5\u89c4\u5219\uff0c\u53ef\u4ee5\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u4e86\uff01","PromptWords2":"\u7531\u4e8e\u60a8\u7684\u8bbe\u5907\u662f\u53ef\u4fe1\u8bbe\u5907\uff0c\u6240\u4ee5\u60a8\u53ef\u4ee5\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u3002\u7ecf\u68c0\u6d4b\u60a8\u7684\u8bbe\u5907\u53ef\u80fd\u5b58\u5728\u4e25\u91cd\u7684\u5b89\u5168\u95ee\u9898\uff0c\u4e3a\u4e86\u4fdd\u8bc1\u60a8\u7684\u8bbe\u5907\u5b89\u5168\u8bf7\u60a8\u53ca\u65f6\u8fdb\u884c\u4fee\u590d\uff01","PromptWords3":"\u60a8\u7684\u8bbe\u5907\u5b58\u5728\u4e25\u91cd\u7684\u5b89\u5168\u95ee\u9898\uff0c\u6839\u636e\u6211\u5355\u4f4d\u7684\u5b89\u5168\u7ba1\u7406\u89c4\u8303\uff0c\u5df2\u7ecf\u9650\u5236\u60a8\u4f7f\u7528\u7f51\u7edc\uff0c\u8bf7\u7acb\u5373\u8fdb\u884c\u4fee\u590d\u4ee5\u4fbf\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\uff01","PromptWords4":"\u60a8\u7684\u8bbe\u5907\u4e0d\u7b26\u5408\u7ba1\u7406\u5458\u7684\u68c0\u67e5\u8981\u6c42\u5e76\u5df2\u7ecf\u8d85\u8fc7\u4fee\u590d\u671f\u9650\uff0c\u7cf
+
+--- <TIMESTAMP> <IPV6>.156 [[管理模块]] type=_IsaCtrlCmd serial=12890 len=445
+ Data:[
+LENGTH:0000000445;VERSION:01;CRYPT:00;SERIAL:0000012890;TYPE:_IsaCtrlCmd;
+[<HEAD>]<Head><Command>StartSvrConnect</Command></Head>[</HEAD>]
+[<REQUEST>]<Request><IP>[地址]</IP><IPv4><CONTROLLER_IP></IPv4><IPv6><CONTROLLER_IPV6></IPv6><Priority>IPv4</Priority><Port>37527</Port><WebProtocol>http</WebProtocol><WebPort>80</WebPort><SPAPort>17442</SPAPort><ForceUseIPv6>0</ForceUseIPv6></Request>[</REQUEST>]
+[<REPLY>][</REPLY>]
+
+]index_redirec=1&ascid=<MAC>">
+    <title>loading...</title>
+</head>
+<script>
+    /**
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）        
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）                       
+     */
+</script>
+<body><body></html>
+0
+
+
+OTH <TIMESTAMP> <IPV6>.156 6200(8024) [[管理模块]] If_DASC_Detect.cpp(DetectDASCIpByHttpEx:291) [DASC_Detect] 探测到的不是重定向报文
+DBG <TIMESTAMP> <IPV6>.210 6200(8048) [[模块]HostFirewall.dll] DLLMain.cpp(DllMain:70) DllMain [模块]HostFirewall called
+TRA <TIMESTAMP> <IPV6>.210 6200(8048) [[管理模块]] IsaFuncLoad.c(LoadFuncModule:541) [IsaFuncLoad] System Mode Load Func: [[模块]HostFirewall.dll] [[模块]HostFirewall.dll]
+DBG <TIMESTAMP> <IPV6>.210 6200(8048) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:129) 从安装配置加载: [模块]HostFirewall.dll
+DBG <TIMESTAMP> <IPV6>.210 6200(8048) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:129) 从安装配置加载: [模块]GatwayMacBind.dll
+DBG <TIMESTAMP> <IPV6>.210 6200(8052) [[模块]HostFirewall.dll] HostFirewall.cpp(HostFirewall_SystemWork:196) 主机防火墙模块启动
+DBG <TIMESTAMP> <IPV6>.225 6200(8052) [[模块]HostFirewall.dll] <BUILD_PATH>\cutil_sysinfo.c(cutil_sysinfo_IsFirstRunAfterLogon:4100) 调用MoveFileEx开机删除[c:\windows\SysWOW64\isagent\HFLogonFlagFile.txt]成功
+DBG <TIMESTAMP> <IPV6>.325 6200(8052) [[模块]HostFirewall.dll] <BUILD_PATH>\cutil_sysinfo.c(cutil_sysinfo_IsFirstRunAfterLogon:4105) 不存在标记文件: c:\windows\SysWOW64\isagent\HFLogonFlagFile.txt
+DBG <TIMESTAMP> <IPV6>.341 6200(8052) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:610) 更新防火墙配置
+DBG <TIMESTAMP> <IPV6>.341 6200(8052) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:640) 使用安装配置更新防火墙
+DBG <TIMESTAMP> <IPV6>.341 6200(8048) [[模块]GatwayMacBind.dll] DllMain.cpp(DllMain:62) DllMain [模块]GatwayMacBind called
+TRA <TIMESTAMP> <IPV6>.341 6200(8048) [[管理模块]] IsaFuncLoad.c(LoadFuncModule:541) [IsaFuncLoad] System Mode Load Func: [[模块]GatwayMacBind.dll] [[模块]GatwayMacBind.dll]
+DBG <TIMESTAMP> <IPV6>.341 6200(6760) [[代理组件]] InsPcapAndLoadDot1x.cpp(Start:806) 启动802.1x认证模块
+TRA <TIMESTAMP> <IPV6>.341 6200(7500) [[管理模块]] If_PolicyMgr.c(IsiAddPolicy:284) [PolicyMgr] Add Policy:[Policy_GatwayMacBind] into PolicyManager
+TRA <TIMESTAMP> <IPV6>.341 6200(7260) [[代理组件]] InsPcapAndLoadDot1x.cpp(InsPcapAndLoadDot1x_UserWork:679) 创建事件 Pcap_Install_Event
+DBG <TIMESTAMP> <IPV6>.341 6200(8048) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:149) 从内部配置加载: [模块]GatwayMacBind.dll
+DBG <TIMESTAMP> <IPV6>.341 6200(7260) [[代理组件]] InsPcapAndLoadDot1x.cpp(Update:420) 进入 InsPcapAndLoadDot1x.Update
+DBG <TIMESTAMP> <IPV6>.341 6200(8048) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:149) 从内部配置加载: [模块]RunTimeCheck.dll
+DBG <TIMESTAMP> <IPV6>.357 6200(7260) [[代理组件]] InsPcapAndLoadDot1x.cpp(Update:595) Update: C:\Windows\system32\drivers\npf.sys Ret = 1
+DBG <TIMESTAMP> <IPV6>.357 6200(7260) [[代理组件]] InsPcapAndLoadDot1x.cpp(Update:604) 完成pcap文件更新过程
+
+--- <TIMESTAMP> <IPV6>.329 [[管理模块]] type=_IsaCtrlCmd serial=14062 len=445
+ Data:[
+LENGTH:0000000445;VERSION:01;CRYPT:00;SERIAL:0000014062;TYPE:_IsaCtrlCmd;
+[<HEAD>]<Head><Command>StartSvrConnect</Command></Head>[</HEAD>]
+[<REQUEST>]<Request><IP>[地址]</IP><IPv4><CONTROLLER_IP></IPv4><IPv6><CONTROLLER_IPV6></IPv6><Priority>IPv4</Priority><Port>37527</Port><WebProtocol>http</WebProtocol><WebPort>80</WebPort><SPAPort>17442</SPAPort><ForceUseIPv6>0</ForceUseIPv6></Request>[</REQUEST>]
+[<REPLY>][</REPLY>]
+
+]index_redirec=1&ascid=<MAC>">
+    <title>loading...</title>
+</head>
+<script>
+    /**
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）        
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）                       
+     */
+</script>
+<body><body></html>
+0
+
+
+OTH <TIMESTAMP> <IPV6>.329 5724(7860) [[管理模块]] If_DASC_Detect.cpp(DetectDASCIpByHttpEx:291) [DASC_Detect] 探测到的不是重定向报文
+TRA <TIMESTAMP> <IPV6>.476 5724(8020) [[模块]Dot1xClient.dll] EapTtlsPlugin.cpp(UpdateEapTtlsPlugin:43) [EapPlugin] Eap-TTLS插件更新：0
+TRA <TIMESTAMP> <IPV6>.476 5724(8020) [[模块]Dot1xClient.dll] EapTtlsPlugin.cpp(InstallEapTtlsPlugin:87) [EapPlugin] 执行eap插件注册
+DBG <TIMESTAMP> <IPV6>.498 5724(7856) [[模块]RunTimeCheck.dll] [模块]RunTimeCheck.cpp(DllMain:72) DllMain [模块]RunTimeCheck called
+TRA <TIMESTAMP> <IPV6>.498 5724(7856) [[管理模块]] IsaFuncLoad.c(LoadFuncModule:541) [IsaFuncLoad] System Mode Load Func: [[模块]RunTimeCheck.dll] [[模块]RunTimeCheck.dll]
+DBG <TIMESTAMP> <IPV6>.498 5724(7856) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:149) 从内部配置加载: [模块]AuthClient.dll
+DBG <TIMESTAMP> <IPV6>.498 5724(8056) [[模块]RunTimeCheck.dll] CheckInternetConfig.cpp(CheckInternetConfig_SystemWork:106) CheckInternetConfig功能，系统模式启动
+DBG <TIMESTAMP> <IPV6>.498 5724(8060) [[模块]RunTimeCheck.dll] ClientProcessMonitor.cpp(ClientProcessMonitor_SystemWork:124) ClientProcessMonitor功能，系统模式启动
+DBG <TIMESTAMP> <IPV6>.530 5724(7856) [[代理组件]] dllmain.cpp(DllMain:69) DllMain [模块]AuthClient called
+TRA <TIMESTAMP> <IPV6>.530 5724(7856) [[管理模块]] IsaFuncLoad.c(LoadFuncModule:541) [IsaFuncLoad] System Mode Load Func: [[模块]AuthClient.dll] [[模块]AuthClient.dll]
+TRA <TIMESTAMP> <IPV6>.530 5724(7856) [[管理模块]] If_PolicyMgr.c(IsiAddPolicy:284) [PolicyMgr] Add Policy:[SPolicy_IdentityAuthPolicy] into PolicyManager
+DBG <TIMESTAMP> <IPV6>.530 5724(7864) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:849) 当前离线，并且配置是离线不生效，关闭主机防火墙
+DBG <TIMESTAMP> <IPV6>.530 5724(7864) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:882) 使用安装配置： IsOpen - 0, IsOfflineOpen - 0 pNewAccessDomain - |<IP>-<IP>#*#IPv4|::-<IPV6>#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<BUSINESS_IP_2>-<BUSINESS_IP_2>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|
+
+--- <TIMESTAMP> <IPV6>.165 [[管理模块]] type=AgtReplyAui serial=290009768 len=12548
+ Data:[
+LENGTH:0000012548;VERSION:01;CRYPT:00;SERIAL:0290009768;TYPE:AgtReplyAui;
+[<HEAD>]{
+	"Head":	{
+		"TradeCode":	"CallDllFun",
+		"WaitTime":	"-1",
+		"PacketType":	"AgtReplyAui",
+		"Serial":	"290009768",
+		"Base64":	"0",
+		"NeedRequest":	"1",
+		"RequestBodyLength":	"0",
+		"WhatToDo":	"CallOneFunc",
+		"WhereIsModule":	"[界面组件]PluginWebProxy.dll",
+		"WhatFuncToCall":	"WebCall_HTTPRequest",
+		"CallOneFuncMode":	"New",
+		"Result":	"Yes"
+	}
+}[</HEAD>]
+[<REQUEST>]{"[准入客户端]":{"strMethod":"get","strURL":"/access/1.0/windows/json/server/parameter?local_lguage_set=zh&cache=1793109308093","strTimeOut":"30","strBody":{"Argument":[]},"id":"290009768","strHead":{"Argument":[{"Name":"Session-Num","Value":"<HASH_OR_TOKEN>"},{"Name":"Web-Token","Value":"<HASH_OR_TOKEN>"}]}}}[</REQUEST>]
+[<REPLY>]{"result":{"errcode":"0","errmsg":"ok","data":{"en":{"sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install the network controls the security check, security check and after checking through to normal use network.<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install, use the network to work properly after installation.<\/span><\/span><\/p>","oWelcome":{"length":6,"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;Welcome\uff01<br \/>&nbsp;Your network access may be temporarily restricted ! Please click the button below to enter the network !<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp; Your network access may be temporarily restricted, Please click the button below to enter the network !<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">Your registration information does not meet the requirements of network management practices , the administrator does not allow you to access the network temporarily , please re-fill !<br \/>Reason\uff1a<\/span><\/span><\/p>","AuditStop":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp; <\/span><\/span><span style=\"font-family: \"><span style=\"font-size: \">Welcome\uff01<br \/>&nbsp;&nbsp;Your device has exceeded the period of use, the need to access the network administrator to re-examine !<\/span><\/span><\/p>","WaitAudit":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your device to access the network after administrator approval is required !<\/span><\/span><\/p>","CutOff":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">
+
+--- <TIMESTAMP> <IPV6>.911 [[管理模块]] type=_IsaCtrlCmd serial=13562 len=445
+ Data:[
+LENGTH:0000000445;VERSION:01;CRYPT:00;SERIAL:0000013562;TYPE:_IsaCtrlCmd;
+[<HEAD>]<Head><Command>StartSvrConnect</Command></Head>[</HEAD>]
+[<REQUEST>]<Request><IP>[地址]</IP><IPv4><CONTROLLER_IP></IPv4><IPv6><CONTROLLER_IPV6></IPv6><Priority>IPv4</Priority><Port>37527</Port><WebProtocol>http</WebProtocol><WebPort>80</WebPort><SPAPort>17442</SPAPort><ForceUseIPv6>0</ForceUseIPv6></Request>[</REQUEST>]
+[<REPLY>][</REPLY>]
+
+]index_redirec=1&ascid=<MAC>">
+    <title>loading...</title>
+</head>
+<script>
+    /**
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）        
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）                       
+     */
+</script>
+<body><body></html>
+0
+
+
+OTH <TIMESTAMP> <IPV6>.926 5956(7044) [[管理模块]] If_DASC_Detect.cpp(DetectDASCIpByHttpEx:291) [DASC_Detect] 探测到的不是重定向报文
+DBG <TIMESTAMP> <IPV6>.958 5956(7048) [[模块]HostFirewall.dll] DLLMain.cpp(DllMain:70) DllMain [模块]HostFirewall called
+TRA <TIMESTAMP> <IPV6>.958 5956(7048) [[管理模块]] IsaFuncLoad.c(LoadFuncModule:541) [IsaFuncLoad] System Mode Load Func: [[模块]HostFirewall.dll] [[模块]HostFirewall.dll]
+DBG <TIMESTAMP> <IPV6>.958 5956(7048) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:129) 从安装配置加载: [模块]HostFirewall.dll
+DBG <TIMESTAMP> <IPV6>.958 5956(7048) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:129) 从安装配置加载: [模块]GatwayMacBind.dll
+DBG <TIMESTAMP> <IPV6>.958 5956(6420) [[模块]HostFirewall.dll] HostFirewall.cpp(HostFirewall_SystemWork:196) 主机防火墙模块启动
+DBG <TIMESTAMP> <IPV6>.973 5956(6420) [[模块]HostFirewall.dll] <BUILD_PATH>\cutil_sysinfo.c(cutil_sysinfo_IsFirstRunAfterLogon:4100) 调用MoveFileEx开机删除[c:\windows\SysWOW64\isagent\HFLogonFlagFile.txt]成功
+DBG <TIMESTAMP> <IPV6>.973 5956(6420) [[模块]HostFirewall.dll] <BUILD_PATH>\cutil_sysinfo.c(cutil_sysinfo_IsFirstRunAfterLogon:4105) 不存在标记文件: c:\windows\SysWOW64\isagent\HFLogonFlagFile.txt
+DBG <TIMESTAMP> <IPV6>.980 5956(6420) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:610) 更新防火墙配置
+DBG <TIMESTAMP> <IPV6>.980 5956(6420) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:640) 使用安装配置更新防火墙
+DBG <TIMESTAMP> <IPV6>.096 5956(7048) [[模块]GatwayMacBind.dll] DllMain.cpp(DllMain:62) DllMain [模块]GatwayMacBind called
+TRA <TIMESTAMP> <IPV6>.096 5956(7048) [[管理模块]] IsaFuncLoad.c(LoadFuncModule:541) [IsaFuncLoad] System Mode Load Func: [[模块]GatwayMacBind.dll] [[模块]GatwayMacBind.dll]
+TRA <TIMESTAMP> <IPV6>.096 5956(7220) [[管理模块]] If_PolicyMgr.c(IsiAddPolicy:284) [PolicyMgr] Add Policy:[Policy_GatwayMacBind] into PolicyManager
+
+--- <TIMESTAMP> <IPV6>.296 [[管理模块]] type=AgtReplyAui serial=490011204 len=12548
+ Data:[
+LENGTH:0000012548;VERSION:01;CRYPT:00;SERIAL:0490011204;TYPE:AgtReplyAui;
+[<HEAD>]{
+	"Head":	{
+		"TradeCode":	"CallDllFun",
+		"WaitTime":	"-1",
+		"PacketType":	"AgtReplyAui",
+		"Serial":	"490011204",
+		"Base64":	"0",
+		"NeedRequest":	"1",
+		"RequestBodyLength":	"0",
+		"WhatToDo":	"CallOneFunc",
+		"WhereIsModule":	"[界面组件]PluginWebProxy.dll",
+		"WhatFuncToCall":	"WebCall_HTTPRequest",
+		"CallOneFuncMode":	"New",
+		"Result":	"Yes"
+	}
+}[</HEAD>]
+[<REQUEST>]{"[准入客户端]":{"strMethod":"get","strURL":"/access/1.0/windows/json/server/parameter?local_lguage_set=zh&cache=1793247595181","strTimeOut":"30","strBody":{"Argument":[]},"id":"490011204","strHead":{"Argument":[{"Name":"Session-Num","Value":"<HASH_OR_TOKEN>"},{"Name":"Web-Token","Value":"<HASH_OR_TOKEN>"}]}}}[</REQUEST>]
+[<REPLY>]{"result":{"errcode":"0","errmsg":"ok","data":{"en":{"sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install the network controls the security check, security check and after checking through to normal use network.<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install, use the network to work properly after installation.<\/span><\/span><\/p>","oWelcome":{"length":6,"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;Welcome\uff01<br \/>&nbsp;Your network access may be temporarily restricted ! Please click the button below to enter the network !<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp; Your network access may be temporarily restricted, Please click the button below to enter the network !<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">Your registration information does not meet the requirements of network management practices , the administrator does not allow you to access the network temporarily , please re-fill !<br \/>Reason\uff1a<\/span><\/span><\/p>","AuditStop":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp; <\/span><\/span><span style=\"font-family: \"><span style=\"font-size: \">Welcome\uff01<br \/>&nbsp;&nbsp;Your device has exceeded the period of use, the need to access the network administrator to re-examine !<\/span><\/span><\/p>","WaitAudit":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your device to access the network after administrator approval is required !<\/span><\/span><\/p>","CutOff":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp; Welcome\uff01<br \/>&nbsp;&nbsp;Your device has been quarantined , please contact the administrator !<\/span><\/span><\/p>","Web_OnAccesss":"<p>Hello, your device is prohibited from accessing the network.<\/p>","mobile_Web_VPN":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Please click [<span>download app<\/span>] to use the client to access the network or use VPN dial-up connection to access the network.","mobile_Web_CutOff":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device has been isolated, please contact the administrator!","mobile_Web_WaitAudit":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device needs to be approved by the administrator before accessing the network!","mobile_Web_AuditStop":"Dear {username}: <br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device has exceeded the service life. <br\/>&nbsp; &nbsp; &nbsp;You need to be re approved by the administrator to access the network!","mobile_Web_OnAccesss":"<p>Hello, mobile terminals are banned from the internet!<\/p>","mobile_Web_GoWeb":"<p> <span style=\"font-size:medium\"><span style=\"font-family:\u5b8b\u4f53\">Your device is fully compliant and ready to use the network.<\/span><\/span><\/p>"},"forbid":"<p>Sorry, you have no right to access the network resources!<\/p> <p class=\"font-type2\">If you need access, please contact the network administrator. <\/p> <p class=\"font-type2\"> or other authentication accounts have access to this resource, please<a href=\"#\">switch authentication accounts<\/a><\/p>"},"zh":{"sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp;&nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u5b89\u88c5\u5165\u7f51\u5b89\u5168\u68c0\u67e5\u63a7\u4ef6\uff0c\u8fdb\u884c\u5b89\u5168\u68c0\u67e5\u5e76\u68c0\u67e5\u901a\u8fc7\u540e\uff0c\u624d\u80fd\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u3002<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp;&nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u8fdb\u884c\u4e0b\u8f7d\uff0c\u4e0b\u8f7d\u5b8c\u6210\u540e\u8bf7\u8fd0\u884c\u5b89\u88c5\u7a0b\u5e8f\u3002<\/span><\/span><\/p>","oWelcome":{"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;\u4f60\u597d\uff01<br \/>&nbsp;\u60a8\u7684\u7f51\u7edc\u8bbf\u95ee\u53ef\u80fd\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u8fdb\u884c\u5165\u7f51\uff01<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp; \u60a8\u7684\u7f51\u7edc\u8bbf\u95ee\u53ef\u80fd\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u8fdb\u884c\u5165\u7f51\uff01<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">\u60a8\u7684\u6ce8\u518c\u4fe1\u606f\u4e0d\u7b26\u5408\u5165\u7f51\u7ba1\u7406\u89c4\u8303\u8981\u6c42\uff0c\u7ba1\u7406\u5458\u6682\u65f6\u4e0d\u5
+
+--- <TIMESTAMP> <IPV6>.806 [[管理模块]] type=AgtReplyAui serial=330010984 len=12548
+ Data:[
+LENGTH:0000012548;VERSION:01;CRYPT:00;SERIAL:0330010984;TYPE:AgtReplyAui;
+[<HEAD>]{
+	"Head":	{
+		"TradeCode":	"CallDllFun",
+		"WaitTime":	"-1",
+		"PacketType":	"AgtReplyAui",
+		"Serial":	"330010984",
+		"Base64":	"0",
+		"NeedRequest":	"1",
+		"RequestBodyLength":	"0",
+		"WhatToDo":	"CallOneFunc",
+		"WhereIsModule":	"[界面组件]PluginWebProxy.dll",
+		"WhatFuncToCall":	"WebCall_HTTPRequest",
+		"CallOneFuncMode":	"New",
+		"Result":	"Yes"
+	}
+}[</HEAD>]
+[<REQUEST>]{"[准入客户端]":{"strMethod":"get","strURL":"/access/1.0/windows/json/server/parameter?local_lguage_set=zh&cache=1793317601729","strTimeOut":"30","strBody":{"Argument":[]},"id":"330010984","strHead":{"Argument":[{"Name":"Session-Num","Value":"<HASH_OR_TOKEN>"},{"Name":"Web-Token","Value":"<HASH_OR_TOKEN>"}]}}}[</REQUEST>]
+[<REPLY>]{"result":{"errcode":"0","errmsg":"ok","data":{"en":{"sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install the network controls the security check, security check and after checking through to normal use network.<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install, use the network to work properly after installation.<\/span><\/span><\/p>","oWelcome":{"length":6,"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;Welcome\uff01<br \/>&nbsp;Your network access may be temporarily restricted ! Please click the button below to enter the network !<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp; Your network access may be temporarily restricted, Please click the button below to enter the network !<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">Your registration information does not meet the requirements of network management practices , the administrator does not allow you to access the network temporarily , please re-fill !<br \/>Reason\uff1a<\/span><\/span><\/p>","AuditStop":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp; <\/span><\/span><span style=\"font-family: \"><span style=\"font-size: \">Welcome\uff01<br \/>&nbsp;&nbsp;Your device has exceeded the period of use, the need to access the network administrator to re-examine !<\/span><\/span><\/p>","WaitAudit":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your device to access the network after administrator approval is required !<\/span><\/span><\/p>","CutOff":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp; Welcome\uff01<br \/>&nbsp;&nbsp;Your device has been quarantined , please contact the administrator !<\/span><\/span><\/p>","Web_OnAccesss":"<p>Hello, your device is prohibited from accessing the network.<\/p>","mobile_Web_VPN":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Please click [<span>download app<\/span>] to use the client to access the network or use VPN dial-up connection to access the network.","mobile_Web_CutOff":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device has been isolated, please contact the administrator!","mobile_Web_WaitAudit":"Dear {username}:<br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device needs to be approved by the administrator before accessing the network!","mobile_Web_AuditStop":"Dear {username}: <br\/>&nbsp; &nbsp; &nbsp;Hello!<br\/>&nbsp; &nbsp; &nbsp;Your device has exceeded the service life. <br\/>&nbsp; &nbsp; &nbsp;You need to be re approved by the administrator to access the network!","mobile_Web_OnAccesss":"<p>Hello, mobile terminals are banned from the internet!<\/p>","mobile_Web_GoWeb":"<p> <span style=\"font-size:medium\"><span style=\"font-family:\u5b8b\u4f53\">Your device is fully compliant and ready to use the network.<\/span><\/span><\/p>"},"forbid":"<p>Sorry, you have no right to access the network resources!<\/p> <p class=\"font-type2\">If you need access, please contact the network administrator. <\/p> <p class=\"font-type2\"> or other authentication accounts have access to this resource, please<a href=\"#\">switch authentication accounts<\/a><\/p>"},"zh":{"sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp;&nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u5b89\u88c5\u5165\u7f51\u5b89\u5168\u68c0\u67e5\u63a7\u4ef6\uff0c\u8fdb\u884c\u5b89\u5168\u68c0\u67e5\u5e76\u68c0\u67e5\u901a\u8fc7\u540e\uff0c\u624d\u80fd\u6b63\u5e38\u4f7f\u7528\u7f51\u7edc\u3002<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp;&nbsp;\u60a8\u7684\u7f51\u7edc\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u8fdb\u884c\u4e0b\u8f7d\uff0c\u4e0b\u8f7d\u5b8c\u6210\u540e\u8bf7\u8fd0\u884c\u5b89\u88c5\u7a0b\u5e8f\u3002<\/span><\/span><\/p>","oWelcome":{"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;\u4f60\u597d\uff01<br \/>&nbsp;\u60a8\u7684\u7f51\u7edc\u8bbf\u95ee\u53ef\u80fd\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u8fdb\u884c\u5165\u7f51\uff01<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;\u60a8\u597d\uff01<br \/>&nbsp; \u60a8\u7684\u7f51\u7edc\u8bbf\u95ee\u53ef\u80fd\u6682\u65f6\u53d7\u5230\u9650\u5236\uff0c\u8bf7\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae\u8fdb\u884c\u5165\u7f51\uff01<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">\u60a8\u7684\u6ce8\u518c\u4fe1\u606f\u4e0d\u7b26\u5408\u5165\u7f51\u7ba1\u7406\u89c4\u8303\u8981\u6c42\uff0c\u7ba1\u7406\u5458\u6682\u65f6\u4e0d\u5
+
+--- <TIMESTAMP> <IPV6>.985 [[管理模块]] type=AgtReplyAui serial=120010124 len=12548
+ Data:[
+LENGTH:0000012548;VERSION:01;CRYPT:00;SERIAL:0120010124;TYPE:AgtReplyAui;
+[<HEAD>]{
+	"Head":	{
+		"TradeCode":	"CallDllFun",
+		"WaitTime":	"-1",
+		"PacketType":	"AgtReplyAui",
+		"Serial":	"120010124",
+		"Base64":	"0",
+		"NeedRequest":	"1",
+		"RequestBodyLength":	"0",
+		"WhatToDo":	"CallOneFunc",
+		"WhereIsModule":	"[界面组件]PluginWebProxy.dll",
+		"WhatFuncToCall":	"WebCall_HTTPRequest",
+		"CallOneFuncMode":	"New",
+		"Result":	"Yes"
+	}
+}[</HEAD>]
+[<REQUEST>]{"[准入客户端]":{"strMethod":"get","strURL":"/access/1.0/windows/json/server/parameter?local_lguage_set=zh&cache=1793334234912","strTimeOut":"30","strBody":{"Argument":[]},"id":"120010124","strHead":{"Argument":[{"Name":"Session-Num","Value":"<HASH_OR_TOKEN>"},{"Name":"Web-Token","Value":"<HASH_OR_TOKEN>"}]}}}[</REQUEST>]
+[<REPLY>]{"result":{"errcode":"0","errmsg":"ok","data":{"en":{"sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install the network controls the security check, security check and after checking through to normal use network.<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install, use the network to work properly after installation.<\/span><\/span><\/p>","oWelcome":{"length":6,"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;Welcome\uff01<br \/>&nbsp;Your network access may be temporarily restricted ! Please click the button below to enter the network !<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp; Your network access may be temporarily restricted, Please click the button below to enter the network !<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">Your registration information does not meet the requirements of network management practices , the administrator does not allow you to access the network temporarily , please re-fill !<br \/>Reason\uff1a<\/span><\/span><\/p>","AuditStop":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp; <\/span><\/span><span style=\"font-family: \"><span style=\"font-size: \">Welcome\uff01<br \/>&nbsp;&nbsp;Your device has exceeded the period of use, the need to access the network administrator to re-examine !<\/span><\/span><\/p>","WaitAudit":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your device to access the network after administrator approval is required !<\/span><\/span><\/p>","CutOff":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">
+
+--- <TIMESTAMP> <IPV6>.202 [[管理模块]] type=_IsaCtrlCmd serial=10937 len=445
+ Data:[
+LENGTH:0000000445;VERSION:01;CRYPT:00;SERIAL:0000010937;TYPE:_IsaCtrlCmd;
+[<HEAD>]<Head><Command>StartSvrConnect</Command></Head>[</HEAD>]
+[<REQUEST>]<Request><IP>[地址]</IP><IPv4><CONTROLLER_IP></IPv4><IPv6><CONTROLLER_IPV6></IPv6><Priority>IPv4</Priority><Port>37527</Port><WebProtocol>http</WebProtocol><WebPort>80</WebPort><SPAPort>17442</SPAPort><ForceUseIPv6>0</ForceUseIPv6></Request>[</REQUEST>]
+[<REPLY>][</REPLY>]
+
+]index_redirec=1&ascid=<MAC>">
+    <title>loading...</title>
+</head>
+<script>
+    /**
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）        
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）                       
+     */
+</script>
+<body><body></html>
+0
+
+
+OTH <TIMESTAMP> <IPV6>.202 5668(7788) [[管理模块]] If_DASC_Detect.cpp(DetectDASCIpByHttpEx:291) [DASC_Detect] 探测到的不是重定向报文
+ERR <TIMESTAMP> <IPV6>.202 5668(7788) [[管理模块]] If_DASC_Detect.cpp(ThreadDASCDetect:161) [DASC_Detect]	当前未连上服务器，开始探测DASC
+DBG <TIMESTAMP> <IPV6>.202 5668(7788) [[管理模块]] If_DASC_Detect.cpp(DetectDASCIpByHttpEx:230) recv: HTTP/1.1 200 OK
+Server: openresty
+Date: Fri, 30 Oct 2026 <IPV6> GMT
+Content-Type: text/html; charset=gbk
+Transfer-Encoding: chunked
+Connection: keep-alive
+Keep-Alive: timeout=10
+X-XSS-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+
+2d8
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://<DOMAIN>/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://<DOMAIN>/1999/xhtml">
+<head>
+    <meta http-equiv="refresh" content="0;url=http://<CONTROLLER_IP>/?index_redirec=1&ascid=<MAC>">
+    <title>loading...</title>
+</head>
+<script>
+    /**
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）        
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）                       
+     */
+</script>
+<body><body></html>
+0
+
+
+OTH <TIMESTAMP> <IPV6>.202 5668(7788) [[管理模块]] If_DASC_Detect.cpp(DetectDASCIpByHttpEx:291) [DASC_Detect] 探测到的不是重定向报文
+DBG <TIMESTAMP> <IPV6>.217 5668(7784) [[模块]HostFirewall.dll] DLLMain.cpp(DllMain:70) DllMain [模块]HostFirewall called
+TRA <TIMESTAMP> <IPV6>.217 5668(7784) [[管理模块]] IsaFuncLoad.c(LoadFuncModule:541) [IsaFuncLoad] System Mode Load Func: [[模块]HostFirewall.dll] [[模块]HostFirewall.dll]
+DBG <TIMESTAMP> <IPV6>.217 5668(7784) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:129) 从安装配置加载: [模块]HostFirewall.dll
+DBG <TIMESTAMP> <IPV6>.217 5668(7784) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:129) 从安装配置加载: [模块]GatwayMacBind.dll
+DBG <TIMESTAMP> <IPV6>.217 5668(7808) [[模块]HostFirewall.dll] HostFirewall.cpp(HostFirewall_SystemWork:196) 主机防火墙模块启动
+DBG <TIMESTAMP> <IPV6>.217 5668(7808) [[模块]HostFirewall.dll] <BUILD_PATH>\cutil_sysinfo.c(cutil_sysinfo_IsFirstRunAfterLogon:4100) 调用MoveFileEx开机删除[c:\windows\SysWOW64\isagent\HFLogonFlagFile.txt]成功
+DBG <TIMESTAMP> <IPV6>.217 5668(7808) [[模块]HostFirewall.dll] <BUILD_PATH>\cutil_sysinfo.c(cutil_sysinfo_IsFirstRunAfterLogon:4105) 不存在标记文件: c:\windows\SysWOW64\isagent\HFLogonFlagFile.txt
+DBG <TIMESTAMP> <IPV6>.233 5668(7808) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:610) 更新防火墙配置
+DBG <TIMESTAMP> <IPV6>.233 5668(7808) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:640) 使用安装配置更新防火墙
+DBG <TIMESTAMP> <IPV6>.249 5668(7808) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:849) 当前离线，并且配置是离线不生效，关闭主机防火墙
+DBG <TIMESTAMP> <IPV6>.249 5668(7808) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:882) 使用安装配置： IsOpen - 0, IsOfflineOpen - 0 pNewAccessDomain - |<IP>-<IP>#*#IPv4|::-<IPV6>#*#IPv6|<CONSOLE_IP>-<CONSOLE_IP>#*#IPv4|<BUSINESS_IP>-<BUSINESS_IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|<IP>-<IP>#*#IPv4|150
+
+--- <TIMESTAMP> <IPV6>.531 [[管理模块]] type=AgtReplyAui serial=120010536 len=12548
+ Data:[
+LENGTH:0000012548;VERSION:01;CRYPT:00;SERIAL:0120010536;TYPE:AgtReplyAui;
+[<HEAD>]{
+	"Head":	{
+		"TradeCode":	"CallDllFun",
+		"WaitTime":	"-1",
+		"PacketType":	"AgtReplyAui",
+		"Serial":	"120010536",
+		"Base64":	"0",
+		"NeedRequest":	"1",
+		"RequestBodyLength":	"0",
+		"WhatToDo":	"CallOneFunc",
+		"WhereIsModule":	"[界面组件]PluginWebProxy.dll",
+		"WhatFuncToCall":	"WebCall_HTTPRequest",
+		"CallOneFuncMode":	"New",
+		"Result":	"Yes"
+	}
+}[</HEAD>]
+[<REQUEST>]{"[准入客户端]":{"strMethod":"get","strURL":"/access/1.0/windows/json/server/parameter?local_lguage_set=zh&cache=1793867790450","strTimeOut":"30","strBody":{"Argument":[]},"id":"120010536","strHead":{"Argument":[{"Name":"Session-Num","Value":"<HASH_OR_TOKEN>"},{"Name":"Web-Token","Value":"107aba59929d98831d985e2[安全软件]f439a3"}]}}}[</REQUEST>]
+[<REPLY>]{"result":{"errcode":"0","errmsg":"ok","data":{"en":{"sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install the network controls the security check, security check and after checking through to normal use network.<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install, use the network to work properly after installation.<\/span><\/span><\/p>","oWelcome":{"length":6,"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;Welcome\uff01<br \/>&nbsp;Your network access may be temporarily restricted ! Please click the button below to enter the network !<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp; Your network access may be temporarily restricted, Please click the button below to enter the network !<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">Your registration information does not meet the requirements of network management practices , the administrator does not allow you to access the network temporarily , please re-fill !<br \/>Reason\uff1a<\/span><\/span><\/p>","AuditStop":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp; <\/span><\/span><span style=\"font-family: \"><span style=\"font-size: \">Welcome\uff01<br \/>&nbsp;&nbsp;Your device has exceeded the period of use, the need to access the network administrator to re-examine !<\/span><\/span><\/p>","WaitAudit":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your device to access the network after administrator approval is required !<\/span><\/span><\/p>","CutOff":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"
+
+--- <TIMESTAMP> <IPV6>.982 [[管理模块]] type=AgtReplyAui serial=120010164 len=12548
+ Data:[
+LENGTH:0000012548;VERSION:01;CRYPT:00;SERIAL:0120010164;TYPE:AgtReplyAui;
+[<HEAD>]{
+	"Head":	{
+		"TradeCode":	"CallDllFun",
+		"WaitTime":	"-1",
+		"PacketType":	"AgtReplyAui",
+		"Serial":	"120010164",
+		"Base64":	"0",
+		"NeedRequest":	"1",
+		"RequestBodyLength":	"0",
+		"WhatToDo":	"CallOneFunc",
+		"WhereIsModule":	"[界面组件]PluginWebProxy.dll",
+		"WhatFuncToCall":	"WebCall_HTTPRequest",
+		"CallOneFuncMode":	"New",
+		"Result":	"Yes"
+	}
+}[</HEAD>]
+[<REQUEST>]{"[准入客户端]":{"strMethod":"get","strURL":"/access/1.0/windows/json/server/parameter?local_lguage_set=zh&cache=1794354653915","strTimeOut":"30","strBody":{"Argument":[]},"id":"120010164","strHead":{"Argument":[{"Name":"Session-Num","Value":"<HASH_OR_TOKEN>"},{"Name":"Web-Token","Value":"107aba59929d98831d985e2[安全软件]f439a3"}]}}}[</REQUEST>]
+[<REPLY>]{"result":{"errcode":"0","errmsg":"ok","data":{"en":{"sInstallActivex":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install the network controls the security check, security check and after checking through to normal use network.<\/span><\/span><\/p>","sInstallClient":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><span class=\"Apple-style-span\" style=\"font-family: ; background-color: rgb(227, 227, 227); font-size: ; \"><\/span><span class=\"Apple-style-span\" style=\"font-family: ; font-size: ; \"><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your network temporarily restricted, please click below button to install, use the network to work properly after installation.<\/span><\/span><\/p>","oWelcome":{"length":6,"UnRegistered":"<p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \"><\/span><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \"><span style=\"color: \">&nbsp;Welcome\uff01<br \/>&nbsp;Your network access may be temporarily restricted ! Please click the button below to enter the network !<\/span><\/span><\/span><\/p>","Registered":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp; Your network access may be temporarily restricted, Please click the button below to enter the network !<\/span><\/span><\/p>","ReRegistered":"<p><span style=\"font-size: medium\"><span style=\"font-family: \">Your registration information does not meet the requirements of network management practices , the administrator does not allow you to access the network temporarily , please re-fill !<br \/>Reason\uff1a<\/span><\/span><\/p>","AuditStop":"<p><span style=\"font-family: \"><span style=\"font-size: \"><\/span><\/span><\/p><p><span style=\"font-family: \"><span style=\"font-size: \">&nbsp; <\/span><\/span><span style=\"font-family: \"><span style=\"font-size: \">Welcome\uff01<br \/>&nbsp;&nbsp;Your device has exceeded the period of use, the need to access the network administrator to re-examine !<\/span><\/span><\/p>","WaitAudit":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">&nbsp;&nbsp;Welcome\uff01<br \/>&nbsp;&nbsp;Your device to access the network after administrator approval is required !<\/span><\/span><\/p>","CutOff":"<p><span style=\"font-size: \"><span style=\"font-family: \"><\/span><\/span><\/p><p><span style=\"font-size: \"><span style=\"font-family: \">
+
+--- <TIMESTAMP> <IPV6>.211 [[管理模块]] type=_IsaCtrlCmd serial=12953 len=445
+ Data:[
+LENGTH:0000000445;VERSION:01;CRYPT:00;SERIAL:0000012953;TYPE:_IsaCtrlCmd;
+[<HEAD>]<Head><Command>StartSvrConnect</Command></Head>[</HEAD>]
+[<REQUEST>]<Request><IP>[地址]</IP><IPv4><CONTROLLER_IP></IPv4><IPv6><CONTROLLER_IPV6></IPv6><Priority>IPv4</Priority><Port>37527</Port><WebProtocol>http</WebProtocol><WebPort>80</WebPort><SPAPort>17442</SPAPort><ForceUseIPv6>0</ForceUseIPv6></Request>[</REQUEST>]
+[<REPLY>][</REPLY>]
+
+]index_redirec=1&ascid=<MAC>">
+    <title>loading...</title>
+</head>
+<script>
+    /**
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）        
+     * 占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用,占位使用（内容为：404错误）                       
+     */
+</script>
+<body><body></html>
+0
+
+
+OTH <TIMESTAMP> <IPV6>.211 5728(7240) [[管理模块]] If_DASC_Detect.cpp(DetectDASCIpByHttpEx:291) [DASC_Detect] 探测到的不是重定向报文
+DBG <TIMESTAMP> <IPV6>.242 5728(7236) [[模块]HostFirewall.dll] DLLMain.cpp(DllMain:70) DllMain [模块]HostFirewall called
+TRA <TIMESTAMP> <IPV6>.242 5728(7236) [[管理模块]] IsaFuncLoad.c(LoadFuncModule:541) [IsaFuncLoad] System Mode Load Func: [[模块]HostFirewall.dll] [[模块]HostFirewall.dll]
+DBG <TIMESTAMP> <IPV6>.242 5728(7236) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:129) 从安装配置加载: [模块]HostFirewall.dll
+DBG <TIMESTAMP> <IPV6>.242 5728(7500) [[模块]HostFirewall.dll] HostFirewall.cpp(HostFirewall_SystemWork:196) 主机防火墙模块启动
+DBG <TIMESTAMP> <IPV6>.242 5728(7236) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:129) 从安装配置加载: [模块]GatwayMacBind.dll
+DBG <TIMESTAMP> <IPV6>.242 5728(7500) [[模块]HostFirewall.dll] <BUILD_PATH>\cutil_sysinfo.c(cutil_sysinfo_IsFirstRunAfterLogon:4100) 调用MoveFileEx开机删除[c:\windows\SysWOW64\isagent\HFLogonFlagFile.txt]成功
+DBG <TIMESTAMP> <IPV6>.249 5728(7500) [[模块]HostFirewall.dll] <BUILD_PATH>\cutil_sysinfo.c(cutil_sysinfo_IsFirstRunAfterLogon:4105) 不存在标记文件: c:\windows\SysWOW64\isagent\HFLogonFlagFile.txt
+DBG <TIMESTAMP> <IPV6>.249 5728(7500) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:610) 更新防火墙配置
+DBG <TIMESTAMP> <IPV6>.249 5728(7500) [[模块]HostFirewall.dll] HostFirewall.cpp(UpdateHostfirewallConfigProc:640) 使用安装配置更新防火墙
+DBG <TIMESTAMP> <IPV6>.280 5728(7236) [[模块]GatwayMacBind.dll] DllMain.cpp(DllMain:62) DllMain [模块]GatwayMacBind called
+TRA <TIMESTAMP> <IPV6>.280 5728(7236) [[管理模块]] IsaFuncLoad.c(LoadFuncModule:541) [IsaFuncLoad] System Mode Load Func: [[模块]GatwayMacBind.dll] [[模块]GatwayMacBind.dll]
+TRA <TIMESTAMP> <IPV6>.280 5728(7692) [[管理模块]] If_PolicyMgr.c(IsiAddPolicy:284) [PolicyMgr] Add Policy:[Policy_GatwayMacBind] into PolicyManager
+DBG <TIMESTAMP> <IPV6>.296 5728(7236) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:149) 从内部配置加载: [模块]GatwayMacBind.dll
+DBG <TIMESTAMP> <IPV6>.296 5728(7236) [[管理模块]] IsaFuncLoad.c(LoadAllFuncProc:149) 从内部配置加载: [模块]RunTimeCheck.dll
+DBG <TIMESTAMP> <IPV6>.327 5728(6240) [[代理组件]] InsPcapAndLoadDot1x.cpp(Start:806) 启动802.1x认证模块
+TRA <TIMESTAMP> <IPV6>.327 5728(7864) [[代理组件]] InsPcapAndLoadDot1x.cpp(InsPcapAndLoadDot1x_UserWork:679) 创建事件 Pcap_Install_Event
+DBG <TIMESTAMP> <IPV6>.327 5728(7864) [[代理组件]] InsPcapAndLoadDot1x.cpp(Update:420) 进入 InsPcapAndLoadDot1x.Update
+DBG <TIMESTAMP> <IPV6>.349 5728(7864) [[代理组件]] InsPcapAndLoadDot1x.cpp(Update:595) Update: C:\Windows\system32\drivers\npf.sys Ret = 1
+DBG <TIMESTAMP> <IPV6>.349 5728(7864) [[代理组件]] InsPcapAndLoadDot1x.cpp(Update:604) 完成pcap文件更新过程
+DBG <TIMESTAMP> <IPV6>.349 5728(7864) [[管理模块]] If_WebCall.c(IsiWebCall:659) 调用 IsiWebCall： 
+ pHead: <Head><WaitTime>-1</WaitTime><WhatToDo>CallOneFunc</WhatToDo><WhereIsModule>file://<INSTALL_DIR>\[模块]Dot1xClient.dll</WhereIsModule><WhatFuncToCall>StartDot1xClient</WhatFuncToCall><NeedReply>1</NeedReply><SystemMode>0</SystemMode></Head> 
+ pRequest: 
+DBG <TIMESTAMP> <IPV6>.349 5728(7932) [[管理模块]] If_WebCall.c(CallOneModuleFunc:149) 调用模块函数：
+模块名称：file://<INSTALL_DIR>\[模块]Dot1xClient.dll 
+函数名：StartDot1xClient 
+参数：
+DBG <TIMESTAMP> <IPV6>.349 5728(7932) [[模块]Dot1xClient.dll] DllMain.cpp(DllMain:62) DllMain [模块][模块]Dot1xClient called
+DBG <TIMESTAMP> <IPV6>.349 5728(7932) [[模块]Dot1xClient.dll] Main.cpp(StartDot1xClient:166) Dot1x 模块启动

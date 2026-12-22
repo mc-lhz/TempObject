@@ -1,0 +1,5 @@
+# Ignore local install binaries and logs
+server/downloads/*
+!server/downloads/README.md
+*.log
+requests.jsonl

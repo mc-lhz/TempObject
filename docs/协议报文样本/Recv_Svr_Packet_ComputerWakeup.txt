@@ -1,0 +1,82 @@
+# Recv Svr Packet / ComputerWakeup   samples=9
+
+--- <TIMESTAMP> <IPV6>.214 [[管理模块]] type=SvrReplyAgt serial=319648 len=179
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ComputerWakeup</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.096 [[管理模块]] type=SvrReplyAgt serial=60516 len=179
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ComputerWakeup</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.535 [[管理模块]] type=SvrReplyAgt serial=8865621 len=179
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ComputerWakeup</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.493 [[管理模块]] type=SvrReplyAgt serial=58410 len=179
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ComputerWakeup</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.374 [[管理模块]] type=SvrReplyAgt serial=8470042 len=179
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ComputerWakeup</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.299 [[管理模块]] type=SvrReplyAgt serial=59415 len=179
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ComputerWakeup</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.908 [[管理模块]] type=SvrReplyAgt serial=8478183 len=179
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ComputerWakeup</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.995 [[管理模块]] type=SvrReplyAgt serial=13236659 len=179
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ComputerWakeup</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.225 [[管理模块]] type=SvrReplyAgt serial=15950932 len=179
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ComputerWakeup</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>1</Result>
+</[准入客户端]>

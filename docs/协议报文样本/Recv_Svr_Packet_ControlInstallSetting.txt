@@ -1,0 +1,170 @@
+# Recv Svr Packet / ControlInstallSetting   samples=13
+
+--- <TIMESTAMP> <IPV6>.884 [[管理模块]] type=SvrReplyAgt serial=6834117 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.602 [[管理模块]] type=SvrReplyAgt serial=2939887 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.250 [[管理模块]] type=SvrReplyAgt serial=990344 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.676 [[管理模块]] type=SvrReplyAgt serial=9972200 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.608 [[管理模块]] type=SvrReplyAgt serial=232554 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.811 [[管理模块]] type=SvrReplyAgt serial=302287 len=221
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>0</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.434 [[管理模块]] type=SvrReplyAgt serial=482456 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.149 [[管理模块]] type=SvrReplyAgt serial=4593905 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.867 [[管理模块]] type=SvrReplyAgt serial=5304557 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.946 [[管理模块]] type=SvrReplyAgt serial=6399682 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.864 [[管理模块]] type=SvrReplyAgt serial=21679241 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.402 [[管理模块]] type=SvrReplyAgt serial=[安全软件]316 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.187 [[管理模块]] type=SvrReplyAgt serial=437512 len=222
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ControlInstallSetting</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<SilentMode>
+		<Enabled>1</Enabled>
+		<Config></Config>
+	</SilentMode>
+</[准入客户端]>

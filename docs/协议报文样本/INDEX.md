@@ -1,0 +1,56 @@
+# 36600 报文样本库
+
+> 来源：IsaAgent 日志 `MON` 级（Send/Recv Svr Packet）
+> 共 **51** 类 (方向, TradeCode)，**226366** 条样本
+
+- `Send Svr Packet` / `HeartTest` — 100412 条
+- `Recv Svr Packet` / `HeartTest` — 99992 条
+- `Send Svr Packet` / `GetServerState` — 3579 条
+- `Recv Svr Packet` / `GetServerState` — 3544 条
+- `Recv Svr Packet` / `GetHostFirewallPolicy` — 3424 条
+- `Send Svr Packet` / `GetHostFirewallPolicy` — 3317 条
+- `Recv Svr Packet` / `GetAgentPolicyList` — 1376 条
+- `Send Svr Packet` / `GetAgentPolicyList` — 1333 条
+- `Send Svr Packet` / `ReportTracertRouteInfo` — 994 条
+- `Recv Svr Packet` / `ReportTracertRouteInfo` — 990 条
+- `Send Svr Packet` / `UpdateAgentInfo` — 714 条
+- `Recv Svr Packet` / `UpdateAgentInfo` — 698 条
+- `Recv Svr Packet` / `GetAgentOption` — 546 条
+- `Send Svr Packet` / `GetAgentOption` — 513 条
+- `Send Svr Packet` / `GetDeviceStateOfNet` — 483 条
+- `Recv Svr Packet` / `GetDeviceStateOfNet` — 460 条
+- `Recv Svr Packet` / `GetWebProtocolConfig` — 452 条
+- `Send Svr Packet` / `GetDeviceProperty` — 441 条
+- `Send Svr Packet` / `GetWebProtocolConfig` — 430 条
+- `Recv Svr Packet` / `GetDeviceProperty` — 422 条
+- `Send Svr Packet` / `GetIdentityAuthPolicy` — 332 条
+- `Recv Svr Packet` / `GetIdentityAuthPolicy` — 329 条
+- `Recv Svr Packet` / `GetAgentAuditOutTime` — 302 条
+- `Send Svr Packet` / `GetAgentAuditOutTime` — 249 条
+- `Send Svr Packet` / `GetUsbInfo` — 247 条
+- `Recv Svr Packet` / `GetUsbInfo` — 243 条
+- `Recv Svr Packet` / `ReportHardware` — 98 条
+- `Recv Svr Packet` / `RoleChanged` — 49 条
+- `Send Svr Packet` / `GetPolicyItem` — 42 条
+- `Recv Svr Packet` / `GetPolicyItem` — 42 条
+- `Send Svr Packet` / `ReportSoftInstalled` — 40 条
+- `Recv Svr Packet` / `ReportSoftInstalled` — 40 条
+- `Send Svr Packet` / `RoleChanged` — 29 条
+- `Recv Svr Packet` / `SvrMsgToAss` — 27 条
+- `Recv Svr Packet` / `SvrNoticeToAgent` — 24 条
+- `Send Web Packet` / `None` — 18 条
+- `Send Svr Packet` / `SvrMsgToAss` — 16 条
+- `Send Svr Packet` / `ReportCheckResult` — 14 条
+- `Recv Svr Packet` / `ReportCheckResult` — 14 条
+- `Send Svr Packet` / `SvrNoticeToAgent` — 13 条
+- `Recv Svr Packet` / `ControlInstallSetting` — 13 条
+- `Send Svr Packet` / `GetSecurityCheckPolicy` — 12 条
+- `Recv Svr Packet` / `GetSecurityCheckPolicy` — 12 条
+- `Send Svr Packet` / `ControlInstallSetting` — 12 条
+- `Recv Svr Packet` / `ComputerWakeup` — 9 条
+- `Send Svr Packet` / `ComputerWakeup` — 8 条
+- `Send Svr Packet` / `GetSecurityCheckItem` — 4 条
+- `Recv Svr Packet` / `GetSecurityCheckItem` — 4 条
+- `Recv Web Packet` / `None` — 2 条
+- `Send Svr Packet` / `GetServerSt` — 1 条
+- `Recv Svr Packet` / `Hea` — 1 条

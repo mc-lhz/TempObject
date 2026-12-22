@@ -1,0 +1,37 @@
+# Send Svr Packet / GetSecurityCheckItem   samples=4
+
+--- <TIMESTAMP> <IPV6>.044 [[管理模块]] type=AgtReqstSvr serial=259507 len=184
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckItem</TradeCode>
+	<AgentID>78709</AgentID>
+	<ItemId>68</ItemId>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.124 [[管理模块]] type=AgtReqstSvr serial=68[安全软件]96 len=184
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckItem</TradeCode>
+	<AgentID>78709</AgentID>
+	<ItemId>68</ItemId>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.929 [[管理模块]] type=AgtReqstSvr serial=2938769 len=184
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckItem</TradeCode>
+	<AgentID>78709</AgentID>
+	<ItemId>68</ItemId>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.128 [[管理模块]] type=AgtReqstSvr serial=236612 len=184
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetSecurityCheckItem</TradeCode>
+	<AgentID>78709</AgentID>
+	<ItemId>68</ItemId>
+</[准入客户端]>

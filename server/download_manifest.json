@@ -1,0 +1,12 @@
+{
+ "<COMPONENT>": {
+  "md5": "<MD5>",
+  "bytes": 0,
+  "file": "<COMPONENT_FILE>",
+  "aliases": [
+   "<ALIAS>"
+  ]
+ },
+ "sanitized": true,
+ "note": "真实组件名、地址与哈希已移除"
+}

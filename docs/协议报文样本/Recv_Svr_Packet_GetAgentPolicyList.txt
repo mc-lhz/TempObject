@@ -1,0 +1,1783 @@
+# Recv Svr Packet / GetAgentPolicyList   samples=1376
+
+--- <TIMESTAMP> <IPV6>.499 [[管理模块]] type=SvrReplyAgt serial=39290 len=470
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.686 [[管理模块]] type=SvrReplyAgt serial=43162 len=470
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.108 [[管理模块]] type=SvrReplyAgt serial=260583 len=470
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.214 [[管理模块]] type=SvrReplyAgt serial=32072 len=530
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.401 [[管理模块]] type=SvrReplyAgt serial=35061 len=530
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.454 [[管理模块]] type=SvrReplyAgt serial=27575 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.570 [[管理模块]] type=SvrReplyAgt serial=28579 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.750 [[管理模块]] type=SvrReplyAgt serial=3628735 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.946 [[管理模块]] type=SvrReplyAgt serial=7228907 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.290 [[管理模块]] type=SvrReplyAgt serial=28595 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.478 [[管理模块]] type=SvrReplyAgt serial=31175 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.671 [[管理模块]] type=SvrReplyAgt serial=3631378 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.842 [[管理模块]] type=SvrReplyAgt serial=7231581 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.902 [[管理模块]] type=SvrReplyAgt serial=27901 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.090 [[管理模块]] type=SvrReplyAgt serial=29940 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.252 [[管理模块]] type=SvrReplyAgt serial=3630159 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.141 [[管理模块]] type=SvrReplyAgt serial=27490 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.266 [[管理模块]] type=SvrReplyAgt serial=28815 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.462 [[管理模块]] type=SvrReplyAgt serial=3628986 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.611 [[管理模块]] type=SvrReplyAgt serial=7229158 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.820 [[管理模块]] type=SvrReplyAgt serial=10829315 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.025 [[管理模块]] type=SvrReplyAgt serial=14429518 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.763 [[管理模块]] type=SvrReplyAgt serial=27751 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.945 [[管理模块]] type=SvrReplyAgt serial=26276 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.132 [[管理模块]] type=SvrReplyAgt serial=3626494 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.327 [[管理模块]] type=SvrReplyAgt serial=7226666 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.545 [[管理模块]] type=SvrReplyAgt serial=10826869 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.752 [[管理模块]] type=SvrReplyAgt serial=14427088 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.861 [[管理模块]] type=SvrReplyAgt serial=28257 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.049 [[管理模块]] type=SvrReplyAgt serial=24053 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.265 [[管理模块]] type=SvrReplyAgt serial=3624272 len=532
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.431 [[管理模块]] type=SvrReplyAgt serial=7224491 len=533
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.532 [[管理模块]] type=SvrReplyAgt serial=28004 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.657 [[管理模块]] type=SvrReplyAgt serial=29637 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.878 [[管理模块]] type=SvrReplyAgt serial=29077 len=529
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.065 [[管理模块]] type=SvrReplyAgt serial=31545 len=530
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.246 [[管理模块]] type=SvrReplyAgt serial=3631748 len=530
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.370 [[管理模块]] type=SvrReplyAgt serial=29764 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.502 [[管理模块]] type=SvrReplyAgt serial=32257 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.691 [[管理模块]] type=SvrReplyAgt serial=3632413 len=531
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetAgentPolicyList</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+	<RoleID>28</RoleID>
+	<RoleName>[组织]</RoleName>
+	<PolicyTime><TIMESTAMP> <IPV6></PolicyTime>
+	<SvrNowTime><TIMESTAMP> <IPV6></SvrNowTime>
+	<PolicyItems>
+		<Item>
+			<ItemID>39</ItemID>
+			<Name>SPolicy_SecurityCheckPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+			<ItemIndexOf></ItemIndexOf>
+		</Item>
+		<AdvOption>策略的高级属性</AdvOption>
+	</PolicyItems>
+	<SystemPolicyItems>
+		<Item>
+			<ItemID>1</ItemID>
+			<Name>SPolicy_UsbClassCtrl</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>18</ItemID>
+			<Name>SPolicy_UsbException</Name>
+			<Time>1970-01-01 <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>19</ItemID>
+			<Name>SPolicy_IdentityAuthPolicy</Name>
+			<Time><TIMESTAMP> <IPV6></Time>
+		</Item>
+		<Item>
+			<ItemID>28</ItemID>
+			<Name>SPolicy_CriticalResourceProtect</Name>
+			<Time></Time>
+		</Item>
+	</SystemPolicyItems>
+	<TaskItems></TaskItems>
+</[准入客户端]>

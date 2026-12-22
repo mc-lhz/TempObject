@@ -1,0 +1,11 @@
+# Send Svr Packet / GetServerSt   samples=1
+
+--- <TIMESTAMP> <IPV6>.062 [[管理模块]] type=None serial=None len=None
+TRA <TIMESTAMP> <IPV6>.062 5288(9668) [[代理组件]] HardInfo.cpp(GetHardInfoByName:358) ------GetHardInfoByName Leave------Code>GetServerState</TradeCode>
+	<ServerID>[服务器标识]</ServerID>
+	<UserID></UserID>
+	<Token>[令牌]</Token>
+	<AgentID>78709</AgentID>
+	<DeviceType>100</DeviceType>
+	<SceneID>29</SceneID>
+</[准入客户端]>

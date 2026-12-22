@@ -1,0 +1,1201 @@
+# Recv Svr Packet / GetWebProtocolConfig   samples=452
+
+--- <TIMESTAMP> <IPV6>.579 [[管理模块]] type=SvrReplyAgt serial=259637 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.024 [[管理模块]] type=SvrReplyAgt serial=263989 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.353 [[管理模块]] type=SvrReplyAgt serial=6841996 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.747 [[管理模块]] type=SvrReplyAgt serial=6844847 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.001 [[管理模块]] type=SvrReplyAgt serial=42042 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.339 [[管理模块]] type=SvrReplyAgt serial=42298 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.209 [[管理模块]] type=SvrReplyAgt serial=41199 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.721 [[管理模块]] type=SvrReplyAgt serial=4288637 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.897 [[管理模块]] type=SvrReplyAgt serial=4293680 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.307 [[管理模块]] type=SvrReplyAgt serial=43495 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.202 [[管理模块]] type=SvrReplyAgt serial=3928251 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.330 [[管理模块]] type=SvrReplyAgt serial=3930173 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.448 [[管理模块]] type=SvrReplyAgt serial=44459 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.892 [[管理模块]] type=SvrReplyAgt serial=38528 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.977 [[管理模块]] type=SvrReplyAgt serial=46281 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.475 [[管理模块]] type=SvrReplyAgt serial=39418 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.113 [[管理模块]] type=SvrReplyAgt serial=45367 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.683 [[管理模块]] type=SvrReplyAgt serial=45786 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.834 [[管理模块]] type=SvrReplyAgt serial=44888 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.959 [[管理模块]] type=SvrReplyAgt serial=39823 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.954 [[管理模块]] type=SvrReplyAgt serial=43495 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.824 [[管理模块]] type=SvrReplyAgt serial=34689 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.190 [[管理模块]] type=SvrReplyAgt serial=47032 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.515 [[管理模块]] type=SvrReplyAgt serial=42544 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.009 [[管理模块]] type=SvrReplyAgt serial=44050 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.729 [[管理模块]] type=SvrReplyAgt serial=38724 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.438 [[管理模块]] type=SvrReplyAgt serial=43955 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.273 [[管理模块]] type=SvrReplyAgt serial=7403363 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.146 [[管理模块]] type=SvrReplyAgt serial=43486 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.212 [[管理模块]] type=SvrReplyAgt serial=45251 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.000 [[管理模块]] type=SvrReplyAgt serial=44034 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.632 [[管理模块]] type=SvrReplyAgt serial=4894367 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.823 [[管理模块]] type=SvrReplyAgt serial=4891998 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.080 [[管理模块]] type=SvrReplyAgt serial=46784 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.098 [[管理模块]] type=SvrReplyAgt serial=58261 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.706 [[管理模块]] type=SvrReplyAgt serial=14499592 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.831 [[管理模块]] type=SvrReplyAgt serial=14505297 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.894 [[管理模块]] type=SvrReplyAgt serial=47948 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.319 [[管理模块]] type=SvrReplyAgt serial=40610 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.790 [[管理模块]] type=SvrReplyAgt serial=33687 len=367
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>GetWebProtocolConfig</TradeCode>
+	<AgentID>78709</AgentID>
+	<WebProtocol>http</WebProtocol>
+	<WebPort>80</WebPort>
+	<ControllerAddrEx></ControllerAddrEx>
+	<ControllerAddrIPv6Ex></ControllerAddrIPv6Ex>
+	<ControllerPortEx></ControllerPortEx>
+	<ControllerAddrIn><CONTROLLER_IP></ControllerAddrIn>
+	<ControllerAddrIPv6In><CONTROLLER_IPV6></ControllerAddrIPv6In>
+	<ControllerPortIn>37527</ControllerPortIn>
+	<WebProtocolEx>https</WebProtocolEx>
+	<WebPortEx></WebPortEx>
+	<WebProtocolIn>http</WebProtocolIn>
+	<WebPortIn>80</WebPortIn>
+	<SPAPortEx></SPAPortEx>
+	<SPAPortIn>61717</SPAPortIn>
+	<DNSGroup>
+		<IPv4>
+			<DNS></DNS>
+		</IPv4>
+		<IPv6>
+			<DNS></DNS>
+		</IPv6>
+	</DNSGroup>
+</[准入客户端]>

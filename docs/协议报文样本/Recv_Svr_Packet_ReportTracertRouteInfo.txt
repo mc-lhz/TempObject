@@ -1,0 +1,361 @@
+# Recv Svr Packet / ReportTracertRouteInfo   samples=990
+
+--- <TIMESTAMP> <IPV6>.551 [[管理模块]] type=SvrReplyAgt serial=50637 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.931 [[管理模块]] type=SvrReplyAgt serial=56043 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.045 [[管理模块]] type=SvrReplyAgt serial=172652 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.013 [[管理模块]] type=SvrReplyAgt serial=36650 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.452 [[管理模块]] type=SvrReplyAgt serial=41119 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.599 [[管理模块]] type=SvrReplyAgt serial=37503 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.649 [[管理模块]] type=SvrReplyAgt serial=170534 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.603 [[管理模块]] type=SvrReplyAgt serial=32584 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.286 [[管理模块]] type=SvrReplyAgt serial=38256 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.324 [[管理模块]] type=SvrReplyAgt serial=171334 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.905 [[管理模块]] type=SvrReplyAgt serial=31506 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.258 [[管理模块]] type=SvrReplyAgt serial=37928 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.467 [[管理模块]] type=SvrReplyAgt serial=167115 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.137 [[管理模块]] type=SvrReplyAgt serial=178818 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.391 [[管理模块]] type=SvrReplyAgt serial=23691 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.657 [[管理模块]] type=SvrReplyAgt serial=28910 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.146 [[管理模块]] type=SvrReplyAgt serial=209426 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.347 [[管理模块]] type=SvrReplyAgt serial=10747597 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.830 [[管理模块]] type=SvrReplyAgt serial=33289 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.593 [[管理模块]] type=SvrReplyAgt serial=38008 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.332 [[管理模块]] type=SvrReplyAgt serial=169758 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.845 [[管理模块]] type=SvrReplyAgt serial=31273 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.590 [[管理模块]] type=SvrReplyAgt serial=35007 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.633 [[管理模块]] type=SvrReplyAgt serial=171039 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.539 [[管理模块]] type=SvrReplyAgt serial=36737 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.494 [[管理模块]] type=SvrReplyAgt serial=123690 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.153 [[管理模块]] type=SvrReplyAgt serial=135394 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.121 [[管理模块]] type=SvrReplyAgt serial=33682 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.306 [[管理模块]] type=SvrReplyAgt serial=36885 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.898 [[管理模块]] type=SvrReplyAgt serial=90448 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.121 [[管理模块]] type=SvrReplyAgt serial=101619 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.091 [[管理模块]] type=SvrReplyAgt serial=34163 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.056 [[管理模块]] type=SvrReplyAgt serial=39163 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.810 [[管理模块]] type=SvrReplyAgt serial=170866 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.217 [[管理模块]] type=SvrReplyAgt serial=33280 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.003 [[管理模块]] type=SvrReplyAgt serial=38077 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.957 [[管理模块]] type=SvrReplyAgt serial=169999 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.217 [[管理模块]] type=SvrReplyAgt serial=34381 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.761 [[管理模块]] type=SvrReplyAgt serial=37943 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
+
+--- <TIMESTAMP> <IPV6>.110 [[管理模块]] type=SvrReplyAgt serial=169303 len=185
+ Packet:[
+<?xml version="1.0" encoding="gbk"?>
+<[准入客户端]>
+	<TradeCode>ReportTracertRouteInfo</TradeCode>
+	<AgentID>78709</AgentID>
+	<Result>0</Result>
+</[准入客户端]>
