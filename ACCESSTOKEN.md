@@ -1,4 +1,3 @@
 # 推送令牌
-Z2l0aHViX3BhdF8xMUJRUUI2R0kwbEd5WDdXT2VhVkVsX3FxV1JEUWYxT2N3RE9Hd1JPSTdLOEFEQTdQTVRsQ21rS3RDbGhETUpQdlVXUE1WR01LUDY2cmJTaVJm
 
-> 注意：令牌已用Base64编码，请解码后使用。仅可用于本仓库。
+> 本仓库不公开存放令牌。推送前请直接向用户索要 GitHub PAT（fine-grained，勾选本仓库 Contents 读写权限），在会话中提供后临时使用，用后不落盘。
