@@ -42,6 +42,7 @@
 | `html/physics-simulator` | 物理模拟仿真器 |
 | `documents/temp-file-transfer-school-files` | 学校表格、名单、资料包与题目清单 |
 | `docs/asm-core-delivery` | Cisco NAC / ASM 核心交付脱敏归档 |
+| `documents/7launcher-reveemu-analysis` | 7Launcher + RevEmu 启动器架构深度分析报告 |
 
 ## 注意
 
