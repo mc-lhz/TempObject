@@ -1,48 +1,40 @@
-# 临时对象存储
+# Watt Toolkit（原 Steam++）网络加速原理与 GitHub 绕行机制分析
 
-这是临时代码对象存储仓库，用于存储 AI 开发的临时项目。
+本分支归档对 `BeyondDimension/SteamTools`（现名 Watt Toolkit）源码的静态分析、子模块实证、云端配置实测，以及可复现的 Python `requests` 对照实验。
 
-## 分支规范
+- 分析基线：`develop` 分支，提交 `3cd87a579`（2026-12-13）
+- 已初始化核对的子模块：`ref/Common`、`ref/WTTS.MicroServices.ClientSDK`
+- 云端配置实测：`https://api.steampp.net/accelerator/projectgroups`（HTTP 200）
+- **措辞约定**：`designed` = 代码意图（静态阅读），`verified` = 有源码/配置/实测证据支撑；未验证项均显式标注。
 
-- 分支名：`<ProgrammingLanguageName>/<ProjectName>`
-- 例如：`python/remote-connecter-fix-term`
-- `main` 为仓库说明与索引分支；非代码资料统一使用 `documents/` 前缀。
+## 文件清单
 
-## 推送
-
-- 推送令牌在 `ACCESSTOKEN.md`，仅可用于本仓库。
-
-## 当前归档
-
-来源仓库：<https://gitee.com/mc_lhz/TempFileTransfer>
-
-来源提交：`e78f856386a833c75312096e74a82761068a3d8a`
-
-| 分支 | 内容 |
+| 文件 | 内容 |
 |---|---|
-| `python/flv-gui` | FLV 多线程接收器源码与 Windows 客户端 |
-| `python/remote-connecter` | RemoteConnecter Windows 客户端与插件适配分析 |
-| `python/xmyz-ai-client` | XmyzAiClient 两个打包版本 |
-| `python/safeline-waf-challenge` | 雷池 WAF 动态挑战分析报告与验证代码 |
-| `python/591iq-daily-monitor` | GitHub/Gitee 周更自动发布流水线 |
-| `javascript/speedup-worker-report` | SpeedUp 反向代理 Worker 技术报告 |
-| `batch/unlock360` | 360 安全软件解锁脚本 |
-| `html/2048` | 2048 单文件网页游戏 |
-| `html/chroma-studio` | Chroma Studio 黑白照片上色工具 |
-| `html/desmos` | Desmos 图形计算器离线版 |
-| `html/geogebra` | GeoGebra 计算器套件离线版 |
-| `html/minesweeper` | 扫雷网页版 |
-| `html/relation-explorer` | Relation Explorer 隐函数绘图工具 |
-| `html/star-guardian` | 星际守卫网页游戏 |
-| `html/tank-trouble` | 坦克动荡网页游戏两个版本 |
-| `html/wolfram-alpha-mirror` | Wolfram Alpha 镜像工具 |
-| `html/xiangqi` | 中国象棋单机版 |
-| `html/closed-shape-recognizer` | 闭形识别器 |
-| `html/xmyz-video-platform` | 厦门一中视频管理平台离线镜像 |
-| `html/physics-simulator` | 物理模拟仿真器 |
-| `documents/temp-file-transfer-school-files` | 学校表格、名单、资料包与题目清单 |
-| `docs/asm-core-delivery` | Cisco NAC / ASM 核心交付脱敏归档 |
+| `analysis/01-core-features.md` | 四个核心功能实现初析：网络加速、本地令牌、账号切换、库存游戏 |
+| `analysis/02-accelerator-deep-dive.md` | 网络加速原理深度分析：引流、TLS 中间人、转发改写、脚本注入、进程隔离 |
+| `analysis/03-github-bypass-mechanism.md` | GitHub 间歇性阻断绕行机制：SNI 真实实现、云端配置实测、"完全解决"命题批判 |
+| `github_bypass_experiment.py` | 直连 vs 绕行对照实验脚本（三部分，实测均命中） |
+| `experiment-results.md` | 对照实验实测输出与方法说明 |
+
+## 核心结论
+
+1. **本质**：所谓"网络加速"不是游戏 UDP 加速器，而是**本地可编程 HTTPS 中间人（MITM）+ 云端配置驱动的高概率绕行**，核心代码大量移植自 FastGithub。
+2. **四层机制**：引流（WinDivert 伪造 DNS / Hosts / 系统代理 / PAC）→ 解密（自签证书 TLS 中间人）→ 转发改写（多 IP 候选逐个重试、不发/自定义 SNI、忽略证书校验、YARP/脚本注入）→ 协议特化（22/9418 端口重定向 + 本地 TCP 透传）。
+3. **SNI 实证修正**：GitHub 规则 `FakeServerName` 大多为空 → **压根不发送 SNI**，而非早期推断的"发随机 SNI"。`@random`（`TickCount64`）存在但不用于 GitHub。
+4. **域名覆盖实测**：云端配置 10 个分组，GitHub 主站 / raw / objects / API / Pages / Gist / Assets / Education / Uploads 全覆盖；但 12 条 GitHub 规则默认全部 `Checked=false`，需手动启用。
+5. **对照实验 verified**：本机 `github.com` 系统 DNS 污染至 `119.29.240.247`；直连 443 证书校验失败 / 不发 SNI 握手超时、22 端口超时；DoH 干净 IP + 连 IP + Host 头 + 忽略证书拿到 200 首页，本地 TCP 反代拿到真实 SSH banner。
+6. **"完全解决"不成立**：依赖手动勾选、管理员权限与 WinDivert 驱动、放弃证书校验、硬编码 IP 不过期；`TestSpeedAsync` 抛 `NotImplementedException`（连通≠快）；对全 IP 段封锁无能为力。是**高概率绕行**而非确定性解除。
+
+## 复现
+
+```bash
+python3 github_bypass_experiment.py
+```
+
+脚本三部分：Part A HTTPS 主对照（循环至命中"直连失败 + 绕行成功"）、Part B 直连失败的三种表现、Part C SSH(22) 本地 TCP 反代完整链路。
 
 ## 注意
 
-- 本仓库仅供临时储存代码，请在空闲时建仓落盘并删除分支。
+- 本分支不含 SteamTools 仓库源码、不含任何 API 令牌或账号凭证；云端配置中的 IP 为公开服务数据。
+- 全部分析基于静态源码阅读与本机网络实测，未编译运行 Watt Toolkit 本体；WinDivert 改包、证书信任安装、实际连通成功率未验证。
